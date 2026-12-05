@@ -19,6 +19,39 @@
     "matches": {
       "passiton": [
         {
+          "id": "162963",
+          "name": "TV console",
+          "description": "6 feet TV console",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "183cm x 56cm x 71cm",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
+        {
+          "id": "162958",
+          "name": "Smart TV Samsung 32\"",
+          "description": "As good as new. Used less than 5 times. In good working condition. Comes with power cable and remote control. TV has been reset to factory setting.",
+          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
+          "id": "162961",
+          "name": "Sony Bravia 40\" TV",
+          "description": "Item more than 10 years and not smart TV but is in good working condition. Comes with remote control and power cable and a 2 pin plug adaptor. Item has been reset to factory setting.",
+          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
           "id": "162956",
           "name": "Panasonic 42 inch TV",
           "description": "More than 4 years old but working fine. Old model so is heavy.",
@@ -26,6 +59,39 @@
           "validTill": "31 Dec 2026",
           "ageInYears": 4,
           "dimensions": "102 x 72 cm",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
+    "id": "162767",
+    "category": "Electrical Home Appliances",
+    "name": "Smart TV",
+    "description": "Client (F/37) and her husband operate a household of 11 with 8 young children living within, 5 of whom are under the age of 10, one of whom has moderate to servere autism. Client is unable to work due to physical health and caregiving concerns, and her husband is the sole income earner and the family faces challenges meeting monthly expenses. Thank you!",
+    "specifications": "43 inch",
+    "contact": {
+      "org": "THK Family Service Centre @ Tanjong Pagar",
+      "name": "Norlizawati Binte Hamid",
+      "email": "norlizawati@thkmc.org.sg",
+      "phone": [
+        "62706711"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "30 Nov 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "162958",
+          "name": "Smart TV Samsung 32\"",
+          "description": "As good as new. Used less than 5 times. In good working condition. Comes with power cable and remote control. TV has been reset to factory setting.",
+          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
         }
@@ -52,6 +118,39 @@
     "date": "23 Nov 2026",
     "matches": {
       "passiton": [
+        {
+          "id": "162963",
+          "name": "TV console",
+          "description": "6 feet TV console",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "183cm x 56cm x 71cm",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
+        {
+          "id": "162958",
+          "name": "Smart TV Samsung 32\"",
+          "description": "As good as new. Used less than 5 times. In good working condition. Comes with power cable and remote control. TV has been reset to factory setting.",
+          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
+          "id": "162961",
+          "name": "Sony Bravia 40\" TV",
+          "description": "Item more than 10 years and not smart TV but is in good working condition. Comes with remote control and power cable and a 2 pin plug adaptor. Item has been reset to factory setting.",
+          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
         {
           "id": "162956",
           "name": "Panasonic 42 inch TV",
@@ -87,6 +186,39 @@
     "matches": {
       "passiton": [
         {
+          "id": "162963",
+          "name": "TV console",
+          "description": "6 feet TV console",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "183cm x 56cm x 71cm",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
+        {
+          "id": "162958",
+          "name": "Smart TV Samsung 32\"",
+          "description": "As good as new. Used less than 5 times. In good working condition. Comes with power cable and remote control. TV has been reset to factory setting.",
+          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
+          "id": "162961",
+          "name": "Sony Bravia 40\" TV",
+          "description": "Item more than 10 years and not smart TV but is in good working condition. Comes with remote control and power cable and a 2 pin plug adaptor. Item has been reset to factory setting.",
+          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
           "id": "162956",
           "name": "Panasonic 42 inch TV",
           "description": "More than 4 years old but working fine. Old model so is heavy.",
@@ -120,6 +252,39 @@
     "date": "11 Nov 2026",
     "matches": {
       "passiton": [
+        {
+          "id": "162963",
+          "name": "TV console",
+          "description": "6 feet TV console",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "183cm x 56cm x 71cm",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
+        {
+          "id": "162958",
+          "name": "Smart TV Samsung 32\"",
+          "description": "As good as new. Used less than 5 times. In good working condition. Comes with power cable and remote control. TV has been reset to factory setting.",
+          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
+          "id": "162961",
+          "name": "Sony Bravia 40\" TV",
+          "description": "Item more than 10 years and not smart TV but is in good working condition. Comes with remote control and power cable and a 2 pin plug adaptor. Item has been reset to factory setting.",
+          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+          "validTill": "04 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
         {
           "id": "162956",
           "name": "Panasonic 42 inch TV",
