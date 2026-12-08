@@ -1,21 +1,391 @@
 [
   {
-    "id": "162945",
+    "id": "163068",
     "category": "Electrical Home Appliances",
-    "name": "Standing Fan",
-    "description": "Family of 4 is currently attempting to re-organize their home to make it a more conducive living space. However, client's father is currently the sole-breadwinner and his income is insufficient to purchase basic furnishing.",
-    "specifications": null,
+    "name": "Dehumidifier",
+    "description": "The family has 4 children attending school, and Dad is the only one currently working because Mum is unfit to work. With 4 young children, Dad cannot seek full-time employment and is getting by on ad hoc jobs. The family needs a dehumidifier for the children's room, as mold is forming and they are concerned about the children's health.",
+    "specifications": "Big enough for a room",
     "contact": {
-      "org": "Allkin Family Service Centre @ Ang Mo Kio 230",
-      "name": "Khasmillah Hussnah Binte Othman",
-      "email": "khasmillahhussnah@allkin.org.sg",
+      "org": "MSF Social Service Office @ Kreta Ayer",
+      "name": "Karen Chin",
+      "email": "karen_chin@msf.gov.sg",
       "phone": [
-        "NA",
-        "60384100"
+        "62319464",
+        "1800-222-0000"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
-    "date": "04 Dec 2026"
+    "date": "08 Dec 2026"
+  },
+  {
+    "id": "163065",
+    "category": "Electrical Home Appliances",
+    "name": "Rice cooker",
+    "description": "The client is an elderly gentleman living alone in a 1-room HDB rental flat. He is currently on Public Assistance, which serves as his sole source of income to meet his basic daily needs. With minimal savings, he is unable to afford a replacement for his rice cooker, which has recently spoilt. A rice cooker is an essential household item for him to prepare his daily meals. \n\nWe would greatly appreciate any kind donor who is able to contribute a new small rice cooker for him. Your generosity would go a long way in supporting his daily well-being.",
+    "specifications": null,
+    "contact": {
+      "org": "MSF Social Service Office @ Ang Mo Kio",
+      "name": "Koh Ee Voon",
+      "email": "koh_ee_voon@msf.gov.sg",
+      "phone": [
+        "67511950",
+        "18002220000"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "08 Dec 2026"
+  },
+  {
+    "id": "163062",
+    "category": "Electrical Home Appliances",
+    "name": "Rice Cooker",
+    "description": "Client is currently living in a rental flat and struggling with finances as she is not able to work due to medical conditions. She has requested a rice cooker to replace her current one as the pot of the one she is now using is burnt and she is worried that it will be a safety hazard. However, she is still currently using it as she has no other method for cooking.",
+    "specifications": null,
+    "contact": {
+      "org": "Hougang Sheng Hong Family Service Centre",
+      "name": "Philippe Pang",
+      "email": "philippe.pang@shenghong.org.sg",
+      "phone": [
+        "62895022"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "08 Dec 2026"
+  },
+  {
+    "id": "163043",
+    "category": "Electrical Home Appliances",
+    "name": "Pot",
+    "description": "Single mother of three children with autism needs a pot to cook and prepare affordable home-cooked meals but it has been tight financially to afford one.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Family Service Centre @ Bukit Batok",
+      "name": "Andrea Tan",
+      "email": "andreatan@fycs.org",
+      "phone": [
+        "69783017",
+        "65690381"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "08 Dec 2026"
+  },
+  {
+    "id": "163037",
+    "category": "Electrical Home Appliances",
+    "name": "Fridge",
+    "description": "Family consisting of a single mum and her 3 school-going children living in a 2-room rental flat needs a new refrigerator as their current one is no longer working. As mum cooks home-cooked meals for her children, a new fridge is urgently needed for food storage. Please Whatsapp me at 62319407 if you have a suitable one to donate, thank you!",
+    "specifications": null,
+    "contact": {
+      "org": "MSF Social Service Office @ Woodlands, Sembawang",
+      "name": "Fatimah Azzahrah",
+      "email": "fatimah_azzahrah_noor@msf.gov.sg",
+      "phone": [
+        "62319407",
+        "67660097"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "08 Dec 2026"
+  },
+  {
+    "id": "163036",
+    "category": "Electrical Home Appliances",
+    "name": "Portable aircon",
+    "description": "Family consisting of a single mum and her 3 school-going children are living in a 2-room rental flat and would like a portable aircon as their current one is broken. As the children are sleeping in the living room, they need a new aircon to cool the living area during the nighttime. Please Whatsapp me at 62319407 if you have a suitable one to donate, thank you!",
+    "specifications": null,
+    "contact": {
+      "org": "MSF Social Service Office @ Woodlands, Sembawang",
+      "name": "Fatimah Azzahrah",
+      "email": "fatimah_azzahrah_noor@msf.gov.sg",
+      "phone": [
+        "62319407",
+        "67660097"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "08 Dec 2026"
+  },
+  {
+    "id": "163027",
+    "category": "Electrical Home Appliances",
+    "name": "Electric Kettle",
+    "description": "73/F single elderly staying in a rental flat hopes to have a new electric kettle. The current electric kettle wiring is hot when she boils water and caseworker asked her to stop using for her own safety. Looking for a new electric kettle for client, thank you.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Family Service Centre @ Yew Tee",
+      "name": "Kee Poh Lu",
+      "email": "keepohlu@fycs.org",
+      "phone": [
+        "66901016",
+        "64162162"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163025",
+    "category": "Electrical Home Appliances",
+    "name": "Rice Cooker",
+    "description": "Client, 54/M, is facing financial challenges and has difficulties finding a higher paying job due to the economy. The electric rice cooker cover is spoilt. Looking for a new rice cooker for the family of four.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Family Service Centre @ Yew Tee",
+      "name": "Kee Poh Lu",
+      "email": "keepohlu@fycs.org",
+      "phone": [
+        "66901016",
+        "64162162"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163022",
+    "category": "Electrical Home Appliances",
+    "name": "Washing machine",
+    "description": "Family with 2 young children with house which is worn downed and furniture/electrical appliances needs replacing but they are unable to do so due to financial issues. Their washing machine is now spoilt",
+    "specifications": null,
+    "contact": {
+      "org": "THK Family Service Centre @ Jurong",
+      "name": "Shree Ganga D/O Rajasagran",
+      "email": "ShreeGanga@thkmc.org.sg",
+      "phone": [
+        "88333080",
+        "67169466"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163020",
+    "category": "Electrical Home Appliances",
+    "name": "Refrigerator",
+    "description": "Client 67F, is divorced and main caregiver for grandchild as well as great-grandchildren aged 3 to 15 years old. Family is reliant on financial assistance due to her caregiver responsibility and health concerns. Their current fridge is spoilt and requires one urgently to store groceries. For further liaison, kindly contact Harsheni at 81383741, thank you!",
+    "specifications": "Halal",
+    "contact": {
+      "org": "PPIS Family Service Centre (East)",
+      "name": "Nur Afrina",
+      "email": "fsceast@ppis.sg",
+      "phone": [
+        "60156970"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163019",
+    "category": "Electrical Home Appliances",
+    "name": "Washing Machine",
+    "description": "Client is requiring washing machine as their current one spoilt. They are a family of 7, with youngest newborn 4 months old. Client's husband could not work due to his cataract, and requires another surgery in January 2027. They are depending on client's son-in-law's income of $1800. Client has leg pain issues as it gets swollen easily and could not walk for long. She is also a caregiver for her autistic son who is 30 years old.\tFor further liaison, kindly contact Harsheni at 81383741, thank you!",
+    "specifications": null,
+    "contact": {
+      "org": "PPIS Family Service Centre (East)",
+      "name": "Nur Afrina",
+      "email": "fsceast@ppis.sg",
+      "phone": [
+        "60156970"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163018",
+    "category": "Electrical Home Appliances",
+    "name": "Fridge",
+    "description": "Client is currently staying in a rental flat and is experiencing issues with her existing refrigerator, which is not functioning properly. As space in her home is limited, she would appreciate assistance in obtaining a small-sized fridge that would be suitable for her living environment. Client is self-employed, and her monthly income fluctuates. Hence, she would appreciate any assistance or support available to help with this request.",
+    "specifications": "121.92  x 60.96 x 60.96 cm",
+    "contact": {
+      "org": "THK Family Service Centre @ Tanjong Pagar",
+      "name": "Norlizawati Binte Hamid",
+      "email": "norlizawati@thkmc.org.sg",
+      "phone": [
+        "62706711"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163013",
+    "category": "Electrical Home Appliances",
+    "name": "Refrigerator",
+    "description": "75yo elderly lady lives in a 1-rm rental flat alone. Her current fridge has been found to be cockroach infested and she requires a new fridge urgently ++.",
+    "specifications": null,
+    "contact": {
+      "org": "Ren Ci Hospital",
+      "name": "Goh Yiqing",
+      "email": "yiqing_goh@renci.org.sg",
+      "phone": [
+        "63556032",
+        "63850288"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163012",
+    "category": "Electrical Home Appliances",
+    "name": "Washing machine 10kg Any brand",
+    "description": "Yishun Family Service @ Children’s Society is seeking a 10kg top-load washing machine (any brand) for a family facing significant financial hardship.\n\nThe family has very limited income and struggles to meet their daily expenses. As they do not have a washing machine at home, they have been relying on coin-operated laundromats for their laundry needs, adding to their financial burden each month.\n\nA donation of a washing machine would greatly ease their household expenses and improve their daily living conditions.\n\nPlease click Donate to support this family.\n\nThank you for your kindness and generosity. Your support can make a meaningful difference in the lives of children and families in need.",
+    "specifications": null,
+    "contact": {
+      "org": "Singapore Children's Society Corporate Office",
+      "name": "Kartini",
+      "email": "dik@childrensociety.org.sg",
+      "phone": [
+        "69787279",
+        "62732010"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163002",
+    "category": "Electrical Home Appliances",
+    "name": "Television",
+    "description": "The client is a senior experiencing depression and tends to remain homebound due to his personality and limited social engagement. His television has been non-functional for the past nine years, resulting in limited access to recreational and leisure activities within the home.\n\nGiven his circumstances, a replacement television would provide a meaningful source of entertainment, help alleviate social isolation, and contribute positively to his emotional well-being. We would be grateful for any donation of a television set to support the client's quality of life. Thank you for your consideration.",
+    "specifications": null,
+    "contact": {
+      "org": "Allkin Singapore- Senior Service",
+      "name": "Kei Ng",
+      "email": "ngkhuankungkei@allkin.org.sg",
+      "phone": [
+        "60384367",
+        "64510898"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163001",
+    "category": "Electrical Home Appliances",
+    "name": "Television",
+    "description": "Family has 3 children aged 11, 10 and 9. The family have been through a round of home makeover by a community agency as father is receiving counseling support and children are receiving therapy.  Family home has been set up and they are hoping to get a TV that can be install in the living room for the children.",
+    "specifications": "1",
+    "contact": {
+      "org": "Fei Yue Community Services - HEART @ Fei Yue",
+      "name": "Ho Chao See Sophie",
+      "email": "sophieho@fycs.org",
+      "phone": [
+        "68199170"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163000",
+    "category": "Electrical Home Appliances",
+    "name": "Electric Kettle (1 litre)",
+    "description": "Client is a single 62 year old elderly staying alone with no contact from his FOOs. Due to his multiple deteriorating medical health and eye conditions, he has not been able to sustain employment for past 20 years.  Client's existing electric kettle for the past 10 years is spoilt and we are seeking donors for an automatic electric kettle for single person use, just to meet his basic needs. It can just be an simple electric kettle with auto-stop function when water is boiled. Thank you.",
+    "specifications": null,
+    "contact": {
+      "org": "THK Family Service Centre @ Tanjong Pagar",
+      "name": "Norlizawati Binte Hamid",
+      "email": "norlizawati@thkmc.org.sg",
+      "phone": [
+        "62706711"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "162999",
+    "category": "Electrical Home Appliances",
+    "name": "Standing Fan",
+    "description": "Client is a single mother, who is unemployed due to her medical conditions. She requires a standing fan for her house, but is unable to afford them due to her financial situation and caring for her 10 year old daughter. Your donation would greatly support her. Thank you",
+    "specifications": null,
+    "contact": {
+      "org": "THK Family Service Centre @ Tanjong Pagar",
+      "name": "Norlizawati Binte Hamid",
+      "email": "norlizawati@thkmc.org.sg",
+      "phone": [
+        "62706711"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "162995",
+    "category": "Electrical Home Appliances",
+    "name": "Halal Single-Door Refrigerator",
+    "description": "The family comprises a young married couple with a one-year-old daughter residing in a 2-room HDB rental flat. The family is experiencing financial difficulties due to unstable employment, existing debts and household expenses. The father is currently doing delivery work to support the family. Their existing refrigerator has broken down, affecting their ability to store food and groceries. A single-door halal-only refrigerator in good working condition would greatly benefit the family. Assistance with delivery would also be appreciated.",
+    "specifications": null,
+    "contact": {
+      "org": "Whampoa Family Service Centre",
+      "name": "Harry Muhammad Shahari Bin Suhaimi",
+      "email": "harrysuhaimi@kkcs.org.sg",
+      "phone": [
+        "64854750"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "162986",
+    "category": "Electrical Home Appliances",
+    "name": "Halal fridge",
+    "description": "The client is from a low-income family and cares for 7 children. Her husband is the sole breadwinner. Their refrigerator is no longer working, affecting their ability to store food and ingredients for home-cooked meals. As the family does not have the financial means to purchase a replacement, it would be beneficial for them to receive a refrigerator to support their daily needs.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Family Services SSO @ Taman Jurong",
+      "name": "Rachel Kong",
+      "email": "rachelkong@fycs.org",
+      "phone": [
+        "69783108",
+        "62672900"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "06 Dec 2026"
+  },
+  {
+    "id": "162985",
+    "category": "Electrical Home Appliances",
+    "name": "Halal fridge",
+    "description": "Client is part of a family of 8 with 6 school-going children, relying on her husband as the sole breadwinner. The family faces ongoing financial difficulties due to husband's unstable ad-hoc employment. Client has previously been on long-term MC and continues to cope with multiple psychosocial stressors and is receiving counselling support. Client requests for a donation of a fridge, as the current one is no longer functioning and the family is unable to afford the replacement costs.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Family Services SSO @ Taman Jurong",
+      "name": "Rachel Kong",
+      "email": "rachelkong@fycs.org",
+      "phone": [
+        "69783108",
+        "62672900"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "06 Dec 2026"
+  },
+  {
+    "id": "162984",
+    "category": "Electrical Home Appliances",
+    "name": "Halal fridge",
+    "description": "Malay family of 3 with young children. Both parents have limited educational qualifications and are earning low salaries. Furthermore, the father of the family has a medical condition and needs to purchase medication regularly. Their fridge has spoilt, and they will benefit greatly from a fridge donation.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Family Services SSO @ Taman Jurong",
+      "name": "Rachel Kong",
+      "email": "rachelkong@fycs.org",
+      "phone": [
+        "69783108",
+        "62672900"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "06 Dec 2026"
   },
   {
     "id": "162944",
@@ -118,24 +488,6 @@
       "phone": [
         "67579134",
         "18002220000"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "03 Dec 2026"
-  },
-  {
-    "id": "162898",
-    "category": "Electrical Home Appliances",
-    "name": "TV",
-    "description": "Client is recovering from severe burn injuries sustained in a house fire earlier this year. He has been unable to work since the incident and is resting at home while preparing for major surgery.\n\nWith much of his time spent recovering at home alone, a donated TV would provide a source of entertainment and help make the long hours at home more comfortable.",
-    "specifications": null,
-    "contact": {
-      "org": "MWS Family Service Centre - Yishun",
-      "name": "Vanessa Goh",
-      "email": "vanessagoh@mws.sg",
-      "phone": [
-        "67564995ext102/83688612",
-        "67564995"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
@@ -300,24 +652,6 @@
     "date": "01 Dec 2026"
   },
   {
-    "id": "162776",
-    "category": "Electrical Home Appliances",
-    "name": "Washing Machine",
-    "description": "Family is currently in need of a washing machine to help ease their daily household responsibilities and make their day-to-day lives a little more manageable. Having a washing machine would greatly reduce the time and effort spent on laundry, especially when managing the family's daily needs. We hope to seek individuals who may be able to donate a washing machine in good working condition. Thank you!",
-    "specifications": null,
-    "contact": {
-      "org": "Kampong Kapor Community Services",
-      "name": "Nurasyura Binte Abdul Ghani",
-      "email": "asyuraghani@kkcs.org.sg",
-      "phone": [
-        "NA",
-        "62997662"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "30 Nov 2026"
-  },
-  {
     "id": "162767",
     "category": "Electrical Home Appliances",
     "name": "Smart TV",
@@ -457,24 +791,6 @@
     "date": "25 Nov 2026"
   },
   {
-    "id": "162649",
-    "category": "Electrical Home Appliances",
-    "name": "Washing Machine (Front Load)",
-    "description": "The couple is raising 5 children, including 2 toddlers, in a rental flat. The family depends on the father as the sole breadwinner, who continues working despite his chronic health conditions which requires frequent hospitalizations, while the mother is medically unfit for employment. Recently their washing machine has completely broken down, leaving the mother struggling to manage the family's daily laundry. This unexpected breakdown and limited finances renders the family helpless as they are unable to afford a replacement. A front load washing machine (if possible with dryer function) is urgently needed to ease the mother's daily caregiving burden and the family's financial strain.",
-    "specifications": null,
-    "contact": {
-      "org": "MWS Family Service Centre - Sengkang West",
-      "name": "Ng Yan Ting",
-      "email": "ngyanting@mws.sg",
-      "phone": [
-        "64855501",
-        "64855500"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "25 Nov 2026"
-  },
-  {
     "id": "162634",
     "category": "Electrical Home Appliances",
     "name": "Washing Machine",
@@ -558,24 +874,6 @@
       "phone": [
         "69783108",
         "62672900"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "23 Nov 2026"
-  },
-  {
-    "id": "162570",
-    "category": "Electrical Home Appliances",
-    "name": "Fridge",
-    "description": "The client is a foreign single mother caring for her 8-year-old daughter. Due to her caregiving responsibilities and limited educational qualifications, she has a low income. The family has recently secured a rental flat and requires furniture to furnish their new home.",
-    "specifications": null,
-    "contact": {
-      "org": "THK Family Service Centre @ Bukit Panjang",
-      "name": "Muhammad Idris Bin Mohd Margono",
-      "email": "idris.margono@thkmc.org.sg",
-      "phone": [
-        "87145182",
-        "67671740"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
@@ -795,959 +1093,90 @@
     "date": "10 Nov 2026"
   },
   {
-    "id": "162148",
-    "category": "Electrical Home Appliances",
-    "name": "2 door refrigerator",
-    "description": "The client requires a new refrigerator, as his current one is faulty. The lower compartment is not cooling properly, causing food to spoil.\nThe client lives with his elderly mother in a public rental flat, and they are currently receiving ComCare assistance. He has expressed his willingness to contribute partially towards the cost of a new refrigerator.",
-    "specifications": null,
-    "contact": {
-      "org": "People's Association - Fernvale CC",
-      "name": "Jackson Tay",
-      "email": "jackson_tay@pa.gov.sg",
-      "phone": [
-        "86660167",
-        "63226588"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": false,
-    "date": "07 Nov 2026"
-  },
-  {
-    "id": "162136",
-    "category": "Electrical Home Appliances",
-    "name": "Refrigerator (Halal only)",
-    "description": "Client's husband is the sole breadwinner supporting a family of 4 on a low income and managing multiple outstanding arrears. The family's refrigerator has broken down, and they are unable to afford a replacement. The current fridge has a gross capacity of 630L (592L storage capacity). The family is seeking assistance to replace the refrigerator to meet their household needs.",
-    "specifications": null,
-    "contact": {
-      "org": "Sembawang Family Service Centre",
-      "name": "Sakhara Lana Binte Mohammad",
-      "email": "sakharalana@sfsc.org.sg",
-      "phone": [
-        "67547050"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "06 Nov 2026"
-  },
-  {
-    "id": "162131",
-    "category": "Electrical Home Appliances",
-    "name": "Small Refrigerator",
-    "description": "The client is 26 years old, single, and lives in a public rental flat. He is currently unable to work due to a neurological condition and is supported by ComCare financial assistance.\n\nThe client wishes to start to cook to save cost and has requested a small fridge suitable for his rental flat.\n\nHe received a donated second-hand fridge in September 2026, but it broke down and became unusable after a few weeks.",
-    "specifications": null,
-    "contact": {
-      "org": "Sembawang Family Service Centre",
-      "name": "Sakhara Lana Binte Mohammad",
-      "email": "sakharalana@sfsc.org.sg",
-      "phone": [
-        "67547050"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "06 Nov 2026"
-  },
-  {
-    "id": "162130",
-    "category": "Electrical Home Appliances",
-    "name": "Front-Load Washing Machine (9KG)",
-    "description": "Client's husband is the sole breadwinner supporting a family of 8 on a low income. The family's washing machine has broken down, and they are unable to afford a replacement washer. The family is seeking donation for a 9kg front-load washing machine to meet their household needs.",
-    "specifications": null,
-    "contact": {
-      "org": "Sembawang Family Service Centre",
-      "name": "Sakhara Lana Binte Mohammad",
-      "email": "sakharalana@sfsc.org.sg",
-      "phone": [
-        "67547050"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "06 Nov 2026"
-  },
-  {
-    "id": "162129",
-    "category": "Electrical Home Appliances",
-    "name": "Refrigerator",
-    "description": "Client's husband is the sole breadwinner supporting a family of 4 on a low income and managing multiple outstanding arrears. The family's refrigerator has broken down, and they are unable to afford a replacement. The current fridge has a gross capacity of 630L (592L storage capacity). The family is seeking assistance to replace the refrigerator to meet their household needs.",
-    "specifications": null,
-    "contact": {
-      "org": "Sembawang Family Service Centre",
-      "name": "Sakhara Lana Binte Mohammad",
-      "email": "sakharalana@sfsc.org.sg",
-      "phone": [
-        "67547050"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "06 Nov 2026"
-  },
-  {
-    "id": "162121",
-    "category": "Electrical Home Appliances",
-    "name": "Oven (Halal)",
-    "description": "Client is in her 50s and is currently seeking full-time employment. In the meantime, she supplements the household income by selling baked goods. She resides with and is the primary caregiver for her 72-year-old elderly mother, together with her husband, who is currently unfit for work due to severe back issues. The client requires a replacement oven to continue her home-based baking business, which serves as a source of income while she continues her job search.",
-    "specifications": null,
-    "contact": {
-      "org": "THK Cluster Support @ Bedok",
-      "name": "Nurul Farhahtil Raudhah Binte Khairul",
-      "email": "NurulFarhahtil@thkmc.org.sg",
-      "phone": [
-        "62418171"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "06 Nov 2026"
-  },
-  {
-    "id": "162099",
-    "category": "Electrical Home Appliances",
-    "name": "Washing Machine",
-    "description": "Client requested for a washing machine for her family of 4 as there is damage of the current washing machine door hinge, leading to the leaks. Client is unable to sustain employment due to the caregiving responsibilities as a single mother for her 3 young children. Hence, family is still reliant on the Comcare assistance for their basic needs and is unable to afford a new washing machine.",
-    "specifications": null,
-    "contact": {
-      "org": "Sembawang Family Service Centre",
-      "name": "Sakhara Lana Binte Mohammad",
-      "email": "sakharalana@sfsc.org.sg",
-      "phone": [
-        "67547050"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "05 Nov 2026"
-  },
-  {
-    "id": "153100",
-    "category": "Electrical Home Appliances",
-    "name": "Halal Fridge Needed!",
-    "description": "Family of 6, with school-going children requires a halal refrigerator as their current one is faulty.",
-    "specifications": null,
-    "contact": {
-      "org": "AWWA Family Service Centre",
-      "name": "Farahlina Tan",
-      "email": "farahlina_tan@awwa.org.sg",
-      "phone": [
-        "65119458",
-        "65119456"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "05 Nov 2026"
-  },
-  {
-    "id": "162953",
-    "category": "Home Furnishing",
-    "name": "Metal Queen sized bedframe",
-    "description": "Family of 3 undergoing financial hardship and various health issues that limit employment opportunities.",
-    "specifications": null,
-    "contact": {
-      "org": "Allkin Family Service Centre @ Ang Mo Kio 230",
-      "name": "Khasmillah Hussnah Binte Othman",
-      "email": "khasmillahhussnah@allkin.org.sg",
-      "phone": [
-        "NA",
-        "60384100"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "04 Dec 2026"
-  },
-  {
-    "id": "162947",
-    "category": "Home Furnishing",
-    "name": "Metal Queen sized bedframe",
-    "description": "Family of 3 undergoing financial hardship and various health issues that limit employment opportunities.",
-    "specifications": null,
-    "contact": {
-      "org": "Allkin Family Service Centre @ Ang Mo Kio 230",
-      "name": "Khasmillah Hussnah Binte Othman",
-      "email": "khasmillahhussnah@allkin.org.sg",
-      "phone": [
-        "NA",
-        "60384100"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "04 Dec 2026"
-  },
-  {
-    "id": "162935",
-    "category": "Home Furnishing",
-    "name": "Shelf/open cabinets",
-    "description": "Client (22yo) is a young parent of 2 young children aged 4yo & a newborn. She is currently unemployed as she has just recently given birth. Husband is therefore the sole breadwinner of the family. As such, the family is still working on stabilising their finances and require support with getting new items.",
-    "specifications": null,
-    "contact": {
-      "org": "MWS Family Service Centre - Tampines",
-      "name": "Nur Afiqah Binte Mohd Saidali",
-      "email": "nurafiqahsaidali@mws.sg",
-      "phone": [
-        "67872001"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "04 Dec 2026"
-  },
-  {
-    "id": "162920",
-    "category": "Home Furnishing",
-    "name": "Wardrobe",
-    "description": "Family of 3 is in need of wardrobe as the house is currently in a mess and they have not had it for 1 year already.",
-    "specifications": null,
-    "contact": {
-      "org": "MSF Social Service Office @ Kreta Ayer",
-      "name": "Nurul Jannah Bointe Hafid",
-      "email": "nurul_jannah_hafid@msf.gov.sg",
-      "phone": [
-        "63549143",
-        "1800-222-0000"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "03 Dec 2026"
-  },
-  {
-    "id": "162903",
-    "category": "Home Furnishing",
-    "name": "3-seater sofa",
-    "description": "The client is a single mother with a 15-month-old daughter. Her spouse passed away in April this year, leaving her as the sole caregiver. Due to her daughter's health condition, she is currently unable to take up employment. The family is currently receiving support from SSO, and the child has also been enrolled in an SSA's milk and diaper programme. However, the current provisions remain insufficient to meet the child's needs as reported by the client. As the family is facing financial hardship, we kindly request that the donor also assist with the delivery of the donated items to the family's home.",
-    "specifications": null,
-    "contact": {
-      "org": "MSF Social Service Office @ Yishun",
-      "name": "Isaac Ching",
-      "email": "isaac_ching@msf.gov.sg",
-      "phone": [
-        "67579134",
-        "18002220000"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "03 Dec 2026"
-  },
-  {
-    "id": "162876",
-    "category": "Home Furnishing",
-    "name": "2 Seater Sofa Bed",
-    "description": "Community Services & Programmes @ Children’s Society is seeking a 2 Seater Sofa Bed for their home.\n\nOur service user is a single mother living in a one-room rental flat with her toddler and an elderly family member. The family is facing financial challenges and requires assistance in obtaining essential household items to improve their living conditions. A television would provide access to educational content, information, and family recreation, contributing to the household's overall well-being and daily functioning.\n\nDelivery will be arranged and covered by the donor.\n\nPlease click Donate to support this family. Your contribution will help meet an essential household need and provide meaningful support during a challenging period.\n\nThank you for your kindness, generosity, and for making a difference in the lives of children and families in need.",
-    "specifications": null,
-    "contact": {
-      "org": "Singapore Children's Society Corporate Office",
-      "name": "Kartini",
-      "email": "dik@childrensociety.org.sg",
-      "phone": [
-        "69787279",
-        "62732010"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "02 Dec 2026"
-  },
-  {
-    "id": "162847",
-    "category": "Home Furnishing",
-    "name": "Kitchen Cabinet ( https://f31.sg/product/draniz-kitchen-cabinet-1/ or  https://f31.sg/product/kotza-kitchen-cabinet-3/)",
-    "description": "Client is a single mother to 3 sons. She is diagnosed with multiple health issues, mental health and is unemployed. \nThe household requires a kitchen cabinet as the current ones are breaking apart. \nThey hope to find something similar to this https://f31.sg/product/draniz-kitchen-cabinet-1/ or  https://f31.sg/product/kotza-kitchen-cabinet-3/",
-    "specifications": null,
-    "contact": {
-      "org": "Allkin Family Service Centre @ Cheng San 445",
-      "name": "Nur Ain Afini Binte Hamdan",
-      "email": "nurainafini@allkin.org.sg",
-      "phone": [
-        "60384138",
-        "60384120"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "01 Dec 2026"
-  },
-  {
-    "id": "162846",
-    "category": "Home Furnishing",
-    "name": "Wardrobe",
-    "description": "Single-parent mother just moved into her new rental flat with her 2-year-old son. Requires support in furnishing the home for the family. Parent still works to sustain herself and baby, but not able to afford new wardrobe to keep thing clothings neat and tidy.",
-    "specifications": "4 door wardrobe",
-    "contact": {
-      "org": "Allkin Family Service Centre @ Ang Mo Kio 230",
-      "name": "Norsiah Binte Mohd Basir",
-      "email": "norsiah@allkin.org.sg",
-      "phone": [
-        "60384100"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "01 Dec 2026"
-  },
-  {
-    "id": "162797",
-    "category": "Home Furnishing",
-    "name": "king sized bed frame (with full storage compartments below the bed)",
-    "description": "client is the primary caregiver of her two young children, aged 2 years and 5 months. Her husband is the sole breadwinner of the family and has a low income. As a result, the family is experiencing financial difficulties and is struggling to meet their basic needs. Family is in need of a bed.",
-    "specifications": "-",
-    "contact": {
-      "org": "Allkin Family Service Centre @ Cheng San 445",
-      "name": "Frank Lye Wei Bin",
-      "email": "franklye@allkin.org.sg",
-      "phone": [
-        "60384117",
-        "60384120"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "01 Dec 2026"
-  },
-  {
-    "id": "162785",
-    "category": "Home Furnishing",
-    "name": "Queen-sized mattress",
-    "description": "62-year-old senior lives with his wife and their 11-year-old son, who has autism. He has multiple medical conditions and has been certified medically unfit for work. As a result, his wife serves as the primary caregiver, and the family relies solely on financial assistance to meet their daily living expenses. Recently, his wife has been experiencing severe back pain. The couple is seeking a donation of a queen-sized firm mattress to provide better back support, as their current mattress is worn out and no longer suitable for use. If keen to donate, please contact Ms. Lin at 9846 7229. Thank you!\nLink: https://jiji.sg/spring-mattresses/13996-631189-dreamax-celium-core-cooling-firm-support-pocketed-spring-mattress.html",
-    "specifications": "Extra firm, queen sized, 10 inch",
-    "contact": {
-      "org": "Care Corner Senior Services Ltd",
-      "name": "Lin Hong Yue",
-      "email": "linhongyue@carecorner.org.sg",
-      "phone": [
-        "-",
-        "62536979"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "01 Dec 2026"
-  },
-  {
-    "id": "162762",
-    "category": "Home Furnishing",
-    "name": "Wardrobe",
-    "description": "Family of 4, with 2 young girls requiring a new wardrobe to keep all their clothes. Both parents are working to try to make ends meet, so helping them offset such purchases allows them to save money.",
-    "specifications": null,
-    "contact": {
-      "org": "MSF Social Service Office @ Toa Payoh",
-      "name": "Samuel Rajan David",
-      "email": "samuel_rajan_david@msf.gov.sg",
-      "phone": [
-        "62319671",
-        "67157503"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "30 Nov 2026"
-  },
-  {
-    "id": "162745",
-    "category": "Home Furnishing",
-    "name": "king-size bed frame with storage",
-    "description": "The family consists of a single mother and her two school-going children. As the sole breadwinner, the mother is working hard to manage the household's finances while clearing outstanding debts. Due to their financial constraints, the family is seeking a donation of a king-size bed frame with storage, as their current bed frame is damaged on both sides and is no longer able to store items properly. Thank you.",
-    "specifications": null,
-    "contact": {
-      "org": "MSF Social Service Office @ Toa Payoh",
-      "name": "Regina Pua",
-      "email": "regina_pua@msf.gov.sg",
-      "phone": [
-        "67367647",
-        "67157503"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "30 Nov 2026"
-  },
-  {
-    "id": "162710",
-    "category": "Home Furnishing",
-    "name": "Cupboatd",
-    "description": "Elderly client with hoarding issues requires 2 lockable storage cupboards for the storage room after de-cluttering (heavy duty metal cupboards preferred as it’s easier to maintain). Currently, items are placed from floor to ceiling stacked on top of each other that poses a hazard to the elderly when she walks around the house.",
-    "specifications": "900 (Width) x 400 (Depth) x 1850 (Height)",
-    "contact": {
-      "org": "Fei Yue Family Service Centre @ Choa Chu Kang",
-      "name": "Leo Ching Ching June",
-      "email": "juneleo@fycs.org",
-      "phone": [
-        "69783014",
-        "67625215"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "27 Nov 2026"
-  },
-  {
-    "id": "162700",
-    "category": "Home Furnishing",
-    "name": "TV Rack",
-    "description": "A family of 8 is currently in the process of moving to a new rental unit and would like assistance in making their new home a comfortable living environment. The family has requested a TV rack, as their existing one is no longer in good condition and is not functional for use.",
-    "specifications": null,
-    "contact": {
-      "org": "MSF Social Service Office @ Tampines, Punggol  &amp; Pasir Ris",
-      "name": "Ashileen",
-      "email": "ashileen_raj@msf.gov.sg",
-      "phone": [
-        "62139480",
-        "64244017"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "27 Nov 2026"
-  },
-  {
-    "id": "162695",
-    "category": "Home Furnishing",
-    "name": "3-seaters Sofa Bed",
-    "description": "Family has 9 school-going children and finances are very tight in view of the large family size. As the children are growing up and there is space constraint in the bedrooms, the family is hoping to have a sofa bed. Thank you.",
-    "specifications": "3-Seater",
-    "contact": {
-      "org": "Fei Yue Family Service Centre @ Yew Tee",
-      "name": "Teo Xin Yi",
-      "email": "teoxinyi@fycs.org",
-      "phone": [
-        "64162161",
-        "64162162"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "26 Nov 2026"
-  },
-  {
-    "id": "161203",
-    "category": "Home Furnishing",
-    "name": "Toyogo plastic drawers",
-    "description": "Client is 70 years old residing with his nephew in a one room rental flat. Client is not working and relies on govt payouts for his basic needs. Due to ongoing violence in the household, Client is unable to tap on his nephew for support, and nephew has restricted Client's use to household items as well. These items requested would greatly help ensure that Client's belongings are kept safely and Client has access to more comfort within his home. If you have a suitable item please WhatsApp us at 6843 9619 thank you!",
-    "specifications": null,
-    "contact": {
-      "org": "MWS Family Service Centre - Tampines",
-      "name": "Han Wen Ting",
-      "email": "hanwenting@mws.sg",
-      "phone": [
-        "67872001"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "26 Nov 2026"
-  },
-  {
-    "id": "154391",
-    "category": "Home Furnishing",
-    "name": "2-seat Sofa Bed",
-    "description": "Family has 4 young children and only husband is working as mother has to focus on caregiving. Family needs a sofa bed so they are able to sleep in the living room due to tight space at home.",
-    "specifications": "Single-bed size, length preferably below 180",
-    "contact": {
-      "org": "MSF Social Service Office @ Toa Payoh",
-      "name": "Samuel Rajan David",
-      "email": "samuel_rajan_david@msf.gov.sg",
-      "phone": [
-        "62319671",
-        "67157503"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "26 Nov 2026"
-  },
-  {
-    "id": "162647",
-    "category": "Home Furnishing",
-    "name": "Medium wardrobe with doors",
-    "description": "Client is a single mother caring for a young daughter and elderly mother with Stage 4 renal failure. She does not have much savings left to get a wardrobe to store her mother's clothes.",
-    "specifications": null,
-    "contact": {
-      "org": "MSF Social Service Office @ Boon Lay",
-      "name": "Lina Amirah",
-      "email": "Lina_AMIRAH@msf.gov.sg",
-      "phone": [
-        "65928744",
-        "68678580"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "25 Nov 2026"
-  },
-  {
-    "id": "162632",
-    "category": "Home Furnishing",
-    "name": "Sofa Bed",
-    "description": "Family of three with a young daughter residing in a rental flat requires a sofa bed to replace their existing worn-out sofa. Both parents are currently experiencing employment instability and financial difficulties, with their limited income going towards household expenses and outstanding debts.\n\nA sofa bed in good and usable condition would provide the family with a comfortable space for seating and resting. The family would greatly appreciate assistance with delivery due to their financial constraints.",
-    "specifications": null,
-    "contact": {
-      "org": "Whampoa Family Service Centre",
-      "name": "Harry Muhammad Shahari Bin Suhaimi",
-      "email": "harrysuhaimi@kkcs.org.sg",
-      "phone": [
-        "64854750"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "25 Nov 2026"
-  },
-  {
-    "id": "162611",
-    "category": "Home Furnishing",
-    "name": "Small Chest of Drawer",
-    "description": "Client is a single mother with two teenage children. She is the sole breadwinner and is need of a drawer for their home to store books and clothes. She is unable to afford as she had just started her new work and is struggling to make ends meet. Thank you.",
-    "specifications": null,
-    "contact": {
-      "org": "THK Family Service Centre @ Tanjong Pagar",
-      "name": "Norlizawati Binte Hamid",
-      "email": "norlizawati@thkmc.org.sg",
-      "phone": [
-        "62706711"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "24 Nov 2026"
-  },
-  {
-    "id": "162534",
-    "category": "Home Furnishing",
-    "name": "Cupboard",
-    "description": "They have difficulties purchasing furniture as they have very limited financial and can only afford basic needs. They hope to receive cupboard to place all their clothing as their current cupboard is broken",
-    "specifications": null,
-    "contact": {
-      "org": "Allkin Family Service Centre @ Cheng San 445",
-      "name": "Fahmi Bin Jazid",
-      "email": "fahmi@allkin.org.sg",
-      "phone": [
-        "60384207",
-        "60384120"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "23 Nov 2026"
-  },
-  {
-    "id": "162533",
-    "category": "Home Furnishing",
-    "name": "King Size Storage Bed (With Mattress)",
-    "description": "The household consist of  couple and their 3 year old child. Client is working part time  and  while husband will start work soon. \nThey have difficulties purchasing furniture as they have very limited financial and can only afford basic needs. They family require the following furniture for their home as they are currently sleeping on the floor.",
-    "specifications": null,
-    "contact": {
-      "org": "Allkin Family Service Centre @ Cheng San 445",
-      "name": "Fahmi Bin Jazid",
-      "email": "fahmi@allkin.org.sg",
-      "phone": [
-        "60384207",
-        "60384120"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "23 Nov 2026"
-  },
-  {
-    "id": "162527",
-    "category": "Home Furnishing",
-    "name": "Kitchen Cabinet (Able to place gas tank in the cabinet & stove on top of cabinet)",
-    "description": "Client is a single mother who is taking care of her 3 young children. Due to her poor health and caregiving duties, she is currently unemployed. Family is allocated a rental flat recently and require household items for their flat. Client hopes to receive a kitchen cabinet that allows her to put gas tank in the cabinet and the stove on top.",
-    "specifications": null,
-    "contact": {
-      "org": "Allkin Family Service Centre @ Cheng San 445",
-      "name": "Fahmi Bin Jazid",
-      "email": "fahmi@allkin.org.sg",
-      "phone": [
-        "60384207",
-        "60384120"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "23 Nov 2026"
-  },
-  {
-    "id": "162492",
-    "category": "Home Furnishing",
-    "name": "Sofa Bed",
-    "description": "Single mother with chronic illness and living with her elderly father and 3 children in a 2 room rental flat.",
-    "specifications": null,
-    "contact": {
-      "org": "Trybe Limited",
-      "name": "Nadiah Binte Abdul Razak",
-      "email": "nadiah.razak@trybe.org",
-      "phone": [
-        "-",
-        "67841481"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "20 Nov 2026"
-  },
-  {
-    "id": "162466",
-    "category": "Home Furnishing",
-    "name": "Sofa (Pet friendly material)(to be delivered in late Jan/early Feb 2027)",
-    "description": "Family of 5 shifting out of their rental flat to their own resale flat. Parents are not high-income earners and do not have enough savings to purchase most appliances and furniture for themselves and their 3 school-going daughters. They can only receive the items in late Jan/early Feb 2027 as their current rental unit does not have sufficient space to hold the items until they shift out.",
-    "specifications": "4 seater sofa or larger",
-    "contact": {
-      "org": "MSF Social Service Office @ Boon Lay",
-      "name": "Lina Amirah",
-      "email": "Lina_AMIRAH@msf.gov.sg",
-      "phone": [
-        "65928744",
-        "68678580"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "19 Nov 2026"
-  },
-  {
-    "id": "162465",
-    "category": "Home Furnishing",
-    "name": "Extendable dining table with chairs (to be delivered in late Jan/early Feb 2027)",
-    "description": "Family of 5 shifting out of their rental flat to their own resale flat. Parents are not high-income earners and do not have enough savings to purchase most appliances and furniture for themselves and their 3 school-going daughters. They can only receive the items in late Jan/early Feb 2027 as their current rental unit does not have sufficient space to hold the items until they shift out.",
-    "specifications": "For 6 pax",
-    "contact": {
-      "org": "MSF Social Service Office @ Boon Lay",
-      "name": "Lina Amirah",
-      "email": "Lina_AMIRAH@msf.gov.sg",
-      "phone": [
-        "65928744",
-        "68678580"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "19 Nov 2026"
-  },
-  {
-    "id": "162463",
-    "category": "Home Furnishing",
-    "name": "Coffee table (to be delivered in late Jan/early Feb 2027)",
-    "description": "Family of 5 shifting out of their rental flat to their own resale flat. Parents are not high-income earners and do not have enough savings to purchase most appliances and furniture for themselves and their 3 school-going daughters. They can only receive the items in late Jan/early Feb 2027 as their current rental unit does not have sufficient space to hold the items until they shift out.",
-    "specifications": null,
-    "contact": {
-      "org": "MSF Social Service Office @ Boon Lay",
-      "name": "Lina Amirah",
-      "email": "Lina_AMIRAH@msf.gov.sg",
-      "phone": [
-        "65928744",
-        "68678580"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "19 Nov 2026"
-  },
-  {
-    "id": "162461",
-    "category": "Home Furnishing",
-    "name": "Small TV console (to be delivered in late Jan/early Feb 2027)",
-    "description": "Family of 5 shifting out of their rental flat to their own resale flat. Parents are not high-income earners and do not have enough savings to purchase most appliances and furniture for themselves and their 3 school-going daughters. They can only receive the items in late Jan/early Feb 2027 as their current rental unit does not have sufficient space to hold the items until they shift out.",
-    "specifications": "1.2m or less",
-    "contact": {
-      "org": "MSF Social Service Office @ Boon Lay",
-      "name": "Lina Amirah",
-      "email": "Lina_AMIRAH@msf.gov.sg",
-      "phone": [
-        "65928744",
-        "68678580"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "19 Nov 2026"
-  },
-  {
-    "id": "162439",
-    "category": "Home Furnishing",
-    "name": "Single Bedframe with Pullout Bed Below",
-    "description": "For a family with 3 kids who is preparing for newly released inmate to return home.",
-    "specifications": null,
-    "contact": {
-      "org": "New Life Stories Limited",
-      "name": "Radiant Chua",
-      "email": "radiant@newlifestories.org.sg",
-      "phone": [
-        "88761852",
-        "63867688"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "18 Nov 2026"
-  },
-  {
-    "id": "159504",
-    "category": "Home Furnishing",
-    "name": "kitchen cabinet",
-    "description": "HDB recently upgraded client's public rental flat from 1 room to 2 room because she is sole caregiver to many kids, so she needs help with furnishing",
-    "specifications": "roughly (81cm L x 40cm W x 81cm H)",
-    "contact": {
-      "org": "MWS Family Service Centre - Tampines",
-      "name": "Nur Afiqah Binte Mohd Saidali",
-      "email": "nurafiqahsaidali@mws.sg",
-      "phone": [
-        "67872001"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "17 Nov 2026"
-  },
-  {
-    "id": "159395",
-    "category": "Home Furnishing",
-    "name": "Kitchen Cabinet",
-    "description": "Client is 21yo and just recently got granted her own HDB rental flat in July 2026 after rough sleeping for a period as she was being kicked out of her husband's & FOO's place. Client is also diagnosed with mental health condition and hopes to rebuild her life after moving in to her own rental flat. As she is currently unfit for work due to her mental health condition, she does not have the finances to afford the furnishings needed for her new home.",
-    "specifications": null,
-    "contact": {
-      "org": "MWS Family Service Centre - Tampines",
-      "name": "Nur Afiqah Binte Mohd Saidali",
-      "email": "nurafiqahsaidali@mws.sg",
-      "phone": [
-        "67872001"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "17 Nov 2026"
-  },
-  {
-    "id": "162392",
-    "category": "Home Furnishing",
-    "name": "2x 2-door wardrobe",
-    "description": "Two shelter tenants, one in their late 40s and the other in their early 50s, will be moving to their rental flat in early December 2026. One of them is unable to work due to newly diagnosed health condition and the other is earning irregular income. Therefore, their limited financial means hinder their ability to furnish their home adequately, including securing a proper wardrobe for clothing storage.",
-    "specifications": "80x48x183cm",
-    "contact": {
-      "org": "Allkin Transitional Shelter",
-      "name": "Jeremy yap",
-      "email": "jeremyyap@allkin.org.sg",
-      "phone": [
-        "60384220",
-        "62728528"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "16 Nov 2026"
-  },
-  {
-    "id": "162391",
-    "category": "Home Furnishing",
-    "name": "Sofa Bed",
-    "description": "Family of four residing in a 2-room HDB rental flat with two young children who have complex medical and caregiving needs. The household faces financial difficulties due to irregular income and significant caregiving responsibilities.\n\nThe family is requesting a sofa bed to be placed in their living room to provide additional space for resting while attending to the children's needs.\n\nA second-hand sofa bed in good, usable condition would be greatly appreciated.",
-    "specifications": null,
-    "contact": {
-      "org": "Whampoa Family Service Centre",
-      "name": "Harry Muhammad Shahari Bin Suhaimi",
-      "email": "harrysuhaimi@kkcs.org.sg",
-      "phone": [
-        "64854750"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "16 Nov 2026"
-  },
-  {
-    "id": "162382",
-    "category": "Home Furnishing",
-    "name": "White Paint (5 Litre)",
-    "description": "I would like to seek paint donation for a client who is a single mother and has recently been laid off from work. She is currently facing financial difficulties while supporting her teenage son. The paint would help to make their home more comfortable during this challenging period. Thank you!",
-    "specifications": null,
-    "contact": {
-      "org": "THK Family Service Centre @ Tanjong Pagar",
-      "name": "Norlizawati Binte Hamid",
-      "email": "norlizawati@thkmc.org.sg",
-      "phone": [
-        "62706711"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "16 Nov 2026"
-  },
-  {
-    "id": "162316",
-    "category": "Home Furnishing",
-    "name": "2XWardrobes",
-    "description": "Family of 4 moving to rental flat. Eldest son just started working and is cash strapped and youngest son is still in school. Mother is certified unfit to work and father is the caregiver. If you are interested to help this family with 2 wardrobes. Please what's app family coach Christopher at 62319504. Thank you",
-    "specifications": "H180cm W100cm",
-    "contact": {
-      "org": "MSF Social Service Office @ Kreta Ayer",
-      "name": "Christopher Pang",
-      "email": "christopher_pang@msf.gov.sg",
-      "phone": [
-        "62319504",
-        "1800-222-0000"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "13 Nov 2026"
-  },
-  {
-    "id": "162304",
-    "category": "Home Furnishing",
-    "name": "Mattress and bed guard rail",
-    "description": "The elderly client has multiple chronic health conditions and chronic pain, contributing to her chronic sleep issue. Having a good mattress can aid in a better quality of sleep and help with her sleep issue. A bed guard rail can also help to provide some support in lifting herself up to a sitting position.",
-    "specifications": null,
-    "contact": {
-      "org": "NTUC Health Co-operative Limited",
-      "name": "Zoe Lee",
-      "email": "zoe.l1@ntuchealth.sg",
-      "phone": [
-        "94552166",
-        "67156715"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "12 Nov 2026"
-  },
-  {
-    "id": "162301",
-    "category": "Home Furnishing",
-    "name": "Small wardrobe",
-    "description": "Family has 1 toddler and 1 school-going child shifting into rental flat unit. They do not have enough savings to buy basic required furnitures.",
-    "specifications": null,
-    "contact": {
-      "org": "MSF Social Service Office @ Boon Lay",
-      "name": "Lina Amirah",
-      "email": "Lina_AMIRAH@msf.gov.sg",
-      "phone": [
-        "65928744",
-        "68678580"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "12 Nov 2026"
-  },
-  {
-    "id": "162265",
-    "category": "Home Furnishing",
-    "name": "king sized bed frame (preferably with storage compartments below the bed)",
-    "description": "client is the primary caregiver of her two young children, aged 2 years and 5 months. Her husband is the sole breadwinner of the family and has a low income. As a result, the family is experiencing financial difficulties and is struggling to meet their basic needs. Family is in need of a bed.",
-    "specifications": "-",
-    "contact": {
-      "org": "Allkin Family Service Centre @ Cheng San 445",
-      "name": "Frank Lye Wei Bin",
-      "email": "franklye@allkin.org.sg",
-      "phone": [
-        "60384117",
-        "60384120"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "12 Nov 2026"
-  },
-  {
-    "id": "162255",
-    "category": "Home Furnishing",
-    "name": "Storage box",
-    "description": "",
-    "specifications": null,
-    "contact": {
-      "org": "THK Family Service Centre @ Bedok North",
-      "name": "Low Kim Yong",
-      "email": "lowkimyong@thkmc.org.sg",
-      "phone": [
-        "81883314",
-        "64491440"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "11 Nov 2026"
-  },
-  {
-    "id": "162230",
-    "category": "Home Furnishing",
-    "name": "Kitchen Cabinet",
-    "description": "Client is a single mother to 3 sons. She is diagnosed with multiple health issues, mental health and is unemployed. \nThe household requires a kitchen cabinet as the current ones are breaking apart. \nThey hope to find something similar to this https://f31.sg/product/draniz-kitchen-cabinet-1/ or  https://f31.sg/product/kotza-kitchen-cabinet-3/",
-    "specifications": null,
-    "contact": {
-      "org": "Allkin Family Service Centre @ Cheng San 445",
-      "name": "Nur Ain Afini Binte Hamdan",
-      "email": "nurainafini@allkin.org.sg",
-      "phone": [
-        "60384138",
-        "60384120"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "11 Nov 2026"
-  },
-  {
-    "id": "162226",
-    "category": "Home Furnishing",
-    "name": "Sofa Bed",
-    "description": "Family is living in a rental flat and requires a sofa bed for their child (11/F).\n\nFamily has provided the carousell link for purchase: https://carousell.app.link/Zd2IM7O3X7b \n\nLooking for donor for sofa donation and delivery of sofa to family.",
-    "specifications": "Please refer to carousell link",
-    "contact": {
-      "org": "Montfort Care Family Service (Telok Blangah)",
-      "name": "Muhammad Akhbar Bin Abdul Rahman",
-      "email": "akhbar.rahman@montfortcare.org.sg",
-      "phone": [
-        "91278495",
-        "62708327"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "11 Nov 2026"
-  },
-  {
-    "id": "162224",
-    "category": "Home Furnishing",
-    "name": "Double Decker Bed with storage",
-    "description": "A Single mum with 2 children is currently in-between jobs and is in the midst of moving into a smaller home. Their current double decker bed is old and is damaged.",
+    "id": "163050",
+    "category": "Infant and Children Items",
+    "name": "Mamy Poko Air Fit Pants XXL",
+    "description": "A financially stressed family struggling to make ends meet needs a kind donor to provide diapers for J, who is still dependent on his mother for caregiving, compromising her employment. J was a premature baby who was born with multiple medical conditions. He has undergone various surgeries to correct his internal organs, removal of stoma bag and opening of an anus hole, shift his urinary tract to below his belly button, and opening of a hole in the chest to aid in breathing via a tube. 8yo J is fully dependent on diapers due to the operation. Your kind donation of a 3 to 6-month supply will make a big difference during this difficult time.",
     "specifications": null,
     "contact": {
       "org": "Hougang Sheng Hong Family Service Centre",
-      "name": "Keith De Silva",
-      "email": "keith.desilva@shenghong.org.sg",
+      "name": "Jocelyn  Tan",
+      "email": "jocelyn@shenghong.org.sg",
       "phone": [
         "62895022"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
-    "date": "11 Nov 2026"
+    "date": "08 Dec 2026"
   },
   {
-    "id": "162171",
-    "category": "Home Furnishing",
-    "name": "Small fans",
-    "description": "Client is a mother to 7 children. She has been suffering from long-term depression and is deemed unfit for employment by her doctor. The husband is the sole breadwinner in the family but has an unstable income. The family is requesting 2 small fans to support the household’s daily needs.",
-    "specifications": null,
-    "contact": {
-      "org": "Fei Yue Family Services SSO @ Taman Jurong",
-      "name": "Rachel Kong",
-      "email": "rachelkong@fycs.org",
-      "phone": [
-        "69783108",
-        "62672900"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "09 Nov 2026"
-  },
-  {
-    "id": "162141",
-    "category": "Home Furnishing",
-    "name": "Wardrobe",
-    "description": "Family is residing in a 2-room HDB rental flat, with two daughters sharing a bedroom. They are seeking 1–2 wardrobes to provide each daughter with adequate storage and personal space. This would help improve organisation of their shared living environment and reduce potential disagreements over space and belongings.",
-    "specifications": null,
-    "contact": {
-      "org": "Care Corner Family Service Centre - Toa Payoh",
-      "name": "Vienne Chiam",
-      "email": "viennechiam@carecorner.org.sg",
-      "phone": [
-        "63561622"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "06 Nov 2026"
-  },
-  {
-    "id": "162091",
-    "category": "Home Furnishing",
-    "name": "Kitchen Cupboard/Cabinet",
-    "description": "Family has one sole breadwinner and multiple school-going children, one of whom has special needs. Family is seeking a kitchen cabinet for their household as their current one is in poor condition.",
-    "specifications": "For Kitchen / Gas Stove",
-    "contact": {
-      "org": "AWWA Family Service Centre",
-      "name": "Farahlina Tan",
-      "email": "farahlina_tan@awwa.org.sg",
-      "phone": [
-        "65119458",
-        "65119456"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "05 Nov 2026"
-  },
-  {
-    "id": "162964",
+    "id": "163049",
     "category": "Infant and Children Items",
-    "name": "Baby diapers",
-    "description": "A 70-year old grandfather is the sole caregiver of a 6-year old boy whose parents are incarcerated/uninvolved. Due to a recent mild stroke, he is also unable to support the family financially. The purchase of diapers for the boy would greatly help the family. He uses this brand and type of diapers: https://shopee.sg/Drypers-DryPantz-Pants-Baby-Diaper-M-L-XL-2XL-3XL-4XL-Size-Carton-i.190506382.27047158462?extraParams=%7B%7D&image_ids=sg-11134207-82590-mw1q2cuq3285ab - size XXL. Do reach out to Marilyn at 81214654 if you wish to support them. Thank you!",
+    "name": "Nestle NAN OptiPRO 1 Premium Starter Baby Infant Formula Powder 1",
+    "description": "J was a premature baby who was born with multiple medical conditions. He had undergone various surgeries to correct his internal organs, removal of stoma bag and opening of an anus hole, shift his urinary tract to below his belly button, and opening of a hole in the chest to aid in breathing via a tube. 8yo J is fully dependent on a mainly formula-milk diet due to his condition. This is the prescribed diet by his doctor as he has difficulties digesting anything else. Your kind donation of a 3 to 6-month supply will make a big difference during this difficult time to the financially stressed family, as the father is the only breadwinner. J’s mother is currently unable to work as she is a full-time caregiver to J, who is totally dependent on her for all his living activities and needs.",
     "specifications": null,
     "contact": {
-      "org": "New Life Stories Limited",
-      "name": "Marilyn Heng",
-      "email": "marilyn@newlifestories.org.sg",
+      "org": "Hougang Sheng Hong Family Service Centre",
+      "name": "Jocelyn  Tan",
+      "email": "jocelyn@shenghong.org.sg",
       "phone": [
-        "81214654",
-        "63867688"
+        "62895022"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
-    "date": "05 Dec 2026"
+    "date": "08 Dec 2026"
+  },
+  {
+    "id": "163015",
+    "category": "Infant and Children Items",
+    "name": "S26 Newborn Milk",
+    "description": "A low-income family with a newborn who is currently experiencing housing displacement. The father works full-time as a gig worker, and despite their challenging circumstances, the family is doing their best to manage with their limited resources and provide for their newborn's daily needs while working towards greater housing and financial stability.",
+    "specifications": null,
+    "contact": {
+      "org": "South Central Community FSC Ltd",
+      "name": "Hanissah Abdullah",
+      "email": "hanissah@sccfsc.org.sg",
+      "phone": [
+        "64619200"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163014",
+    "category": "Infant and Children Items",
+    "name": "Dryperz Superdry Newborn",
+    "description": "A low-income family with a newborn who is currently experiencing housing displacement. The father works full-time as a gig worker, and despite their challenging circumstances, the family is doing their best to manage with their limited resources and provide for their newborn's daily needs while working towards greater housing and financial stability.",
+    "specifications": null,
+    "contact": {
+      "org": "South Central Community FSC Ltd",
+      "name": "Hanissah Abdullah",
+      "email": "hanissah@sccfsc.org.sg",
+      "phone": [
+        "64619200"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163005",
+    "category": "Infant and Children Items",
+    "name": "Diapers (Mama Poko XL pants, 2 packs)",
+    "description": "Client is a divorced single mother caring for two children from different marriages (M14 and M2), with M2 having recently undergone open-heart surgery. Client is experiencing financial difficulties, including multiple outstanding debts and arrears, and is seeking assistance with essential needs such as milk powder and diapers for M2.",
+    "specifications": null,
+    "contact": {
+      "org": "Allkin Family Service Centre @ Cheng San 445",
+      "name": "Nur Ain Afini Binte Hamdan",
+      "email": "nurainafini@allkin.org.sg",
+      "phone": [
+        "60384138",
+        "60384120"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
   },
   {
     "id": "153169",
@@ -3562,81 +2991,224 @@
     "date": "10 Nov 2026"
   },
   {
-    "id": "162145",
-    "category": "Infant and Children Items",
-    "name": "Milk Powder (Dulgro Stage 3)",
-    "description": "Client is a single mother of a 2 year old toddler looking for help with milk powder (Dulgro Stage 3) Client is still looking for employment currently and is experiencing financial hardship. If you are able to help, please contact Jessie at 9643 3400 or email jessielim@fycs.org. Thank you!",
+    "id": "163052",
+    "category": "Home Furnishing",
+    "name": "Plastic Chairs x3",
+    "description": "The client is an elderly individual with limited financial resources who is currently facing a pest infestation at home. Due to the infestation, the client recently disposed of furniture that had been affected by pests. As a result, the client requires assistance in obtaining replacement furniture for his living room. You may Whatsapp me at 88784697 directly.",
     "specifications": null,
-    "contact": {
-      "org": "Fei Yue Community Services - Restorative Care Department",
-      "name": "Jessie Lim",
-      "email": "jessielim@fycs.org",
-      "phone": [
-        "96433400",
-        "91708900"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "06 Nov 2026"
-  },
-  {
-    "id": "162135",
-    "category": "Infant and Children Items",
-    "name": "Huggies Dry Comfort XXL",
-    "description": "The client and her husband have two young children aged 5 and 2. As the father works as a Grab delivery driver with an irregular and unstable income, the client has taken on the primary caregiving responsibilities and is currently unable to seek employment. The family is facing financial difficulties and has limited capacity to meet the children’s daily needs. They are seeking donation support for diapers (Huggies Dry Comfort, XXL, >17kg) for their 2-year-old son, with a supply sufficient to last at least one month. This assistance would help ease the family’s financial burden and ensure that their young child’s essential hygiene needs are met.",
-    "specifications": null,
-    "contact": {
-      "org": "Allkin Family Service Centre @ Sengkang 223D",
-      "name": "Syamirul Azim",
-      "email": "syamirulazim@allkin.org.sg",
-      "phone": [
-        "63128100"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "06 Nov 2026"
-  },
-  {
-    "id": "162119",
-    "category": "Infant and Children Items",
-    "name": "Milk Powder and Diapers!",
-    "description": "Client is a young single parent of a toddler. Any support with milk powder and diapers for her child will help to ease her financial strains as she tries to manage between sustaining her part-time employment and fulfilling her caregiving role.",
-    "specifications": "Huggies Pants Size 2XL; Dugro Step 3",
     "contact": {
       "org": "AWWA Family Service Centre",
-      "name": "Farahlina Tan",
-      "email": "farahlina_tan@awwa.org.sg",
+      "name": "Ong Meichun",
+      "email": "meichun_ong@awwa.org.sg",
       "phone": [
-        "65119458",
+        "88784697",
         "65119456"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
-    "date": "06 Nov 2026"
+    "date": "08 Dec 2026"
   },
   {
-    "id": "162113",
-    "category": "Infant and Children Items",
-    "name": "Nutren Junior",
-    "description": "Family of six has two children with a medical condition requiring them to drink a specific milk to aid in their growth during recovery. Their financial assistance for the milk is still pending and they are on their final tin of milk.",
+    "id": "163051",
+    "category": "Home Furnishing",
+    "name": "Plastic Dining Table",
+    "description": "The client is an elderly individual with limited financial resources who is currently facing a pest infestation at home. Due to the infestation, the client recently disposed of furniture that had been affected by pests. As a result, the client requires assistance in obtaining replacement furniture for his home. You may Whatsapp me at 88784697 directly.",
     "specifications": null,
     "contact": {
-      "org": "MSF Social Service Office @ Sengkang, Serangoon &amp; Hougang",
-      "name": "Rachael Chung",
-      "email": "rachael_chung@msf.gov.sg",
+      "org": "AWWA Family Service Centre",
+      "name": "Ong Meichun",
+      "email": "meichun_ong@awwa.org.sg",
       "phone": [
-        "62319095",
+        "88784697",
+        "65119456"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "08 Dec 2026"
+  },
+  {
+    "id": "163021",
+    "category": "Home Furnishing",
+    "name": "Bunk bed - single on top, queen sized below",
+    "description": "Client is a single mother of 6 children aged 19 to 4 years old. 4 children (4, 7, 8 and 10 yo) are currently staying with her in the 2 room rental flat. 2 older teenage children stay with maternal grandparents due to lack of space in 2 room flat. Currently, client sleeps on a king sized mattress with 2 children in the bedroom, while 2 other kids sleep on a foldable mattress in living room. She hopes to get a bunk bed - single on top, queen sized below (1 child sleeps on top, 3 other children sleep at the bottom) so that all children can be in the bedroom together",
+    "specifications": null,
+    "contact": {
+      "org": "THK Family Service Centre @ Jurong",
+      "name": "Shree Ganga D/O Rajasagran",
+      "email": "ShreeGanga@thkmc.org.sg",
+      "phone": [
+        "88333080",
+        "67169466"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "162994",
+    "category": "Home Furnishing",
+    "name": "Shoe Rack (Plastic or Metal)",
+    "description": "The family comprises a young married couple with a one-year-old daughter residing in a 2-room HDB rental flat. The family is experiencing financial difficulties and is working towards achieving greater financial stability. Their existing wooden shoe rack has deteriorated and broken due to prolonged exposure to rain. The family would benefit from a plastic or rust-resistant metal shoe rack suitable for outdoor use. Assistance with delivery would also be appreciated.",
+    "specifications": null,
+    "contact": {
+      "org": "Whampoa Family Service Centre",
+      "name": "Harry Muhammad Shahari Bin Suhaimi",
+      "email": "harrysuhaimi@kkcs.org.sg",
+      "phone": [
+        "64854750"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "162903",
+    "category": "Home Furnishing",
+    "name": "3-seater sofa",
+    "description": "The client is a single mother with a 15-month-old daughter. Her spouse passed away in April this year, leaving her as the sole caregiver. Due to her daughter's health condition, she is currently unable to take up employment. The family is currently receiving support from SSO, and the child has also been enrolled in an SSA's milk and diaper programme. However, the current provisions remain insufficient to meet the child's needs as reported by the client. As the family is facing financial hardship, we kindly request that the donor also assist with the delivery of the donated items to the family's home.",
+    "specifications": null,
+    "contact": {
+      "org": "MSF Social Service Office @ Yishun",
+      "name": "Isaac Ching",
+      "email": "isaac_ching@msf.gov.sg",
+      "phone": [
+        "67579134",
         "18002220000"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
-    "date": "05 Nov 2026"
+    "date": "03 Dec 2026"
   },
   {
-    "id": "162109",
-    "category": "Infant and Children Items",
-    "name": "Baby diapers pants Size L (any brand)",
-    "description": "Client's daughter is a teenage mother, who gave birth in March 2025. She is currently further studying hence unable to work. Client is the sole breadwinner of the low income family. Family is in the midst of applying for longer term diapers support and is hoping to get some assistance in the meantime. If you have a suitable item and is able to support, please WhatsApp us at 6843 9619 thank you!",
+    "id": "162847",
+    "category": "Home Furnishing",
+    "name": "Kitchen Cabinet ( https://f31.sg/product/draniz-kitchen-cabinet-1/ or  https://f31.sg/product/kotza-kitchen-cabinet-3/)",
+    "description": "Client is a single mother to 3 sons. She is diagnosed with multiple health issues, mental health and is unemployed. \nThe household requires a kitchen cabinet as the current ones are breaking apart. \nThey hope to find something similar to this https://f31.sg/product/draniz-kitchen-cabinet-1/ or  https://f31.sg/product/kotza-kitchen-cabinet-3/",
+    "specifications": null,
+    "contact": {
+      "org": "Allkin Family Service Centre @ Cheng San 445",
+      "name": "Nur Ain Afini Binte Hamdan",
+      "email": "nurainafini@allkin.org.sg",
+      "phone": [
+        "60384138",
+        "60384120"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "01 Dec 2026"
+  },
+  {
+    "id": "162846",
+    "category": "Home Furnishing",
+    "name": "Wardrobe",
+    "description": "Single-parent mother just moved into her new rental flat with her 2-year-old son. Requires support in furnishing the home for the family. Parent still works to sustain herself and baby, but not able to afford new wardrobe to keep thing clothings neat and tidy.",
+    "specifications": "4 door wardrobe",
+    "contact": {
+      "org": "Allkin Family Service Centre @ Ang Mo Kio 230",
+      "name": "Norsiah Binte Mohd Basir",
+      "email": "norsiah@allkin.org.sg",
+      "phone": [
+        "60384100"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "01 Dec 2026"
+  },
+  {
+    "id": "162797",
+    "category": "Home Furnishing",
+    "name": "king sized bed frame (with full storage compartments below the bed)",
+    "description": "client is the primary caregiver of her two young children, aged 2 years and 5 months. Her husband is the sole breadwinner of the family and has a low income. As a result, the family is experiencing financial difficulties and is struggling to meet their basic needs. Family is in need of a bed.",
+    "specifications": "-",
+    "contact": {
+      "org": "Allkin Family Service Centre @ Cheng San 445",
+      "name": "Frank Lye Wei Bin",
+      "email": "franklye@allkin.org.sg",
+      "phone": [
+        "60384117",
+        "60384120"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "01 Dec 2026"
+  },
+  {
+    "id": "162785",
+    "category": "Home Furnishing",
+    "name": "Queen-sized mattress",
+    "description": "62-year-old senior lives with his wife and their 11-year-old son, who has autism. He has multiple medical conditions and has been certified medically unfit for work. As a result, his wife serves as the primary caregiver, and the family relies solely on financial assistance to meet their daily living expenses. Recently, his wife has been experiencing severe back pain. The couple is seeking a donation of a queen-sized firm mattress to provide better back support, as their current mattress is worn out and no longer suitable for use. If keen to donate, please contact Ms. Lin at 9846 7229. Thank you!\nLink: https://jiji.sg/spring-mattresses/13996-631189-dreamax-celium-core-cooling-firm-support-pocketed-spring-mattress.html",
+    "specifications": "Extra firm, queen sized, 10 inch",
+    "contact": {
+      "org": "Care Corner Senior Services Ltd",
+      "name": "Lin Hong Yue",
+      "email": "linhongyue@carecorner.org.sg",
+      "phone": [
+        "-",
+        "62536979"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "01 Dec 2026"
+  },
+  {
+    "id": "162745",
+    "category": "Home Furnishing",
+    "name": "king-size bed frame with storage",
+    "description": "The family consists of a single mother and her two school-going children. As the sole breadwinner, the mother is working hard to manage the household's finances while clearing outstanding debts. Due to their financial constraints, the family is seeking a donation of a king-size bed frame with storage, as their current bed frame is damaged on both sides and is no longer able to store items properly. Thank you.",
+    "specifications": null,
+    "contact": {
+      "org": "MSF Social Service Office @ Toa Payoh",
+      "name": "Regina Pua",
+      "email": "regina_pua@msf.gov.sg",
+      "phone": [
+        "67367647",
+        "67157503"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "30 Nov 2026"
+  },
+  {
+    "id": "162710",
+    "category": "Home Furnishing",
+    "name": "Cupboatd",
+    "description": "Elderly client with hoarding issues requires 2 lockable storage cupboards for the storage room after de-cluttering (heavy duty metal cupboards preferred as it’s easier to maintain). Currently, items are placed from floor to ceiling stacked on top of each other that poses a hazard to the elderly when she walks around the house.",
+    "specifications": "900 (Width) x 400 (Depth) x 1850 (Height)",
+    "contact": {
+      "org": "Fei Yue Family Service Centre @ Choa Chu Kang",
+      "name": "Leo Ching Ching June",
+      "email": "juneleo@fycs.org",
+      "phone": [
+        "69783014",
+        "67625215"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "27 Nov 2026"
+  },
+  {
+    "id": "162695",
+    "category": "Home Furnishing",
+    "name": "3-seaters Sofa Bed",
+    "description": "Family has 9 school-going children and finances are very tight in view of the large family size. As the children are growing up and there is space constraint in the bedrooms, the family is hoping to have a sofa bed. Thank you.",
+    "specifications": "3-Seater",
+    "contact": {
+      "org": "Fei Yue Family Service Centre @ Yew Tee",
+      "name": "Teo Xin Yi",
+      "email": "teoxinyi@fycs.org",
+      "phone": [
+        "64162161",
+        "64162162"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "26 Nov 2026"
+  },
+  {
+    "id": "161203",
+    "category": "Home Furnishing",
+    "name": "Toyogo plastic drawers",
+    "description": "Client is 70 years old residing with his nephew in a one room rental flat. Client is not working and relies on govt payouts for his basic needs. Due to ongoing violence in the household, Client is unable to tap on his nephew for support, and nephew has restricted Client's use to household items as well. These items requested would greatly help ensure that Client's belongings are kept safely and Client has access to more comfort within his home. If you have a suitable item please WhatsApp us at 6843 9619 thank you!",
     "specifications": null,
     "contact": {
       "org": "MWS Family Service Centre - Tampines",
@@ -3647,41 +3219,488 @@
       ]
     },
     "deliveryCostsCoveredByDonor": true,
-    "date": "05 Nov 2026"
+    "date": "26 Nov 2026"
   },
   {
-    "id": "162105",
-    "category": "Infant and Children Items",
-    "name": "Stage 3 and 4 milk powder (any brand)",
-    "description": "Family has 4 children (9mths ,1,2,3yo) Client is requesting for milk powder support for her children. Husband is the sole breadwinner with take home of about $2k per month to sustain houshold of 7. Family is hoping to get milk powder for the children. If you have a suitable item and is able to support, please WhatsApp us at 6843 9619 thank you!",
+    "id": "154391",
+    "category": "Home Furnishing",
+    "name": "2-seat Sofa Bed",
+    "description": "Family has 4 young children and only husband is working as mother has to focus on caregiving. Family needs a sofa bed so they are able to sleep in the living room due to tight space at home.",
+    "specifications": "Single-bed size, length preferably below 180",
+    "contact": {
+      "org": "MSF Social Service Office @ Toa Payoh",
+      "name": "Samuel Rajan David",
+      "email": "samuel_rajan_david@msf.gov.sg",
+      "phone": [
+        "62319671",
+        "67157503"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "26 Nov 2026"
+  },
+  {
+    "id": "162647",
+    "category": "Home Furnishing",
+    "name": "Medium wardrobe with doors",
+    "description": "Client is a single mother caring for a young daughter and elderly mother with Stage 4 renal failure. She does not have much savings left to get a wardrobe to store her mother's clothes.",
     "specifications": null,
     "contact": {
+      "org": "MSF Social Service Office @ Boon Lay",
+      "name": "Lina Amirah",
+      "email": "Lina_AMIRAH@msf.gov.sg",
+      "phone": [
+        "65928744",
+        "68678580"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "25 Nov 2026"
+  },
+  {
+    "id": "162632",
+    "category": "Home Furnishing",
+    "name": "Sofa Bed",
+    "description": "Family of three with a young daughter residing in a rental flat requires a sofa bed to replace their existing worn-out sofa. Both parents are currently experiencing employment instability and financial difficulties, with their limited income going towards household expenses and outstanding debts.\n\nA sofa bed in good and usable condition would provide the family with a comfortable space for seating and resting. The family would greatly appreciate assistance with delivery due to their financial constraints.",
+    "specifications": null,
+    "contact": {
+      "org": "Whampoa Family Service Centre",
+      "name": "Harry Muhammad Shahari Bin Suhaimi",
+      "email": "harrysuhaimi@kkcs.org.sg",
+      "phone": [
+        "64854750"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "25 Nov 2026"
+  },
+  {
+    "id": "162534",
+    "category": "Home Furnishing",
+    "name": "Cupboard",
+    "description": "They have difficulties purchasing furniture as they have very limited financial and can only afford basic needs. They hope to receive cupboard to place all their clothing as their current cupboard is broken",
+    "specifications": null,
+    "contact": {
+      "org": "Allkin Family Service Centre @ Cheng San 445",
+      "name": "Fahmi Bin Jazid",
+      "email": "fahmi@allkin.org.sg",
+      "phone": [
+        "60384207",
+        "60384120"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "23 Nov 2026"
+  },
+  {
+    "id": "162527",
+    "category": "Home Furnishing",
+    "name": "Kitchen Cabinet (Able to place gas tank in the cabinet & stove on top of cabinet)",
+    "description": "Client is a single mother who is taking care of her 3 young children. Due to her poor health and caregiving duties, she is currently unemployed. Family is allocated a rental flat recently and require household items for their flat. Client hopes to receive a kitchen cabinet that allows her to put gas tank in the cabinet and the stove on top.",
+    "specifications": null,
+    "contact": {
+      "org": "Allkin Family Service Centre @ Cheng San 445",
+      "name": "Fahmi Bin Jazid",
+      "email": "fahmi@allkin.org.sg",
+      "phone": [
+        "60384207",
+        "60384120"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "23 Nov 2026"
+  },
+  {
+    "id": "162492",
+    "category": "Home Furnishing",
+    "name": "Sofa Bed",
+    "description": "Single mother with chronic illness and living with her elderly father and 3 children in a 2 room rental flat.",
+    "specifications": null,
+    "contact": {
+      "org": "Trybe Limited",
+      "name": "Nadiah Binte Abdul Razak",
+      "email": "nadiah.razak@trybe.org",
+      "phone": [
+        "-",
+        "67841481"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "20 Nov 2026"
+  },
+  {
+    "id": "162466",
+    "category": "Home Furnishing",
+    "name": "Sofa (Pet friendly material)(to be delivered in late Jan/early Feb 2027)",
+    "description": "Family of 5 shifting out of their rental flat to their own resale flat. Parents are not high-income earners and do not have enough savings to purchase most appliances and furniture for themselves and their 3 school-going daughters. They can only receive the items in late Jan/early Feb 2027 as their current rental unit does not have sufficient space to hold the items until they shift out.",
+    "specifications": "4 seater sofa or larger",
+    "contact": {
+      "org": "MSF Social Service Office @ Boon Lay",
+      "name": "Lina Amirah",
+      "email": "Lina_AMIRAH@msf.gov.sg",
+      "phone": [
+        "65928744",
+        "68678580"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "19 Nov 2026"
+  },
+  {
+    "id": "162465",
+    "category": "Home Furnishing",
+    "name": "Extendable dining table with chairs (to be delivered in late Jan/early Feb 2027)",
+    "description": "Family of 5 shifting out of their rental flat to their own resale flat. Parents are not high-income earners and do not have enough savings to purchase most appliances and furniture for themselves and their 3 school-going daughters. They can only receive the items in late Jan/early Feb 2027 as their current rental unit does not have sufficient space to hold the items until they shift out.",
+    "specifications": "For 6 pax",
+    "contact": {
+      "org": "MSF Social Service Office @ Boon Lay",
+      "name": "Lina Amirah",
+      "email": "Lina_AMIRAH@msf.gov.sg",
+      "phone": [
+        "65928744",
+        "68678580"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "19 Nov 2026"
+  },
+  {
+    "id": "162463",
+    "category": "Home Furnishing",
+    "name": "Coffee table (to be delivered in late Jan/early Feb 2027)",
+    "description": "Family of 5 shifting out of their rental flat to their own resale flat. Parents are not high-income earners and do not have enough savings to purchase most appliances and furniture for themselves and their 3 school-going daughters. They can only receive the items in late Jan/early Feb 2027 as their current rental unit does not have sufficient space to hold the items until they shift out.",
+    "specifications": null,
+    "contact": {
+      "org": "MSF Social Service Office @ Boon Lay",
+      "name": "Lina Amirah",
+      "email": "Lina_AMIRAH@msf.gov.sg",
+      "phone": [
+        "65928744",
+        "68678580"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "19 Nov 2026"
+  },
+  {
+    "id": "162439",
+    "category": "Home Furnishing",
+    "name": "Single Bedframe with Pullout Bed Below",
+    "description": "For a family with 3 kids who is preparing for newly released inmate to return home.",
+    "specifications": null,
+    "contact": {
+      "org": "New Life Stories Limited",
+      "name": "Radiant Chua",
+      "email": "radiant@newlifestories.org.sg",
+      "phone": [
+        "88761852",
+        "63867688"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "18 Nov 2026"
+  },
+  {
+    "id": "159504",
+    "category": "Home Furnishing",
+    "name": "kitchen cabinet",
+    "description": "HDB recently upgraded client's public rental flat from 1 room to 2 room because she is sole caregiver to many kids, so she needs help with furnishing",
+    "specifications": "roughly (81cm L x 40cm W x 81cm H)",
+    "contact": {
       "org": "MWS Family Service Centre - Tampines",
-      "name": "Han Wen Ting",
-      "email": "hanwenting@mws.sg",
+      "name": "Nur Afiqah Binte Mohd Saidali",
+      "email": "nurafiqahsaidali@mws.sg",
       "phone": [
         "67872001"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
-    "date": "05 Nov 2026"
+    "date": "17 Nov 2026"
   },
   {
-    "id": "162095",
-    "category": "Infant and Children Items",
-    "name": "Dumex Dulac Infant Milk Formula - Step 2",
-    "description": "Client just gave birth in March 2026 and has medical issues. She was due for a major surgery in November. Client has not been able to work with her health issues. Client has two older children with special needs. Client's husband could not work full-time as he has to care for the baby when Client is in hospital.",
+    "id": "159395",
+    "category": "Home Furnishing",
+    "name": "Kitchen Cabinet",
+    "description": "Client is 21yo and just recently got granted her own HDB rental flat in July 2026 after rough sleeping for a period as she was being kicked out of her husband's & FOO's place. Client is also diagnosed with mental health condition and hopes to rebuild her life after moving in to her own rental flat. As she is currently unfit for work due to her mental health condition, she does not have the finances to afford the furnishings needed for her new home.",
     "specifications": null,
     "contact": {
-      "org": "Cornerstone Community Services",
-      "name": "Esther Yeo",
-      "email": "case@cornerstoneservices.org.sg",
+      "org": "MWS Family Service Centre - Tampines",
+      "name": "Nur Afiqah Binte Mohd Saidali",
+      "email": "nurafiqahsaidali@mws.sg",
       "phone": [
-        "63448063"
+        "67872001"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
-    "date": "05 Nov 2026"
+    "date": "17 Nov 2026"
+  },
+  {
+    "id": "162392",
+    "category": "Home Furnishing",
+    "name": "2x 2-door wardrobe",
+    "description": "Two shelter tenants, one in their late 40s and the other in their early 50s, will be moving to their rental flat in early December 2026. One of them is unable to work due to newly diagnosed health condition and the other is earning irregular income. Therefore, their limited financial means hinder their ability to furnish their home adequately, including securing a proper wardrobe for clothing storage.",
+    "specifications": "80x48x183cm",
+    "contact": {
+      "org": "Allkin Transitional Shelter",
+      "name": "Jeremy yap",
+      "email": "jeremyyap@allkin.org.sg",
+      "phone": [
+        "60384220",
+        "62728528"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "16 Nov 2026"
+  },
+  {
+    "id": "162391",
+    "category": "Home Furnishing",
+    "name": "Sofa Bed",
+    "description": "Family of four residing in a 2-room HDB rental flat with two young children who have complex medical and caregiving needs. The household faces financial difficulties due to irregular income and significant caregiving responsibilities.\n\nThe family is requesting a sofa bed to be placed in their living room to provide additional space for resting while attending to the children's needs.\n\nA second-hand sofa bed in good, usable condition would be greatly appreciated.",
+    "specifications": null,
+    "contact": {
+      "org": "Whampoa Family Service Centre",
+      "name": "Harry Muhammad Shahari Bin Suhaimi",
+      "email": "harrysuhaimi@kkcs.org.sg",
+      "phone": [
+        "64854750"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "16 Nov 2026"
+  },
+  {
+    "id": "162382",
+    "category": "Home Furnishing",
+    "name": "White Paint (5 Litre)",
+    "description": "I would like to seek paint donation for a client who is a single mother and has recently been laid off from work. She is currently facing financial difficulties while supporting her teenage son. The paint would help to make their home more comfortable during this challenging period. Thank you!",
+    "specifications": null,
+    "contact": {
+      "org": "THK Family Service Centre @ Tanjong Pagar",
+      "name": "Norlizawati Binte Hamid",
+      "email": "norlizawati@thkmc.org.sg",
+      "phone": [
+        "62706711"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "16 Nov 2026"
+  },
+  {
+    "id": "162316",
+    "category": "Home Furnishing",
+    "name": "2XWardrobes",
+    "description": "Family of 4 moving to rental flat. Eldest son just started working and is cash strapped and youngest son is still in school. Mother is certified unfit to work and father is the caregiver. If you are interested to help this family with 2 wardrobes. Please what's app family coach Christopher at 62319504. Thank you",
+    "specifications": "H180cm W100cm",
+    "contact": {
+      "org": "MSF Social Service Office @ Kreta Ayer",
+      "name": "Christopher Pang",
+      "email": "christopher_pang@msf.gov.sg",
+      "phone": [
+        "62319504",
+        "1800-222-0000"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "13 Nov 2026"
+  },
+  {
+    "id": "162304",
+    "category": "Home Furnishing",
+    "name": "Mattress and bed guard rail",
+    "description": "The elderly client has multiple chronic health conditions and chronic pain, contributing to her chronic sleep issue. Having a good mattress can aid in a better quality of sleep and help with her sleep issue. A bed guard rail can also help to provide some support in lifting herself up to a sitting position.",
+    "specifications": null,
+    "contact": {
+      "org": "NTUC Health Co-operative Limited",
+      "name": "Zoe Lee",
+      "email": "zoe.l1@ntuchealth.sg",
+      "phone": [
+        "94552166",
+        "67156715"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "12 Nov 2026"
+  },
+  {
+    "id": "162301",
+    "category": "Home Furnishing",
+    "name": "Small wardrobe",
+    "description": "Family has 1 toddler and 1 school-going child shifting into rental flat unit. They do not have enough savings to buy basic required furnitures.",
+    "specifications": null,
+    "contact": {
+      "org": "MSF Social Service Office @ Boon Lay",
+      "name": "Lina Amirah",
+      "email": "Lina_AMIRAH@msf.gov.sg",
+      "phone": [
+        "65928744",
+        "68678580"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "12 Nov 2026"
+  },
+  {
+    "id": "162265",
+    "category": "Home Furnishing",
+    "name": "king sized bed frame (preferably with storage compartments below the bed)",
+    "description": "client is the primary caregiver of her two young children, aged 2 years and 5 months. Her husband is the sole breadwinner of the family and has a low income. As a result, the family is experiencing financial difficulties and is struggling to meet their basic needs. Family is in need of a bed.",
+    "specifications": "-",
+    "contact": {
+      "org": "Allkin Family Service Centre @ Cheng San 445",
+      "name": "Frank Lye Wei Bin",
+      "email": "franklye@allkin.org.sg",
+      "phone": [
+        "60384117",
+        "60384120"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "12 Nov 2026"
+  },
+  {
+    "id": "162255",
+    "category": "Home Furnishing",
+    "name": "Storage box",
+    "description": "",
+    "specifications": null,
+    "contact": {
+      "org": "THK Family Service Centre @ Bedok North",
+      "name": "Low Kim Yong",
+      "email": "lowkimyong@thkmc.org.sg",
+      "phone": [
+        "81883314",
+        "64491440"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "11 Nov 2026"
+  },
+  {
+    "id": "162230",
+    "category": "Home Furnishing",
+    "name": "Kitchen Cabinet",
+    "description": "Client is a single mother to 3 sons. She is diagnosed with multiple health issues, mental health and is unemployed. \nThe household requires a kitchen cabinet as the current ones are breaking apart. \nThey hope to find something similar to this https://f31.sg/product/draniz-kitchen-cabinet-1/ or  https://f31.sg/product/kotza-kitchen-cabinet-3/",
+    "specifications": null,
+    "contact": {
+      "org": "Allkin Family Service Centre @ Cheng San 445",
+      "name": "Nur Ain Afini Binte Hamdan",
+      "email": "nurainafini@allkin.org.sg",
+      "phone": [
+        "60384138",
+        "60384120"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "11 Nov 2026"
+  },
+  {
+    "id": "162226",
+    "category": "Home Furnishing",
+    "name": "Sofa Bed",
+    "description": "Family is living in a rental flat and requires a sofa bed for their child (11/F).\n\nFamily has provided the carousell link for purchase: https://carousell.app.link/Zd2IM7O3X7b \n\nLooking for donor for sofa donation and delivery of sofa to family.",
+    "specifications": "Please refer to carousell link",
+    "contact": {
+      "org": "Montfort Care Family Service (Telok Blangah)",
+      "name": "Muhammad Akhbar Bin Abdul Rahman",
+      "email": "akhbar.rahman@montfortcare.org.sg",
+      "phone": [
+        "91278495",
+        "62708327"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "11 Nov 2026"
+  },
+  {
+    "id": "162171",
+    "category": "Home Furnishing",
+    "name": "Small fans",
+    "description": "Client is a mother to 7 children. She has been suffering from long-term depression and is deemed unfit for employment by her doctor. The husband is the sole breadwinner in the family but has an unstable income. The family is requesting 2 small fans to support the household’s daily needs.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Family Services SSO @ Taman Jurong",
+      "name": "Rachel Kong",
+      "email": "rachelkong@fycs.org",
+      "phone": [
+        "69783108",
+        "62672900"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "09 Nov 2026"
+  },
+  {
+    "id": "157801",
+    "category": "Others",
+    "name": "4 wheel medium trolley",
+    "description": "4 wheel medium sized trolley with lid\n73/F single elderly staying in a rental flat hopes to have a new 4 wheel medium trolley with lid for her marketing needs. She also uses it to put her items and medications on the MRT or bus when she goes for her medical follow-ups.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Family Service Centre @ Yew Tee",
+      "name": "Kee Poh Lu",
+      "email": "keepohlu@fycs.org",
+      "phone": [
+        "66901016",
+        "64162162"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163023",
+    "category": "Others",
+    "name": "Bicycle(for adult) and black delivery bag",
+    "description": "Client(m/31) presented with debt issues and financial stressors. Client is unemployed and is actively seeking for employment but has been unsuccessful. Client used to be the sole breadwinner for the family of 4( wife and 3 school going children). Client hopes to work as Foodpanda while waiting to seek for a permanent job.",
+    "specifications": null,
+    "contact": {
+      "org": "THK Family Service Centre @ Jurong",
+      "name": "Shree Ganga D/O Rajasagran",
+      "email": "ShreeGanga@thkmc.org.sg",
+      "phone": [
+        "88333080",
+        "67169466"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163010",
+    "category": "Others",
+    "name": "Neccessities",
+    "description": "I am writing to seek donation support on behalf of an elderly male client whom I am currently supporting. He is 77 years old, lives alone and is physically frail.\n\nDue to his advanced age, ongoing health conditions and challenges with incontinence, he is no longer able to work and currently has no source of income. Despite being prudent with his expenses and making every effort to stretch his limited resources, he continues to face significant financial difficulties in meeting his daily living needs, particularly in purchasing groceries and essential household items.\n\nThe prolonged financial strain has also affected his emotional and psychological well-being, further adding to the challenges he faces in managing his daily life independently.\n\nWith his consent, We would be sincerely grateful for any support that Pass-It-On may be able to provide in the form of groceries and basic necessities. Such assistance would help alleviate his financial burden and provide him with greater peace of mind in meeting his essential daily needs.\n\nThe requested items are listed below:\n\n1.Bread – 1 loaf\n2.Ayam Brand Sardines (155g per can) – 5 cans\n3.AAA Preserved Vegetables Olives (180g per bottle) – 5 bottles\n4.Pork Mince with Bean Paste (180g per can) – 10 cans\n5.100PLUS Zero Sugar (cans) – 2 cartons\n6.Khong Guan Top Choice Assorted Biscuits (1.2kg per tin) – 1 tin\n7.FairPrice Adult Ultra Taped Diapers (Size L) – 3 packs\n8.Eggs – 1 tray (30 eggs)\n9.Milo powder without milk – 1 pack/tin\n10.Spiced Pork Cubes (canned) – 10 cans\n\nYour generosity and support would go a long way towards easing his financial difficulties and improving his quality of life. Every contribution, regardless of the amount, would be greatly appreciated.\n\nThank you very much for your time, kind consideration and continued efforts in supporting vulnerable individuals and families in our community.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Community Services - Mental Health",
+      "name": "Chris Tan",
+      "email": "tanyonghong@fycs.org",
+      "phone": [
+        "96424877",
+        "64712022"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163003",
+    "category": "Others",
+    "name": "Washing Machine Detergent / Shower Gel",
+    "description": "Items Requested:\n\nSensitive / Fragrance-Free Liquid Laundry Detergent (e.g., Persil Sensitive, Seventh Generation Free & Clear, or Tide Free & Gentle) — [2 bottles / refill packs]\n\nGentle / Hypoallergenic Shower Gel or Body Wash (e.g., QV Gentle Wash, Cetaphil Ultra Gentle Body Wash, Ceradan Wash, or Dove Sensitive Skin) — [1–2 bottles]\n\nMild / Sensitive Scalp Shampoo (e.g., Sebamed Everyday Shampoo, Ryo Sensitive Scalp Care, or Klorane Peony Shampoo) — [1–2 bottles]\n\nDescription & Reason for Request:\n\nAppealing for hypoallergenic, fragrance-free personal care and laundry essentials for an elderly/low-income client who develops skin rashes and irritation from regular scented products (such as Dynamo laundry detergent and strongly perfumed soaps).\n\nLaundry Detergent: Fragrance-free, dye-free liquid detergent (please no standard Dynamo).\n\nShower Gel / Body Wash: Soap-free, fragrance-free, or hypoallergenic wash (e.g., QV Gentle Wash, Cetaphil, Ceradan, Suu Balm, or Dove Sensitive).\n\nShampoo: Mild, pH-balanced shampoo for sensitive scalps (e.g., Sebamed Everyday Shampoo, Ryo Sensitive Scalp, or gentle/baby-safe formulas).\n\nBrand-new, unopened bottles or refill packs would be deeply appreciated.\n\nDelivery / Collection Details:\n\nPreferred Mode: Direct delivery to client's residence / Drop-off at centre\n\nContact: Please WhatsApp Ryan at 88003073 to arrange delivery details and timing.",
+    "specifications": "Nil",
+    "contact": {
+      "org": "Hua Mei Care Management Service of TSAO Foundation",
+      "name": "Ryan Sim",
+      "email": "ryansim@tsaofoundation.org",
+      "phone": [
+        "65939576",
+        "65939596"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
   },
   {
     "id": "162946",
@@ -4041,23 +4060,6 @@
     "date": "24 Nov 2026"
   },
   {
-    "id": "162580",
-    "category": "Others",
-    "name": "Oceanarium Tickets",
-    "description": "Family is a low-income family who just shifted to a purchase flat from a rental flat. Father is the sole breadwinner of the family and eldest child who is in secondary school, has selective mutism. Trip to Oceanarium will be an opportunity for family to bond during this holiday season.",
-    "specifications": "3 Adult, 1 Child Tickets",
-    "contact": {
-      "org": "Fei Yue Community Services - HEART @ Fei Yue",
-      "name": "Ho Chao See Sophie",
-      "email": "sophieho@fycs.org",
-      "phone": [
-        "68199170"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": false,
-    "date": "23 Nov 2026"
-  },
-  {
     "id": "162566",
     "category": "Others",
     "name": "Lille Grey Suprem Fit Maxi Diapers",
@@ -4363,77 +4365,6 @@
     "date": "11 Nov 2026"
   },
   {
-    "id": "162132",
-    "category": "Others",
-    "name": "Andriod Phone",
-    "description": "Client and her husband are both currently working cash-only job to make ends meet for her family. Her mobile phone is faulty and she is unable to call/text from time to time, affecting her communications with her employer from time to time. Client wishes to get a working andriod phone to better liaise work arrangement.",
-    "specifications": "Any andriod phone",
-    "contact": {
-      "org": "MSF Social Service Office @ Kreta Ayer",
-      "name": "Shirley Lee",
-      "email": "shirley_lee@msf.gov.sg",
-      "phone": [
-        "68590877",
-        "1800-222-0000"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "06 Nov 2026"
-  },
-  {
-    "id": "162100",
-    "category": "Others",
-    "name": "Mobile Phone",
-    "description": "The client is requesting assistance to obtain a mobile phone for his 6-year-old son. The phone would enable the client to maintain contact with his child when he is outdoors with neighbours, supporting the child's safety. It would also provide access to age-appropriate educational applications to support the child's learning and development.\n\nThe family is currently experiencing financial hardship following the client's recent job loss due to an accident. Client’s wife is also taking unpaid leave due to health reasons. Hence, the household continues to face significant financial strain as they balance existing debts and daily living expenses. As such, purchasing a phone at this time is beyond the family's means.",
-    "specifications": null,
-    "contact": {
-      "org": "Sembawang Family Service Centre",
-      "name": "Sakhara Lana Binte Mohammad",
-      "email": "sakharalana@sfsc.org.sg",
-      "phone": [
-        "67547050"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "05 Nov 2026"
-  },
-  {
-    "id": "162096",
-    "category": "Others",
-    "name": "Nestle Nutren Junior Powder (Vanilla)",
-    "description": "Clients are a 2- & 3-year-old male who are diagnosed with Retinoblastoma. They stay with their parents and 2 other siblings. Family is struggling financially with only 1 sole income earner. Milk consumption is essential for the clients to supplement their growth and development during and after their treatment. The estimated usage is 2 tins per week (8 tins monthly). A similar item can be found here for your reference: https://shopee.sg/Nestle-Nutren-Junior-Powder-800g-i.221181.29969444461",
-    "specifications": "Nestle Nutren Junior Powder (Vanilla)",
-    "contact": {
-      "org": "AIN Society",
-      "name": "Nur'Ain Binte Mohamed Said",
-      "email": "nurain@ainsociety.org.sg",
-      "phone": [
-        "68485116",
-        "68485166"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "05 Nov 2026"
-  },
-  {
-    "id": "162093",
-    "category": "Others",
-    "name": "footwear",
-    "description": "The elderly client has physical impairment that is still affecting her psycho-emotional well-being as she grieves over her loss of independence and earning capacity/employability. \n\nAs her feet are of different sizes, she needs a pair of covered shoes with good support, stability and cushioning, as well as a pair of sandals of good support, stability and cushioning for daily use. \n\nShe wears size 6 and 8 for each feet respectively.",
-    "specifications": null,
-    "contact": {
-      "org": "NTUC Health Co-operative Limited",
-      "name": "Zoe Lee",
-      "email": "zoe.l1@ntuchealth.sg",
-      "phone": [
-        "94552166",
-        "67156715"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "05 Nov 2026"
-  },
-  {
     "id": "159110",
     "category": "Learning Aids",
     "name": "Laptop (Used)",
@@ -4502,6 +4433,42 @@
     },
     "deliveryCostsCoveredByDonor": true,
     "date": "19 Nov 2026"
+  },
+  {
+    "id": "163048",
+    "category": "Leisure and Healthy Lifestyle",
+    "name": "Keyboard",
+    "description": "This is a family of 5 with 3 young children. The mother is unemployed and expecting her fourth child. the family is a low-income household receiving MSF’s Short-to-Medium-Term Assistance (SMTA).\none of the children enjoys playing the keyboard. He practises at school and takes the initiative to learn new songs through YouTube tutorials.\nThe family is currently unable to afford a keyboard. a pre-loved keyboard would give him the chance to practise regularly at home, build on what he has learnt and continue developing his interest in music.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Community Services - HEART @ Fei Yue",
+      "name": "Hana Tyebally",
+      "email": "hanatyebally@fycs.org",
+      "phone": [
+        "65138719",
+        "68199170"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "08 Dec 2026"
+  },
+  {
+    "id": "162993",
+    "category": "Leisure and Healthy Lifestyle",
+    "name": "Donations basic household items (URGENT!)",
+    "description": "*Interested donors please WHATSAPP 96183516/ OR EMAIL to liaise. 96yo low income elderly client living alone with a helper requires basic household items. Caseworker is looking for some assistance to help client. Thank you!",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Community Services - Mental Health",
+      "name": "Mindy Choo",
+      "email": "mindychoo@fycs.org",
+      "phone": [
+        "60117651",
+        "64712022"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
   },
   {
     "id": "162890",
@@ -4610,6 +4577,23 @@
     "date": "17 Nov 2026"
   },
   {
+    "id": "163055",
+    "category": "Kitchen Utility Items",
+    "name": "Gas stove top",
+    "description": "Single mother of 3, just got a new rental flat, she requires support to make a home of her new apartment for herself and her children. Requesting a stove top for cylinder gas to be able to cook at home",
+    "specifications": null,
+    "contact": {
+      "org": "New Life Stories Limited",
+      "name": "Theresa Maria Ambrose",
+      "email": "theresa@newlifestories.org.sg",
+      "phone": [
+        "63867688"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "08 Dec 2026"
+  },
+  {
     "id": "161775",
     "category": "Kitchen Utility Items",
     "name": "Burner Gas Stove",
@@ -4714,6 +4698,24 @@
     "date": "12 Nov 2026"
   },
   {
+    "id": "163040",
+    "category": "Medical Aids",
+    "name": "tim.chew@ntuchealth.sg",
+    "description": "Blood Pressure Measuring Machine\nClient(71)Female, staying with husband(74) and son(40) in a 2- room rental flat. Client is bed-bounced cared by her husband while her son is working as part-time grab food deliveryman. The BP machine is important as she required to monitor her BP daily. Her current BP machine is defective. Looking for a used and functional BP machine. Thank you.",
+    "specifications": null,
+    "contact": {
+      "org": "NTUC Health Co-operative Limited",
+      "name": "Tim Chew",
+      "email": "tim.chew@ntuchealth.sg",
+      "phone": [
+        "94879583",
+        "67156715"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": false,
+    "date": "08 Dec 2026"
+  },
+  {
     "id": "162848",
     "category": "Medical Aids",
     "name": "Adult diapers, XS, any brand [2 packs]",
@@ -4784,41 +4786,6 @@
     },
     "deliveryCostsCoveredByDonor": true,
     "date": "01 Dec 2026"
-  },
-  {
-    "id": "162765",
-    "category": "Medical Aids",
-    "name": "Ensure Life Strength Pro Milk Tin (800g)",
-    "description": "My client is a single mother, who is unemployed due to her medical conditions. She is expected to consume the ensure life strength pro milk on a daily basis due to her medical conditions, but is unable to afford them due to her financial situation and caring for her 10 year old daughter. Your donation would greatly support her. Thank you!",
-    "specifications": "Any flavour, preferably vanilla",
-    "contact": {
-      "org": "THK Family Service Centre @ Tanjong Pagar",
-      "name": "Norlizawati Binte Hamid",
-      "email": "norlizawati@thkmc.org.sg",
-      "phone": [
-        "62706711"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "30 Nov 2026"
-  },
-  {
-    "id": "162616",
-    "category": "Medical Aids",
-    "name": "Adult Diapers – M size",
-    "description": "Client is a 60 year old woman who suffered from a spinal injury 20 years ago and from a stroke in 2023. She is recovering and has medical follow-ups at the polyclinic every 3 months. She can perform activities of daily living on her own, but with some limitations in mobility. Client moves around outside with the aid of a wheelchair. Her poor health and mobility limit the options of jobs that she can apply. This has impacted her finances and hence she would benefit from diaper donations to help meet her ongoing care needs.",
-    "specifications": null,
-    "contact": {
-      "org": "MWS Family Service Centre - Sengkang West",
-      "name": "Ng Yan Ting",
-      "email": "ngyanting@mws.sg",
-      "phone": [
-        "64855501",
-        "64855500"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "24 Nov 2026"
   },
   {
     "id": "162605",
@@ -4965,22 +4932,74 @@
     "date": "11 Nov 2026"
   },
   {
-    "id": "162900",
+    "id": "163031",
     "category": "Mobility Aids",
     "name": "Wheelchair",
-    "description": "Client is an 81 years old single male senior with Parkinson's Disease living alone. He suffers from severe tremors which significantly affects his mobility. As such, having a wheelchair will ease his mobility in the community especially when going for medical appointments to ensure that he gets regular check up and treatments to manage his condiitons to maintain his independence in community.\n\nYour support will be greatly appreciated. If interested in supporting my client, please kindly contact Ruby @ 8853 3823 for the arrangements. Thank you so much",
+    "description": "Client is in her 40s and is presently the caregiver to two sons with special needs and her husband who is diagnosed with dementia. Husband has recently been admitted to a nursing home. Client is not employed. Client had injured her back recently and requires a wheelchair to move around as walking is possible but extremely painful. If possible, client is looking for a lightweight and foldable wheelchair.\nKindly call in to 67951008 to look for my covering officer to liaise as I will be away from 8/12/-15/12. Thank you.",
     "specifications": null,
     "contact": {
-      "org": "THK Cluster Support @ Geylang",
-      "name": "Lee Jia Xun",
-      "email": "lee.jiaxun@thkmc.org.sg",
+      "org": "Viriya Community Services - Whispering Hearts Family Service Centre",
+      "name": "Hannah Low",
+      "email": "hannah@viriya.org.sg",
       "phone": [
-        "85008594",
-        "68461228"
+        "67951008"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
-    "date": "03 Dec 2026"
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163030",
+    "category": "Mobility Aids",
+    "name": "Wheelchair",
+    "description": "Client is in her 40s and is presently the caregiver to two sons with special needs and her husband who is diagnosed with dementia. Husband has recently been admitted to a nursing home. Client is not employed. Client had injured her back recently and requires a wheelchair to move around as walking is possible but extremely painful. If possible, client is looking for a lightweight and foldable wheelchair.",
+    "specifications": "NIL",
+    "contact": {
+      "org": "Viriya Community Services - Whispering Hearts Family Service Centre",
+      "name": "Hannah Low",
+      "email": "hannah@viriya.org.sg",
+      "phone": [
+        "67951008"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "163004",
+    "category": "Mobility Aids",
+    "name": "bed guard rail",
+    "description": "The single elderly lady living alone in a 2-room HDB rental flat with her helper, requires a bed guard rail to provide support when she gets up from her bed, as she is prone to falls and losing her balance.",
+    "specifications": null,
+    "contact": {
+      "org": "NTUC Health Co-operative Limited",
+      "name": "Zoe Lee",
+      "email": "zoe.l1@ntuchealth.sg",
+      "phone": [
+        "94552166",
+        "67156715"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
+  },
+  {
+    "id": "162991",
+    "category": "Mobility Aids",
+    "name": "Manual Wheelchair",
+    "description": "Mr Tan Kim Soon is an 80-year-old elderly gentleman who lives alone in a 1 room rental flat. He has multiple chronic medical conditions, including End-Stage Renal Failure on thrice-weekly haemodialysis, Type 2 Diabetes Mellitus, ischaemic heart disease, hypertension, hyperlipidaemia, chronic anaemia, gout, and treated active pulmonary tuberculosis. He was recently hospitalised following hypoglycaemia and has experienced functional decline associated with his complex medical conditions. He needs a wheelchair to bring him for medical appointments.",
+    "specifications": "width: 46cm",
+    "contact": {
+      "org": "St Luke's Eldercare Ltd - HQ",
+      "name": "Katherine Ting",
+      "email": "katherinespting@slec.org.sg",
+      "phone": [
+        "67172777",
+        "63909368"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026"
   },
   {
     "id": "162883",
