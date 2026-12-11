@@ -33,6 +33,28 @@
     "category": "Attires/Clothings"
   },
   {
+    "id": "163171",
+    "name": "Midea Dryer",
+    "description": "Well used dryer for donations",
+    "location": null,
+    "validTill": "09 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Electrical Home Appliances"
+  },
+  {
+    "id": "163160",
+    "name": "Ogawa Foot Massager",
+    "description": "Cleaned foot massage to give away. Still in good condition.",
+    "location": null,
+    "validTill": "09 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Electrical Home Appliances"
+  },
+  {
     "id": "163063",
     "name": "5.5L Mayer Air Fryer",
     "description": "Pre-loved 5.5L Mayer Air Fryer in perfectly good condition.",
@@ -58,7 +80,7 @@
     "id": "163146",
     "name": "Queen Bedroom Set with dresser mirror and 2 side tables",
     "description": "Queen bedroom set with dresser, mirror and 2 side tables. Mattress not included.",
-    "location": null,
+    "location": "Pasir Ris Dr1",
     "validTill": "13 Dec 2026",
     "ageInYears": 4,
     "dimensions": null,
@@ -99,17 +121,6 @@
     "category": "Home Furnishing"
   },
   {
-    "id": "163017",
-    "name": "Foldable Table",
-    "description": "Foldable, sturdy table can be used as a dining table or for work. It's rarely used since it's kept in storage.",
-    "location": "Bouna Vista, Clementi, Dover, Hong Leong Garden, Pasir Panjang, West Coast",
-    "validTill": "12 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": "58 x 88 cm",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
     "id": "163006",
     "name": "1.4m writing table",
     "description": "from IKEA",
@@ -128,17 +139,6 @@
     "validTill": "06 Jan 2027",
     "ageInYears": 3,
     "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163106",
-    "name": "Sofa Bed Ikea Vallentuna 2x",
-    "description": "2 x Sofa 100×80×46 cm. \n\nWhen expand Bed width and length 80×200 cm\nBed has never been used. Sofa is hardly used as working adults seldom at home ;\nnon smokers no kids no pets home.",
-    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
-    "validTill": "14 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": "100x80x46",
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -187,39 +187,6 @@
     "category": "Home Furnishing"
   },
   {
-    "id": "162967",
-    "name": "Rattan Arm Chair",
-    "description": "Seat height is 43cm\nVery new, sat on less than 10 times since purchase.",
-    "location": "Pasir Ris, Simei, Tampines",
-    "validTill": "31 Dec 2026",
-    "ageInYears": 2,
-    "dimensions": "120 x 88 x 65cm",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "162930",
-    "name": "Minimalist White Coffee Table with Storage Shelf",
-    "description": "- Minimalist white design fits any decor\n- Features a handy bottom shelf for extra storage\n- Sturdy and stable build\n- Compact size, ideal for studio units or small living rooms\n- Easy to wipe clean and maintain",
-    "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-    "validTill": "11 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": "80x40x42",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "162929",
-    "name": "Study Desk",
-    "description": "- Spacious surface: Fits dual monitors or a large gaming rig\n- Design: Rustic wood grain finish with a sturdy black metal frame\n- Aesthetic: Clean, modern look suitable for any home office or bedroom\n- Quality: Solid build and very stable",
-    "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-    "validTill": "11 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": "160x60x74",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
     "id": "162912",
     "name": "Table with 2 chairs and bench",
     "description": "Table with 2 chairs and bench. It can be used as study table or dining table.",
@@ -227,17 +194,6 @@
     "validTill": "02 Jan 2027",
     "ageInYears": 4,
     "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "162911",
-    "name": "coffee table",
-    "description": "Coffee Table",
-    "location": "Bishan",
-    "validTill": "15 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": "100 x 70 x 40",
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -260,17 +216,6 @@
     "validTill": "13 Dec 2026",
     "ageInYears": 4,
     "dimensions": "80cmX 140cm x 72cm",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "162891",
-    "name": "Jumi Study Table",
-    "description": "Muji study table. Working adult couple with no pets, no children, non smoker thus relatively great condition.",
-    "location": "Redhill",
-    "validTill": "13 Dec 2026",
-    "ageInYears": 3,
-    "dimensions": "55x110x70",
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -416,17 +361,6 @@
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
-  },
-  {
-    "id": "163137",
-    "name": "Imani i2 plus breast pump",
-    "description": "Like new condition. Used less than 5 times as not suitable for me. \n\nExtra cups provided",
-    "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
-    "validTill": "09 Jan 2027",
-    "ageInYears": 3,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Infant and Children Items"
   },
   {
     "id": "163061",
@@ -770,6 +704,28 @@
     "category": "Medical Aids"
   },
   {
+    "id": "163169",
+    "name": "New Shower Chair",
+    "description": "The item is quite new and hardly use",
+    "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
+    "validTill": "09 Jan 2027",
+    "ageInYears": 1,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Mobility Aids"
+  },
+  {
+    "id": "163168",
+    "name": "Electric Bed for elderly",
+    "description": "There is no expiry date for the hospital bed and still in working condition",
+    "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
+    "validTill": "09 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Mobility Aids"
+  },
+  {
     "id": "163072",
     "name": "Mobility wheelchair commode",
     "description": "Is almost like brand new, use less than 7x. And there is no option for me to choose, hope the social helper can help me to take to the needy or VWO. We do not have the transport to send to the needy or VWO. Hence i just click the option which does not have my choice which I do not want. We sincerely wish to donate out to those in need. Please contact me when this application is approved. Thanks.",
@@ -878,6 +834,17 @@
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Mobility Aids"
+  },
+  {
+    "id": "163172",
+    "name": "Brand New Milk Candies in box",
+    "description": "HI! We have approximately 10 boxes of brand new milk candies in beautiful metal tins and paper bags to pass to any children’s home or charity. Either we drop off if not too far around Bukit Merah, Tiong Bahru, Outram or can the charity or social worker let me know where is the location for delivery?",
+    "location": "Anson, Chinatown, Shenton Way, Tanjong Pagar",
+    "validTill": "19 Dec 2026",
+    "ageInYears": 1,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Others"
   },
   {
     "id": "163066",

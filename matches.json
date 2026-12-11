@@ -1,5 +1,39 @@
 [
   {
+    "id": "163150",
+    "category": "Electrical Home Appliances",
+    "name": "TV",
+    "description": "A family of four, including a three-year-old and an infant, recently moved into a two-room rental flat. One parent is the sole breadwinner, working as a delivery person while providing care, while the other parent is currently incarcerated.",
+    "specifications": "50 to 55 inches",
+    "contact": {
+      "org": "MSF Social Service Office @ Boon Lay",
+      "name": "Celene Ng",
+      "email": "celene_ng@msf.gov.sg",
+      "phone": [
+        "67367545",
+        "68678580"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "10 Dec 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "162976",
+          "name": "TV console with drawers",
+          "description": "Slight scratches to swing-up door due to opening mechanism but doesn't affect usage. All drawers have been wiped clean with vinegar.  \n\nSale item is in a 2nd-floor apartment with lift and staircase access.\n\nLift measurements: 105w 135d 235h cm, 175cm diagonal\nStaircase has 2 full flights + 1 half flight, all of which are not very steep and around 150cm wide.",
+          "location": "Pasir Ris, Simei, Tampines",
+          "validTill": "13 Dec 2026",
+          "ageInYears": 4,
+          "dimensions": "56 x 204 x 52cm",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
     "id": "163130",
     "category": "Electrical Home Appliances",
     "name": "TV",
@@ -493,21 +527,10 @@
           "id": "163146",
           "name": "Queen Bedroom Set with dresser mirror and 2 side tables",
           "description": "Queen bedroom set with dresser, mirror and 2 side tables. Mattress not included.",
-          "location": null,
+          "location": "Pasir Ris Dr1",
           "validTill": "13 Dec 2026",
           "ageInYears": 4,
           "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
-        {
-          "id": "163106",
-          "name": "Sofa Bed Ikea Vallentuna 2x",
-          "description": "2 x Sofa 100×80×46 cm. \n\nWhen expand Bed width and length 80×200 cm\nBed has never been used. Sofa is hardly used as working adults seldom at home ;\nnon smokers no kids no pets home.",
-          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
-          "validTill": "14 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": "100x80x46",
           "deliveryCostsCoveredByDonor": true,
           "category": "Home Furnishing"
         },
@@ -543,6 +566,17 @@
           "dimensions": null,
           "deliveryCostsCoveredByDonor": true,
           "category": "Medical Aids"
+        },
+        {
+          "id": "163168",
+          "name": "Electric Bed for elderly",
+          "description": "There is no expiry date for the hospital bed and still in working condition",
+          "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
+          "validTill": "09 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Mobility Aids"
         },
         {
           "id": "162484",
@@ -622,17 +656,6 @@
     "matches": {
       "passiton": [
         {
-          "id": "163106",
-          "name": "Sofa Bed Ikea Vallentuna 2x",
-          "description": "2 x Sofa 100×80×46 cm. \n\nWhen expand Bed width and length 80×200 cm\nBed has never been used. Sofa is hardly used as working adults seldom at home ;\nnon smokers no kids no pets home.",
-          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
-          "validTill": "14 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": "100x80x46",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
-        {
           "id": "162513",
           "name": "Solid wood single seat sofas, metal bed frame and a study chair with wheels",
           "description": "Elderly home needs more space and youngsters have moved out so furnitures are no longer in use",
@@ -701,17 +724,6 @@
     "matches": {
       "passiton": [
         {
-          "id": "163106",
-          "name": "Sofa Bed Ikea Vallentuna 2x",
-          "description": "2 x Sofa 100×80×46 cm. \n\nWhen expand Bed width and length 80×200 cm\nBed has never been used. Sofa is hardly used as working adults seldom at home ;\nnon smokers no kids no pets home.",
-          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
-          "validTill": "14 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": "100x80x46",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
-        {
           "id": "162513",
           "name": "Solid wood single seat sofas, metal bed frame and a study chair with wheels",
           "description": "Elderly home needs more space and youngsters have moved out so furnitures are no longer in use",
@@ -744,17 +756,6 @@
     "date": "16 Nov 2026",
     "matches": {
       "passiton": [
-        {
-          "id": "163106",
-          "name": "Sofa Bed Ikea Vallentuna 2x",
-          "description": "2 x Sofa 100×80×46 cm. \n\nWhen expand Bed width and length 80×200 cm\nBed has never been used. Sofa is hardly used as working adults seldom at home ;\nnon smokers no kids no pets home.",
-          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
-          "validTill": "14 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": "100x80x46",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
         {
           "id": "162513",
           "name": "Solid wood single seat sofas, metal bed frame and a study chair with wheels",
@@ -789,17 +790,6 @@
     "date": "11 Nov 2026",
     "matches": {
       "passiton": [
-        {
-          "id": "163106",
-          "name": "Sofa Bed Ikea Vallentuna 2x",
-          "description": "2 x Sofa 100×80×46 cm. \n\nWhen expand Bed width and length 80×200 cm\nBed has never been used. Sofa is hardly used as working adults seldom at home ;\nnon smokers no kids no pets home.",
-          "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
-          "validTill": "14 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": "100x80x46",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
         {
           "id": "162513",
           "name": "Solid wood single seat sofas, metal bed frame and a study chair with wheels",
@@ -1006,21 +996,22 @@
     }
   },
   {
-    "id": "163031",
+    "id": "163166",
     "category": "Mobility Aids",
     "name": "Wheelchair",
-    "description": "Client is in her 40s and is presently the caregiver to two sons with special needs and her husband who is diagnosed with dementia. Husband has recently been admitted to a nursing home. Client is not employed. Client had injured her back recently and requires a wheelchair to move around as walking is possible but extremely painful. If possible, client is looking for a lightweight and foldable wheelchair.\nKindly call in to 67951008 to look for my covering officer to liaise as I will be away from 8/12/-15/12. Thank you.",
-    "specifications": null,
+    "description": "Elderly client living with multiple chronic illnesses and mobility challenges. Her husband is also elderly, and they are both finding it increasingly difficult to manage their daily needs. Unfortunately, her current wheelchair has broken down and needs to be replaced.",
+    "specifications": "1",
     "contact": {
-      "org": "Viriya Community Services - Whispering Hearts Family Service Centre",
-      "name": "Hannah Low",
-      "email": "hannah@viriya.org.sg",
+      "org": "NTUC Health Cluster Support @ Bukit Merah",
+      "name": "Esther Lim",
+      "email": "esther.l3@ntuchealth.sg",
       "phone": [
-        "67951008"
+        "81230429",
+        "62741602"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
-    "date": "07 Dec 2026",
+    "date": "10 Dec 2026",
     "matches": {
       "passiton": [
         {
