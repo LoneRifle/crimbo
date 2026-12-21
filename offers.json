@@ -1,12 +1,34 @@
 [
   {
-    "id": "163381",
+    "id": "163397",
     "name": "Washing Machine",
-    "description": "Midea 7kg Washing Machine",
+    "description": "Item in very good condition. Delivery fees are to be paid by the recipient.",
     "location": "Pasir Ris, Simei, Tampines",
-    "validTill": "25 Dec 2026",
+    "validTill": "28 Dec 2026",
     "ageInYears": 4,
     "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Electrical Home Appliances"
+  },
+  {
+    "id": "163395",
+    "name": "Refrigerator",
+    "description": "In very good condition. Delivery to be paid by the recipient.",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "28 Dec 2026",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Electrical Home Appliances"
+  },
+  {
+    "id": "163394",
+    "name": "Sharp 2-door fridge",
+    "description": "Small fridge with freezer in good working condition. Model SJ-RX30E-SL2.",
+    "location": "Amber Road, East Coast, Joo Chiat, Katong, Marine Parade, Meyer, Tanjong Rhu",
+    "validTill": "20 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": "625 x 545 x 1560",
     "deliveryCostsCoveredByDonor": true,
     "category": "Electrical Home Appliances"
   },
@@ -18,28 +40,6 @@
     "validTill": "19 Jan 2027",
     "ageInYears": 4,
     "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Electrical Home Appliances"
-  },
-  {
-    "id": "163360",
-    "name": "Tefal Food Steamer (Halal)",
-    "description": "Tefal Food Steamer from halal kitchen",
-    "location": "Admiralty Road, Kranji, Woodgrove, Woodlands",
-    "validTill": "31 Dec 2026",
-    "ageInYears": 1,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Electrical Home Appliances"
-  },
-  {
-    "id": "163355",
-    "name": "Panasonic Washing Machine",
-    "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
-    "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
-    "validTill": "12 Jan 2027",
-    "ageInYears": 2,
-    "dimensions": "60x50x80",
     "deliveryCostsCoveredByDonor": true,
     "category": "Electrical Home Appliances"
   },
@@ -143,6 +143,39 @@
     "category": "Electrical Home Appliances"
   },
   {
+    "id": "163399",
+    "name": "Sitting Room Set",
+    "description": "Item in good condition. Delivery fees to be paid by the recipient",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "28 Dec 2026",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163398",
+    "name": "Dining Table set + 5 Chairs",
+    "description": "Item in slightly used condition. Solid Glass Table + 5 Chairs. Delivery to be paid by recipient.",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "28 Dec 2026",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163396",
+    "name": "Storage Cupboard",
+    "description": "Item in very good condition. Delivery fees borne by donee",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "28 Dec 2026",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
     "id": "163382",
     "name": "Queen-size Bed frame",
     "description": "Queen bed with mattress. Self collect",
@@ -150,17 +183,6 @@
     "validTill": "25 Dec 2026",
     "ageInYears": 4,
     "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163380",
-    "name": "Shelving units with drawers and sliding door cabinet",
-    "description": "- Two IKEA Ivar solid pine storage units\n- Each unit overall dimensions: 90cm width, 30cm depth, 125cm height\n- Unit A: 2 drawers + sliding door cabinet with shelving\n- Unit B: 1 drawer + sliding door cabinet with shelving",
-    "location": "Pasir Ris, Simei, Tampines",
-    "validTill": "07 Jan 2027",
-    "ageInYears": 3,
-    "dimensions": "90cm width x 30cm depth x 125cm height",
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -194,17 +216,6 @@
     "validTill": "15 Jan 2027",
     "ageInYears": 3,
     "dimensions": "Compact",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163371",
-    "name": "Shoe cabinet",
-    "description": "Ikea shoe organizer cabinet. Good condition. Donating as I recently moved.",
-    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
-    "validTill": "15 Jan 2027",
-    "ageInYears": 3,
-    "dimensions": "49x28x93 cm",
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -271,17 +282,6 @@
     "validTill": "17 Jan 2027",
     "ageInYears": 1,
     "dimensions": "L 75\" H 34.5\"",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163340",
-    "name": "Single Bed with Mattress",
-    "description": "NIL",
-    "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-    "validTill": "16 Jan 2027",
-    "ageInYears": 2,
-    "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -402,17 +402,6 @@
     "location": "Amber Road, East Coast, Joo Chiat, Katong, Marine Parade, Meyer, Tanjong Rhu",
     "validTill": "11 Jan 2027",
     "ageInYears": 1,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163205",
-    "name": "IKEA table with 2 chairs",
-    "description": "IKEA white table with 2 red chairs",
-    "location": "Chancery , Dunearn Road, Moulmein, Newton, Novena, Thomson, Watten Estate",
-    "validTill": "11 Jan 2027",
-    "ageInYears": 4,
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
@@ -550,17 +539,6 @@
     "category": "Infant and Children Items"
   },
   {
-    "id": "163374",
-    "name": "Hegen PCTO Double Electric Breast Pump",
-    "description": "I would like to donate my Hegen Double Electric Breast Pump to a mother or family in need. The pump has been used for less than one year and is in good working condition.\n\nI hope it can be given to an expecting mother or a family who would benefit from having a breast pump.",
-    "location": null,
-    "validTill": "31 Dec 2026",
-    "ageInYears": 2,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Infant and Children Items"
-  },
-  {
     "id": "163311",
     "name": "Milk bottle warmer",
     "description": "Used but still in good condition",
@@ -669,6 +647,17 @@
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Infant and Children Items"
+  },
+  {
+    "id": "163392",
+    "name": "Food container & Veggie Slicer",
+    "description": "Brand new veggie slicer & food container (measuring cup)",
+    "location": "Admiralty Road, Kranji, Woodgrove, Woodlands",
+    "validTill": "20 Jan 2027",
+    "ageInYears": 1,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Kitchen Utility Items"
   },
   {
     "id": "163367",
