@@ -1,14 +1,14 @@
 [
   {
-    "id": "163016",
-    "name": "Girls baby and toddler clothes",
-    "description": "A very large bag of baby and toddler clothes for girls. Includes baby grows, tops, bottoms and dresses. From newborn to 4 years old.",
-    "location": "Chancery , Dunearn Road, Moulmein, Newton, Novena, Thomson, Watten Estate",
-    "validTill": "21 Dec 2026",
-    "ageInYears": 3,
+    "id": "163381",
+    "name": "Washing Machine",
+    "description": "Midea 7kg Washing Machine",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "25 Dec 2026",
+    "ageInYears": 4,
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
-    "category": "Attires/Clothings"
+    "category": "Electrical Home Appliances"
   },
   {
     "id": "163373",
@@ -141,6 +141,28 @@
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Electrical Home Appliances"
+  },
+  {
+    "id": "163382",
+    "name": "Queen-size Bed frame",
+    "description": "Queen bed with mattress. Self collect",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "25 Dec 2026",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163380",
+    "name": "Shelving units with drawers and sliding door cabinet",
+    "description": "- Two IKEA Ivar solid pine storage units\n- Each unit overall dimensions: 90cm width, 30cm depth, 125cm height\n- Unit A: 2 drawers + sliding door cabinet with shelving\n- Unit B: 1 drawer + sliding door cabinet with shelving",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "07 Jan 2027",
+    "ageInYears": 3,
+    "dimensions": "90cm width x 30cm depth x 125cm height",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
   },
   {
     "id": "163378",
@@ -352,28 +374,6 @@
     "category": "Home Furnishing"
   },
   {
-    "id": "163251",
-    "name": "Bunk bed",
-    "description": "Authentic Flexa Scandinavian design",
-    "location": "Bouna Vista, Clementi, Dover, Hong Leong Garden, Pasir Panjang, West Coast",
-    "validTill": "21 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": "210x160x120",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163252",
-    "name": "Bunk bed",
-    "description": "Authentic Flexa Scandinavian design",
-    "location": "Bouna Vista, Clementi, Dover, Hong Leong Garden, Pasir Panjang, West Coast",
-    "validTill": "21 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": "210x160x120",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
     "id": "163216",
     "name": "Hospital bed with air mattress",
     "description": "ASSURE Electric 3-Function Nursing Bed with Quad Rails",
@@ -535,28 +535,6 @@
     "validTill": "27 Dec 2026",
     "ageInYears": 1,
     "dimensions": "750 width x 760 depth x 810 height",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "162513",
-    "name": "Solid wood single seat sofas, metal bed frame and a study chair with wheels",
-    "description": "Elderly home needs more space and youngsters have moved out so furnitures are no longer in use",
-    "location": null,
-    "validTill": "21 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": "Normal sized",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "162794",
-    "name": "Ambient lounge sofa",
-    "description": "Ambient lounge double seater sofa",
-    "location": "North east",
-    "validTill": "21 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": "130cm x 120cm x 86cm",
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -933,6 +911,17 @@
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Mobility Aids"
+  },
+  {
+    "id": "163379",
+    "name": "Brand new kids violin set.",
+    "description": "60-80 pieces of brand new kids violins set comes with soft case, rosin, bow.\nSuitable for age between 3 to 11yo",
+    "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
+    "validTill": "10 Jan 2027",
+    "ageInYears": 1,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Others"
   },
   {
     "id": "163349",

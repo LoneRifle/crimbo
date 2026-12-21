@@ -298,6 +298,17 @@
     "matches": {
       "passiton": [
         {
+          "id": "163381",
+          "name": "Washing Machine",
+          "description": "Midea 7kg Washing Machine",
+          "location": "Pasir Ris, Simei, Tampines",
+          "validTill": "25 Dec 2026",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
           "id": "163355",
           "name": "Panasonic Washing Machine",
           "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
@@ -364,6 +375,17 @@
     "matches": {
       "passiton": [
         {
+          "id": "163381",
+          "name": "Washing Machine",
+          "description": "Midea 7kg Washing Machine",
+          "location": "Pasir Ris, Simei, Tampines",
+          "validTill": "25 Dec 2026",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
           "id": "163355",
           "name": "Panasonic Washing Machine",
           "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
@@ -397,6 +419,17 @@
     "date": "01 Dec 2026",
     "matches": {
       "passiton": [
+        {
+          "id": "163381",
+          "name": "Washing Machine",
+          "description": "Midea 7kg Washing Machine",
+          "location": "Pasir Ris, Simei, Tampines",
+          "validTill": "25 Dec 2026",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
         {
           "id": "163355",
           "name": "Panasonic Washing Machine",
@@ -587,39 +620,6 @@
           "dimensions": null,
           "deliveryCostsCoveredByDonor": true,
           "category": "Mobility Aids"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
-    "id": "162452",
-    "category": "Learning Aids",
-    "name": "Desktop computer",
-    "description": "A single mum with 2 children is moving into her HDB rental flat. Her son is need of a desktop computer in order to aid in his studies.",
-    "specifications": null,
-    "contact": {
-      "org": "Hougang Sheng Hong Family Service Centre",
-      "name": "Keith De Silva",
-      "email": "keith.desilva@shenghong.org.sg",
-      "phone": [
-        "62895022"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "19 Nov 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "162782",
-          "name": "Desktop Computer / PC",
-          "description": "Working desktop newly refurbished and fully working. Looking to bless job-seekers/upskillers/students for homework/home admin job etc. \n\nComes with:\n- All necessary cables\n- NEW keyboard and mouse\n\nOnly require 2 power plug in your home to use. Bulky-size please ensure enough space in home. Desktop size (450 × 190 × 477 mm). \n\nNOTE: As it is very bulky 2 item, please only reserve if your agency is able to help with delivery arrangement. Thank you.",
-          "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-          "validTill": "30 Dec 2026",
-          "ageInYears": 1,
-          "dimensions": "450 × 190 × 477",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Learning Aids"
         }
       ],
       "carousell": []
