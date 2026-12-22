@@ -1,5 +1,95 @@
 [
   {
+    "id": "163450",
+    "category": "Electrical Home Appliances",
+    "name": "Air Fryer",
+    "description": "Family of six, with mum as the sole breadwinner and dad caring for four children, two of whom have special needs. The family is looking for an air fryer to simplify cooking, as mum would prepare meals before leaving for her night shift.",
+    "specifications": "Halal",
+    "contact": {
+      "org": "MSF Social Service Office @ Kreta Ayer",
+      "name": "Karen Chin",
+      "email": "karen_chin@msf.gov.sg",
+      "phone": [
+        "62319464",
+        "1800-222-0000"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "22 Dec 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "163367",
+          "name": "Ninja air fryer",
+          "description": "5.2 litre capacity ninja air fryer with 6 functions, in good condition",
+          "location": "Braddell , Macpherson, Potong Pasir",
+          "validTill": "31 Dec 2026",
+          "ageInYears": 3,
+          "dimensions": "37.5 x 27.5 x 33.5 cm",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Kitchen Utility Items"
+        },
+        {
+          "id": "163063",
+          "name": "5.5L Mayer Air Fryer",
+          "description": "Pre-loved 5.5L Mayer Air Fryer in perfectly good condition.",
+          "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
+          "validTill": "06 Jan 2027",
+          "ageInYears": 3,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
+          "id": "163064",
+          "name": "5.5L Mayer Air Fryer",
+          "description": "Pre-loved 5.5L Mayer Air Fryer in perfectly good condition.",
+          "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
+          "validTill": "06 Jan 2027",
+          "ageInYears": 3,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
+    "id": "163432",
+    "category": "Electrical Home Appliances",
+    "name": "Refrigerator",
+    "description": "Family has 3 children, one of which is a newborn baby. Their current fridge is faulty. Mother is currently not working as she recently gave birth. Father works odd jobs as mother requires his support at home, especially when she experiences post-natal blues.",
+    "specifications": null,
+    "contact": {
+      "org": "MSF Social Service Office @ Woodlands, Sembawang",
+      "name": "Katryn Asri",
+      "email": "katryn_asri@msf.gov.sg",
+      "phone": [
+        "NA",
+        "67660097"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "22 Dec 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "163304",
+          "name": "Refrigerator",
+          "description": "This refrigerator is in good working condition. Please find and pay for your own transportation. Contact me if you are interested. tks",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "08 Jan 2027",
+          "ageInYears": 3,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
     "id": "163411",
     "category": "Electrical Home Appliances",
     "name": "Refrigerator",
@@ -100,40 +190,6 @@
     }
   },
   {
-    "id": "163327",
-    "category": "Electrical Home Appliances",
-    "name": "Oven",
-    "description": "This family of 5, with the mother recently pregnant, is currently facing financial difficulties, including an outstanding housing loan. The parents have since secured jobs as delivery riders while continuing to seek full-time employment. In the meantime, the family continues to rely on ComCare assistance to meet their basic needs. The client is seeking assistance with an oven for household use. This support would help meet the family's caregiving needs while easing their financial burden during this challenging period.",
-    "specifications": null,
-    "contact": {
-      "org": "Fei Yue Family Services SSO @ Taman Jurong",
-      "name": "Rachel Kong",
-      "email": "rachelkong@fycs.org",
-      "phone": [
-        "69783108",
-        "62672900"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "17 Dec 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "163419",
-          "name": "Oven",
-          "description": "Oven",
-          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
-          "validTill": "21 Jan 2027",
-          "ageInYears": 2,
-          "dimensions": "300 x 450 x 300",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
     "id": "163276",
     "category": "Electrical Home Appliances",
     "name": "TV",
@@ -151,6 +207,17 @@
     "date": "15 Dec 2026",
     "matches": {
       "passiton": [
+        {
+          "id": "163443",
+          "name": "TV consoles",
+          "description": "TV console to be given away. Please arrange & pay for for transportation.",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "21 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
         {
           "id": "163268",
           "name": "Tv console",
@@ -196,6 +263,17 @@
     "matches": {
       "passiton": [
         {
+          "id": "163443",
+          "name": "TV consoles",
+          "description": "TV console to be given away. Please arrange & pay for for transportation.",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "21 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
+        {
           "id": "163268",
           "name": "Tv console",
           "description": "Used wooden tv console with 2 shelves, 2 side doors and 3 small drawers.",
@@ -213,39 +291,6 @@
           "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
           "validTill": "31 Dec 2026",
           "ageInYears": 4,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
-    "id": "163254",
-    "category": "Electrical Home Appliances",
-    "name": "Refrigerator",
-    "description": "Mother (42 y/o) of a 2 year old daughter, recently in financial strain due to husband's sudden hospitalization since April 2026 due to brain swelling. Husband was the main bread winner for the household. She is currently having difficulty finding employment and depends on financial assistance from SSO. Recently, her refrigerator is not working and cannot store fresh food items. She depends on take away food/bought food.\n\nShe has little to no support from friends and family due to strained relationship with them.  \n\nIt will be greatly appreciated if her and daughter can be donated a refrigerator for their daily basic needs. Thank you.",
-    "specifications": null,
-    "contact": {
-      "org": "Fei Yue Family Service Centre @ Bukit Batok",
-      "name": "Vera Teo",
-      "email": "verateo@fycs.org",
-      "phone": [
-        "65690381"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "14 Dec 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "163304",
-          "name": "Refrigerator",
-          "description": "This refrigerator is in good working condition. Please find and pay for your own transportation. Contact me if you are interested. tks",
-          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
-          "validTill": "08 Jan 2027",
-          "ageInYears": 3,
           "dimensions": null,
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
@@ -274,50 +319,16 @@
     "matches": {
       "passiton": [
         {
-          "id": "163268",
-          "name": "Tv console",
-          "description": "Used wooden tv console with 2 shelves, 2 side doors and 3 small drawers.",
-          "location": "Changi, Flora, Loyang",
-          "validTill": "31 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": "49cm x 150cm x 90cm",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
-        {
-          "id": "163240",
-          "name": "Apple TV gen 3",
-          "description": "Apple TV gen 3 Full set with remote. Punggol/ Tampines preferred areas.",
-          "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-          "validTill": "31 Dec 2026",
+          "id": "163443",
+          "name": "TV consoles",
+          "description": "TV console to be given away. Please arrange & pay for for transportation.",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "21 Jan 2027",
           "ageInYears": 4,
           "dimensions": null,
           "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
-    "id": "163130",
-    "category": "Electrical Home Appliances",
-    "name": "TV",
-    "description": "Pass-It-On Request\n\nThe client is the sole breadwinner of the family and also takes on caregiving responsibilities for three family members. Her television has recently broken down, and she would appreciate a replacement to provide some comfort and entertainment for the household.\n\nAny kind donation of a television would be greatly appreciated and help ease the family's financial burden.",
-    "specifications": "1",
-    "contact": {
-      "org": "NTUC Health Cluster Support @ Bukit Merah",
-      "name": "Esther Lim",
-      "email": "esther.l3@ntuchealth.sg",
-      "phone": [
-        "81230429",
-        "62741602"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "09 Dec 2026",
-    "matches": {
-      "passiton": [
+          "category": "Home Furnishing"
+        },
         {
           "id": "163268",
           "name": "Tv console",
@@ -379,51 +390,6 @@
     }
   },
   {
-    "id": "163022",
-    "category": "Electrical Home Appliances",
-    "name": "Washing machine",
-    "description": "Family with 2 young children with house which is worn downed and furniture/electrical appliances needs replacing but they are unable to do so due to financial issues. Their washing machine is now spoilt",
-    "specifications": null,
-    "contact": {
-      "org": "THK Family Service Centre @ Jurong",
-      "name": "Shree Ganga D/O Rajasagran",
-      "email": "ShreeGanga@thkmc.org.sg",
-      "phone": [
-        "88333080",
-        "67169466"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "07 Dec 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "163397",
-          "name": "Washing Machine",
-          "description": "Item in very good condition. Delivery fees are to be paid by the recipient.",
-          "location": "Pasir Ris, Simei, Tampines",
-          "validTill": "28 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        },
-        {
-          "id": "163410",
-          "name": "Panasonic Washing Machine",
-          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
-          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
-          "validTill": "12 Jan 2027",
-          "ageInYears": 2,
-          "dimensions": "60x50x80",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
     "id": "163020",
     "category": "Electrical Home Appliances",
     "name": "Refrigerator",
@@ -457,50 +423,6 @@
     }
   },
   {
-    "id": "163019",
-    "category": "Electrical Home Appliances",
-    "name": "Washing Machine",
-    "description": "Client is requiring washing machine as their current one spoilt. They are a family of 7, with youngest newborn 4 months old. Client's husband could not work due to his cataract, and requires another surgery in January 2027. They are depending on client's son-in-law's income of $1800. Client has leg pain issues as it gets swollen easily and could not walk for long. She is also a caregiver for her autistic son who is 30 years old.\tFor further liaison, kindly contact Harsheni at 81383741, thank you!",
-    "specifications": null,
-    "contact": {
-      "org": "PPIS Family Service Centre (East)",
-      "name": "Nur Afrina",
-      "email": "fsceast@ppis.sg",
-      "phone": [
-        "60156970"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "07 Dec 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "163397",
-          "name": "Washing Machine",
-          "description": "Item in very good condition. Delivery fees are to be paid by the recipient.",
-          "location": "Pasir Ris, Simei, Tampines",
-          "validTill": "28 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        },
-        {
-          "id": "163410",
-          "name": "Panasonic Washing Machine",
-          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
-          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
-          "validTill": "12 Jan 2027",
-          "ageInYears": 2,
-          "dimensions": "60x50x80",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
     "id": "163018",
     "category": "Electrical Home Appliances",
     "name": "Fridge",
@@ -526,51 +448,6 @@
           "validTill": "20 Jan 2027",
           "ageInYears": 4,
           "dimensions": "625 x 545 x 1560",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
-    "id": "162798",
-    "category": "Electrical Home Appliances",
-    "name": "Washing Machine",
-    "description": "Client is a single mother undergoing an acrimonious divorce. She has just given birth 3 months ago, and just recently found a part time employment. She needs a new phone as her old phone is spoilt so that she can liaise with her employer for work matters. She has 2 young newborn and living in a rental flat.",
-    "specifications": "-",
-    "contact": {
-      "org": "Allkin Family Service Centre @ Cheng San 445",
-      "name": "Frank Lye Wei Bin",
-      "email": "franklye@allkin.org.sg",
-      "phone": [
-        "60384117",
-        "60384120"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "01 Dec 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "163397",
-          "name": "Washing Machine",
-          "description": "Item in very good condition. Delivery fees are to be paid by the recipient.",
-          "location": "Pasir Ris, Simei, Tampines",
-          "validTill": "28 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        },
-        {
-          "id": "163410",
-          "name": "Panasonic Washing Machine",
-          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
-          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
-          "validTill": "12 Jan 2027",
-          "ageInYears": 2,
-          "dimensions": "60x50x80",
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
         }
@@ -664,6 +541,17 @@
     "matches": {
       "passiton": [
         {
+          "id": "163443",
+          "name": "TV consoles",
+          "description": "TV console to be given away. Please arrange & pay for for transportation.",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "21 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
+        {
           "id": "163268",
           "name": "Tv console",
           "description": "Used wooden tv console with 2 shelves, 2 side doors and 3 small drawers.",
@@ -690,6 +578,62 @@
     }
   },
   {
+    "id": "163453",
+    "category": "Home Furnishing",
+    "name": "Sofa",
+    "description": "A young family of 3 residing in a public rental flat in Sembawang is financially tight and trying to save towards purchasing their own flat. \n\nThey require a replacement of sofa as their previous donated sofa has a broken base.",
+    "specifications": null,
+    "contact": {
+      "org": "MSF Social Service Office @ Woodlands, Sembawang",
+      "name": "Nur Farizan Hashim",
+      "email": "nur_farizan_hashim@msf.gov.sg",
+      "phone": [
+        "60138532",
+        "67660097"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "22 Dec 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "163440",
+          "name": "Sofa",
+          "description": "3 seater sofa to be given away. Please arrange & pay for your transportation.",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "21 Jan 2027",
+          "ageInYears": 3,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
+        {
+          "id": "163209",
+          "name": "Wooden sofa",
+          "description": "wooden sofa",
+          "location": null,
+          "validTill": "11 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
+        {
+          "id": "162713",
+          "name": "Single Seater Sofa Chair",
+          "description": "Cornelius Lounger - 4-Legged Moulded Foam with Olive Colour Fabric Upholstery + Black Metal Leg",
+          "location": "Pasir Ris, Simei, Tampines",
+          "validTill": "27 Dec 2026",
+          "ageInYears": 1,
+          "dimensions": "750 width x 760 depth x 810 height",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
     "id": "163152",
     "category": "Home Furnishing",
     "name": "Wardrobe",
@@ -708,17 +652,6 @@
     "date": "10 Dec 2026",
     "matches": {
       "passiton": [
-        {
-          "id": "163409",
-          "name": "Wardrobe (3 doors with mirrors)",
-          "description": "Sliding 3-door with mirrors wardrobe",
-          "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
-          "validTill": "20 Jan 2027",
-          "ageInYears": 4,
-          "dimensions": "89 \" x 25\" x 79\"",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
         {
           "id": "163353",
           "name": "Whote Wardrobes",
@@ -753,17 +686,6 @@
     "matches": {
       "passiton": [
         {
-          "id": "163409",
-          "name": "Wardrobe (3 doors with mirrors)",
-          "description": "Sliding 3-door with mirrors wardrobe",
-          "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
-          "validTill": "20 Jan 2027",
-          "ageInYears": 4,
-          "dimensions": "89 \" x 25\" x 79\"",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
-        {
           "id": "163353",
           "name": "Whote Wardrobes",
           "description": "3 IKEA White Wardrobes, 2x3 door 1x2 door, 1 with mirror",
@@ -797,17 +719,6 @@
     "date": "23 Nov 2026",
     "matches": {
       "passiton": [
-        {
-          "id": "163396",
-          "name": "Storage Cupboard",
-          "description": "Item in very good condition. Delivery fees borne by donee",
-          "location": "Pasir Ris, Simei, Tampines",
-          "validTill": "28 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
         {
           "id": "163145",
           "name": "Counter Cupboard",
@@ -850,6 +761,39 @@
           "validTill": "14 Jan 2027",
           "ageInYears": 3,
           "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Mobility Aids"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
+    "id": "163436",
+    "category": "Mobility Aids",
+    "name": "Wheelchair",
+    "description": "Caregiver is hoping to get a wheelchair for husband as husband has mobility issues due to his medical condition. Current wheelchair that they have is faulty as the wheels have thinned out of much usage. Family is on SSO support. Caregiver is unable to work due to her own health condition and having to take care of husband, while their only son is unable to work due to his health condition as well. Hoping to get a smaller sized and lighter wheelchair so that caregiver is able to carry it up and down when she brings husband for appts in public transport or taxi. \n\nPlease reach out to social worker at 91134712 (Cecilia)",
+    "specifications": null,
+    "contact": {
+      "org": "Montfort Care - GoodLife! @ Kreta Ayer",
+      "name": "Cecilia Yip",
+      "email": "cecilia.yip@montfortcare.org.sg",
+      "phone": [
+        "62746904"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "22 Dec 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "163363",
+          "name": "Wheelchair-commode",
+          "description": "Mobile wheelchair-commode, with removable cover, and waste basin included.",
+          "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
+          "validTill": "31 Dec 2026",
+          "ageInYears": 3,
+          "dimensions": "52cm x 54cm x 100cm",
           "deliveryCostsCoveredByDonor": true,
           "category": "Mobility Aids"
         }

@@ -1,32 +1,10 @@
 [
   {
-    "id": "163419",
-    "name": "Oven",
-    "description": "Oven",
-    "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+    "id": "163439",
+    "name": "Novita garment steamer",
+    "description": "One of the front wheels is broker but does not affect garment steaming function",
+    "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
     "validTill": "21 Jan 2027",
-    "ageInYears": 2,
-    "dimensions": "300 x 450 x 300",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Electrical Home Appliances"
-  },
-  {
-    "id": "163405",
-    "name": "Standing Fan - 2 items",
-    "description": "Almost new, hardly used.",
-    "location": "Changi, Flora, Loyang",
-    "validTill": "20 Jan 2027",
-    "ageInYears": 2,
-    "dimensions": "Standard",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Electrical Home Appliances"
-  },
-  {
-    "id": "163397",
-    "name": "Washing Machine",
-    "description": "Item in very good condition. Delivery fees are to be paid by the recipient.",
-    "location": "Pasir Ris, Simei, Tampines",
-    "validTill": "28 Dec 2026",
     "ageInYears": 4,
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
@@ -40,28 +18,6 @@
     "validTill": "20 Jan 2027",
     "ageInYears": 4,
     "dimensions": "625 x 545 x 1560",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Electrical Home Appliances"
-  },
-  {
-    "id": "163373",
-    "name": "Dyson V8 Absolute Pro cordless vacuum",
-    "description": "Fully functional.\n\nDirty from 5 yrs of use - internal bits definitely dusty, but the best thing abt Dyson is you don't need to touch the interior of the dustbin etc.\n\nBattery not as strong as before but still got at least ~20-30 min use on normal power per charge? Max power will deplete in 5min. Suction power is also still good, although definitely slightly reduced from new.",
-    "location": "Bouna Vista, Clementi, Dover, Hong Leong Garden, Pasir Panjang, West Coast",
-    "validTill": "19 Jan 2027",
-    "ageInYears": 4,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Electrical Home Appliances"
-  },
-  {
-    "id": "163410",
-    "name": "Panasonic Washing Machine",
-    "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
-    "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
-    "validTill": "12 Jan 2027",
-    "ageInYears": 2,
-    "dimensions": "60x50x80",
     "deliveryCostsCoveredByDonor": true,
     "category": "Electrical Home Appliances"
   },
@@ -154,6 +110,83 @@
     "category": "Electrical Home Appliances"
   },
   {
+    "id": "163443",
+    "name": "TV consoles",
+    "description": "TV console to be given away. Please arrange & pay for for transportation.",
+    "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+    "validTill": "21 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163442",
+    "name": "Single bed mattress and bed frame",
+    "description": "Items are in good new condition.",
+    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+    "validTill": "21 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163440",
+    "name": "Sofa",
+    "description": "3 seater sofa to be given away. Please arrange & pay for your transportation.",
+    "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+    "validTill": "21 Jan 2027",
+    "ageInYears": 3,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163438",
+    "name": "queensize mattress",
+    "description": "queen-size bed\n\nfor the collection - any free delivery or call me to let me know the cost",
+    "location": "Amber Road, East Coast, Joo Chiat, Katong, Marine Parade, Meyer, Tanjong Rhu",
+    "validTill": "05 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163433",
+    "name": "Foldable mattress",
+    "description": "The bed can be folded for store. Sparsely used and is in good condition.",
+    "location": "Bukit Batok , Bukit Panjang, Choa Chu Kang, Dairy Farm, Hillview",
+    "validTill": "21 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": "170x70x5",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163425",
+    "name": "Ikea Husaro armchair (x2) and side table",
+    "description": "Assembly required as the items have been disassembled for easy transport",
+    "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
+    "validTill": "21 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": "chair x2 64.1 cm wide × 80 cm deep × 101.9 cm high",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163420",
+    "name": "Super Single Bedframe",
+    "description": "Super Single Bedframe. Exclude mattress.",
+    "location": "Bukit Batok , Bukit Panjang, Choa Chu Kang, Dairy Farm, Hillview",
+    "validTill": "02 Jan 2027",
+    "ageInYears": 1,
+    "dimensions": "200x117x94",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
     "id": "163416",
     "name": "Hospital bed",
     "description": "Fairly new",
@@ -161,17 +194,6 @@
     "validTill": "15 Jan 2027",
     "ageInYears": 2,
     "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163409",
-    "name": "Wardrobe (3 doors with mirrors)",
-    "description": "Sliding 3-door with mirrors wardrobe",
-    "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
-    "validTill": "20 Jan 2027",
-    "ageInYears": 4,
-    "dimensions": "89 \" x 25\" x 79\"",
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -209,28 +231,6 @@
     "category": "Home Furnishing"
   },
   {
-    "id": "163396",
-    "name": "Storage Cupboard",
-    "description": "Item in very good condition. Delivery fees borne by donee",
-    "location": "Pasir Ris, Simei, Tampines",
-    "validTill": "28 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163382",
-    "name": "Queen-size Bed frame",
-    "description": "Queen bed with mattress. Self collect",
-    "location": "Pasir Ris, Simei, Tampines",
-    "validTill": "25 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
     "id": "163378",
     "name": "Desk",
     "description": "Desk with pull-out panel(can be removed), white",
@@ -238,17 +238,6 @@
     "validTill": "19 Jan 2027",
     "ageInYears": 3,
     "dimensions": "151x65",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163377",
-    "name": "Wooden Sofa",
-    "description": "Old wooden sofa (Teak Wood)",
-    "location": "Bukit Batok , Bukit Panjang, Choa Chu Kang, Dairy Farm, Hillview",
-    "validTill": "19 Jan 2027",
-    "ageInYears": 4,
-    "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -638,17 +627,6 @@
     "category": "Infant and Children Items"
   },
   {
-    "id": "163215",
-    "name": "Toddler bed with mattress and bedsheets",
-    "description": "Toddler crib bed, very lightly used, sleep on it less than 20 times, will send directly to you.",
-    "location": "Amber Road, East Coast, Joo Chiat, Katong, Marine Parade, Meyer, Tanjong Rhu",
-    "validTill": "10 Jan 2027",
-    "ageInYears": 1,
-    "dimensions": "87x165cm",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Infant and Children Items"
-  },
-  {
     "id": "163061",
     "name": "Walker",
     "description": "Baby Walker",
@@ -836,6 +814,17 @@
     "category": "Medical Aids"
   },
   {
+    "id": "163444",
+    "name": "Bed guards",
+    "description": "These are bed guards. One of which is extendable.",
+    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+    "validTill": "21 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Mobility Aids"
+  },
+  {
     "id": "163363",
     "name": "Wheelchair-commode",
     "description": "Mobile wheelchair-commode, with removable cover, and waste basin included.",
@@ -946,6 +935,17 @@
     "category": "Mobility Aids"
   },
   {
+    "id": "163441",
+    "name": "Hospital Bed",
+    "description": "Hospital Bed as per photo. \nCollection is at Toa Payoh.",
+    "location": "Balestier, Toa Payoh",
+    "validTill": "03 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Others"
+  },
+  {
     "id": "163379",
     "name": "Brand new kids violin set.",
     "description": "60-80 pieces of brand new kids violins set comes with soft case, rosin, bow.\nSuitable for age between 3 to 11yo",
@@ -963,17 +963,6 @@
     "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
     "validTill": "31 Dec 2026",
     "ageInYears": 1,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Others"
-  },
-  {
-    "id": "163321",
-    "name": "Blue colour Childrens Bicycle",
-    "description": "Almost new and in perfect working condition. Suitable for ages from 5 to 10 years old",
-    "location": "Admiralty Road, Kranji, Woodgrove, Woodlands",
-    "validTill": "16 Jan 2027",
-    "ageInYears": 2,
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Others"
