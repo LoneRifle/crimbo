@@ -1,5 +1,38 @@
 [
   {
+    "id": "163411",
+    "category": "Electrical Home Appliances",
+    "name": "Refrigerator",
+    "description": "Client is a single mother of 2 teenage sons.  She is under Comcare Assistance.  The 2nd fridge that was donated to her a year ago is no longer working, and she requires one that could help keep the perishables that she uses to cook meals for the family.  If possible, it will be helpful for donor could cover 80 to 100% of the cost for transporting the fridge to her rental flat at Bedok North. Thank you and here's wishing all a good year end festivity.",
+    "specifications": null,
+    "contact": {
+      "org": "TRANS Family Service Centre (Bedok)",
+      "name": "Muhammad Hamizan Danial",
+      "email": null,
+      "phone": [
+        "64490762"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "21 Dec 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "163304",
+          "name": "Refrigerator",
+          "description": "This refrigerator is in good working condition. Please find and pay for your own transportation. Contact me if you are interested. tks",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "08 Jan 2027",
+          "ageInYears": 3,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
     "id": "163350",
     "category": "Electrical Home Appliances",
     "name": "Fridge",
@@ -52,17 +85,6 @@
     "matches": {
       "passiton": [
         {
-          "id": "163395",
-          "name": "Refrigerator",
-          "description": "In very good condition. Delivery to be paid by the recipient.",
-          "location": "Pasir Ris, Simei, Tampines",
-          "validTill": "28 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        },
-        {
           "id": "163304",
           "name": "Refrigerator",
           "description": "This refrigerator is in good working condition. Please find and pay for your own transportation. Contact me if you are interested. tks",
@@ -70,6 +92,40 @@
           "validTill": "08 Jan 2027",
           "ageInYears": 3,
           "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
+    "id": "163327",
+    "category": "Electrical Home Appliances",
+    "name": "Oven",
+    "description": "This family of 5, with the mother recently pregnant, is currently facing financial difficulties, including an outstanding housing loan. The parents have since secured jobs as delivery riders while continuing to seek full-time employment. In the meantime, the family continues to rely on ComCare assistance to meet their basic needs. The client is seeking assistance with an oven for household use. This support would help meet the family's caregiving needs while easing their financial burden during this challenging period.",
+    "specifications": null,
+    "contact": {
+      "org": "Fei Yue Family Services SSO @ Taman Jurong",
+      "name": "Rachel Kong",
+      "email": "rachelkong@fycs.org",
+      "phone": [
+        "69783108",
+        "62672900"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "17 Dec 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "163419",
+          "name": "Oven",
+          "description": "Oven",
+          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+          "validTill": "21 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "300 x 450 x 300",
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
         }
@@ -183,17 +239,6 @@
     "date": "14 Dec 2026",
     "matches": {
       "passiton": [
-        {
-          "id": "163395",
-          "name": "Refrigerator",
-          "description": "In very good condition. Delivery to be paid by the recipient.",
-          "location": "Pasir Ris, Simei, Tampines",
-          "validTill": "28 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        },
         {
           "id": "163304",
           "name": "Refrigerator",
@@ -319,17 +364,6 @@
     "matches": {
       "passiton": [
         {
-          "id": "163395",
-          "name": "Refrigerator",
-          "description": "In very good condition. Delivery to be paid by the recipient.",
-          "location": "Pasir Ris, Simei, Tampines",
-          "validTill": "28 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        },
-        {
           "id": "163304",
           "name": "Refrigerator",
           "description": "This refrigerator is in good working condition. Please find and pay for your own transportation. Contact me if you are interested. tks",
@@ -373,6 +407,17 @@
           "dimensions": null,
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
+        },
+        {
+          "id": "163410",
+          "name": "Panasonic Washing Machine",
+          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
+          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
+          "validTill": "12 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "60x50x80",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
         }
       ],
       "carousell": []
@@ -396,17 +441,6 @@
     "date": "07 Dec 2026",
     "matches": {
       "passiton": [
-        {
-          "id": "163395",
-          "name": "Refrigerator",
-          "description": "In very good condition. Delivery to be paid by the recipient.",
-          "location": "Pasir Ris, Simei, Tampines",
-          "validTill": "28 Dec 2026",
-          "ageInYears": 4,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        },
         {
           "id": "163304",
           "name": "Refrigerator",
@@ -448,6 +482,17 @@
           "validTill": "28 Dec 2026",
           "ageInYears": 4,
           "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
+          "id": "163410",
+          "name": "Panasonic Washing Machine",
+          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
+          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
+          "validTill": "12 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "60x50x80",
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
         }
@@ -515,6 +560,17 @@
           "validTill": "28 Dec 2026",
           "ageInYears": 4,
           "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        },
+        {
+          "id": "163410",
+          "name": "Panasonic Washing Machine",
+          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
+          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
+          "validTill": "12 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "60x50x80",
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
         }
@@ -653,6 +709,17 @@
     "matches": {
       "passiton": [
         {
+          "id": "163409",
+          "name": "Wardrobe (3 doors with mirrors)",
+          "description": "Sliding 3-door with mirrors wardrobe",
+          "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
+          "validTill": "20 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": "89 \" x 25\" x 79\"",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
+        {
           "id": "163353",
           "name": "Whote Wardrobes",
           "description": "3 IKEA White Wardrobes, 2x3 door 1x2 door, 1 with mirror",
@@ -685,6 +752,17 @@
     "date": "01 Dec 2026",
     "matches": {
       "passiton": [
+        {
+          "id": "163409",
+          "name": "Wardrobe (3 doors with mirrors)",
+          "description": "Sliding 3-door with mirrors wardrobe",
+          "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
+          "validTill": "20 Jan 2027",
+          "ageInYears": 4,
+          "dimensions": "89 \" x 25\" x 79\"",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
         {
           "id": "163353",
           "name": "Whote Wardrobes",

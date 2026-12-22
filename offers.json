@@ -1,19 +1,30 @@
 [
   {
-    "id": "163397",
-    "name": "Washing Machine",
-    "description": "Item in very good condition. Delivery fees are to be paid by the recipient.",
-    "location": "Pasir Ris, Simei, Tampines",
-    "validTill": "28 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": null,
+    "id": "163419",
+    "name": "Oven",
+    "description": "Oven",
+    "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+    "validTill": "21 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": "300 x 450 x 300",
     "deliveryCostsCoveredByDonor": true,
     "category": "Electrical Home Appliances"
   },
   {
-    "id": "163395",
-    "name": "Refrigerator",
-    "description": "In very good condition. Delivery to be paid by the recipient.",
+    "id": "163405",
+    "name": "Standing Fan - 2 items",
+    "description": "Almost new, hardly used.",
+    "location": "Changi, Flora, Loyang",
+    "validTill": "20 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": "Standard",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Electrical Home Appliances"
+  },
+  {
+    "id": "163397",
+    "name": "Washing Machine",
+    "description": "Item in very good condition. Delivery fees are to be paid by the recipient.",
     "location": "Pasir Ris, Simei, Tampines",
     "validTill": "28 Dec 2026",
     "ageInYears": 4,
@@ -44,6 +55,17 @@
     "category": "Electrical Home Appliances"
   },
   {
+    "id": "163410",
+    "name": "Panasonic Washing Machine",
+    "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
+    "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
+    "validTill": "12 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": "60x50x80",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Electrical Home Appliances"
+  },
+  {
     "id": "163329",
     "name": "Standing fan x 2",
     "description": "Both fans are in good working condition. Nite the base of 1 of the fan is damaged due to fallen objects but had taped for safety purpose.",
@@ -58,17 +80,6 @@
     "id": "163317",
     "name": "Blender / Juicer",
     "description": "Blender cum juicer.  Old model but never been used.",
-    "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
-    "validTill": "16 Jan 2027",
-    "ageInYears": 4,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Electrical Home Appliances"
-  },
-  {
-    "id": "163316",
-    "name": "Sandwich Maker",
-    "description": "Can make 2 sandwiches at one time.  Old model but never been used.",
     "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
     "validTill": "16 Jan 2027",
     "ageInYears": 4,
@@ -141,6 +152,39 @@
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Electrical Home Appliances"
+  },
+  {
+    "id": "163416",
+    "name": "Hospital bed",
+    "description": "Fairly new",
+    "location": null,
+    "validTill": "15 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163409",
+    "name": "Wardrobe (3 doors with mirrors)",
+    "description": "Sliding 3-door with mirrors wardrobe",
+    "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
+    "validTill": "20 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": "89 \" x 25\" x 79\"",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163407",
+    "name": "Hospital Bed",
+    "description": "Adjustablehospital bed with air mattress",
+    "location": "Boat Quay, Cecil, Havelock Road, Marina, People\\",
+    "validTill": "20 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": "Single size",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
   },
   {
     "id": "163399",
@@ -271,17 +315,6 @@
     "validTill": "12 Jan 2027",
     "ageInYears": 4,
     "dimensions": "100x60x70",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163345",
-    "name": "Foldable mattress 3\" thick",
-    "description": "As good as new.  Lightly used <5 times. Removable and washable cover, comes with storage bag. Portable and ease of storage. Can collect or send any time.",
-    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
-    "validTill": "17 Jan 2027",
-    "ageInYears": 1,
-    "dimensions": "L 75\" H 34.5\"",
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -528,6 +561,28 @@
     "category": "Home Furnishing"
   },
   {
+    "id": "163418",
+    "name": "Large Bundle of Baby Girl Clothes",
+    "description": "Large bundle of pre-loved clothes for baby girls from infant to 4 years old.\nIncludes babygros, dresses, tops and bottoms.",
+    "location": "Chancery , Dunearn Road, Moulmein, Newton, Novena, Thomson, Watten Estate",
+    "validTill": "21 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Infant and Children Items"
+  },
+  {
+    "id": "163417",
+    "name": "Child Bed, with Mattress",
+    "description": "IKEA Single Bed Frame for Kids\n- Condition: Overall good condition with some wear & tear. \nbed frame & mattress included.",
+    "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
+    "validTill": "20 Jan 2027",
+    "ageInYears": 3,
+    "dimensions": "165 x 75 x 50",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Infant and Children Items"
+  },
+  {
     "id": "163375",
     "name": "Baby cor",
     "description": "Relatively new ba\nBy cot",
@@ -556,17 +611,6 @@
     "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
     "validTill": "15 Jan 2027",
     "ageInYears": 4,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Infant and Children Items"
-  },
-  {
-    "id": "163264",
-    "name": "Baby Stroller",
-    "description": "Lightly used, non-foldable\nAdjustable height of handle.",
-    "location": null,
-    "validTill": "22 Dec 2026",
-    "ageInYears": 2,
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Infant and Children Items"
