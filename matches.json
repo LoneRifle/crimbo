@@ -1,5 +1,39 @@
 [
   {
+    "id": "156462",
+    "category": "Electrical Home Appliances",
+    "name": "Washing Machine",
+    "description": "The family is seeking assistance to replace their washing machine, which is no longer functioning. The household has three young children, two of whom are school-going, while the youngest is a one-year-old infant.\n\nThe father is the sole breadwinner, while the mother is a full-time caregiver to their youngest child. With the household relying on a single income to meet the needs of five family members, purchasing a replacement washing machine would add to their financial commitments.\n\nA functioning washing machine is essential for the family to manage their daily laundry needs, particularly given the presence of young children. Providing assistance with a replacement would help alleviate the family's financial burden and support their daily household needs.",
+    "specifications": null,
+    "contact": {
+      "org": "MSF Social Service Office @ Woodlands, Sembawang",
+      "name": "Nur' Adiilah Binte Mohamed Raimi",
+      "email": "adiilah_raimi@msf.gov.sg",
+      "phone": [
+        "60138534",
+        "67660097"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "22 Dec 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "163355",
+          "name": "Panasonic Washing Machine",
+          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
+          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
+          "validTill": "12 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "60x50x80",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
     "id": "163450",
     "category": "Electrical Home Appliances",
     "name": "Air Fryer",
@@ -56,10 +90,10 @@
     }
   },
   {
-    "id": "163432",
+    "id": "163431",
     "category": "Electrical Home Appliances",
-    "name": "Refrigerator",
-    "description": "Family has 3 children, one of which is a newborn baby. Their current fridge is faulty. Mother is currently not working as she recently gave birth. Father works odd jobs as mother requires his support at home, especially when she experiences post-natal blues.",
+    "name": "Washing Machine",
+    "description": "Family has 3 children, one of which is a newborn baby. Their current washing machine is faulty. Mother is currently not working as she recently gave birth. Father works odd jobs as mother requires his support at home, especially when she experiences post-natal blues.",
     "specifications": null,
     "contact": {
       "org": "MSF Social Service Office @ Woodlands, Sembawang",
@@ -75,13 +109,13 @@
     "matches": {
       "passiton": [
         {
-          "id": "163304",
-          "name": "Refrigerator",
-          "description": "This refrigerator is in good working condition. Please find and pay for your own transportation. Contact me if you are interested. tks",
-          "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
-          "validTill": "08 Jan 2027",
-          "ageInYears": 3,
-          "dimensions": null,
+          "id": "163355",
+          "name": "Panasonic Washing Machine",
+          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
+          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
+          "validTill": "12 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "60x50x80",
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
         }
@@ -115,39 +149,6 @@
           "validTill": "08 Jan 2027",
           "ageInYears": 3,
           "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
-    "id": "163350",
-    "category": "Electrical Home Appliances",
-    "name": "Fridge",
-    "description": "Family with multiple dependents is requesting for a fridge as their current fridge is no longer functioning well, and is not cold, hence not allowing them to keep their food fresh. If you have a suitable item please WhatsApp us at 6843 9619 thank you!",
-    "specifications": null,
-    "contact": {
-      "org": "MWS Family Service Centre - Tampines",
-      "name": "Han Wen Ting",
-      "email": "hanwenting@mws.sg",
-      "phone": [
-        "67872001"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "18 Dec 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "163394",
-          "name": "Sharp 2-door fridge",
-          "description": "Small fridge with freezer in good working condition. Model SJ-RX30E-SL2.",
-          "location": "Amber Road, East Coast, Joo Chiat, Katong, Marine Parade, Meyer, Tanjong Rhu",
-          "validTill": "20 Jan 2027",
-          "ageInYears": 4,
-          "dimensions": "625 x 545 x 1560",
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
         }
@@ -208,17 +209,6 @@
     "matches": {
       "passiton": [
         {
-          "id": "163456",
-          "name": "TV console",
-          "description": "Very well maintained TV console. Pls arrange own transportation. Collect by 8Jan 2027.",
-          "location": "Harbourfront, Keppel, Sentosa, Telok Blangah",
-          "validTill": "08 Jan 2027",
-          "ageInYears": 4,
-          "dimensions": "200x40x61 cm",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
-        {
           "id": "163443",
           "name": "TV consoles",
           "description": "TV console to be given away. Please arrange & pay for for transportation.",
@@ -273,17 +263,6 @@
     "date": "14 Dec 2026",
     "matches": {
       "passiton": [
-        {
-          "id": "163456",
-          "name": "TV console",
-          "description": "Very well maintained TV console. Pls arrange own transportation. Collect by 8Jan 2027.",
-          "location": "Harbourfront, Keppel, Sentosa, Telok Blangah",
-          "validTill": "08 Jan 2027",
-          "ageInYears": 4,
-          "dimensions": "200x40x61 cm",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
         {
           "id": "163443",
           "name": "TV consoles",
@@ -340,17 +319,6 @@
     "date": "10 Dec 2026",
     "matches": {
       "passiton": [
-        {
-          "id": "163456",
-          "name": "TV console",
-          "description": "Very well maintained TV console. Pls arrange own transportation. Collect by 8Jan 2027.",
-          "location": "Harbourfront, Keppel, Sentosa, Telok Blangah",
-          "validTill": "08 Jan 2027",
-          "ageInYears": 4,
-          "dimensions": "200x40x61 cm",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
         {
           "id": "163443",
           "name": "TV consoles",
@@ -423,6 +391,40 @@
     }
   },
   {
+    "id": "163022",
+    "category": "Electrical Home Appliances",
+    "name": "Washing machine",
+    "description": "Family with 2 young children with house which is worn downed and furniture/electrical appliances needs replacing but they are unable to do so due to financial issues. Their washing machine is now spoilt",
+    "specifications": null,
+    "contact": {
+      "org": "THK Family Service Centre @ Jurong",
+      "name": "Shree Ganga D/O Rajasagran",
+      "email": "ShreeGanga@thkmc.org.sg",
+      "phone": [
+        "88333080",
+        "67169466"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "07 Dec 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "163355",
+          "name": "Panasonic Washing Machine",
+          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
+          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
+          "validTill": "12 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "60x50x80",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Electrical Home Appliances"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
     "id": "163020",
     "category": "Electrical Home Appliances",
     "name": "Refrigerator",
@@ -456,17 +458,17 @@
     }
   },
   {
-    "id": "163018",
+    "id": "163019",
     "category": "Electrical Home Appliances",
-    "name": "Fridge",
-    "description": "Client is currently staying in a rental flat and is experiencing issues with her existing refrigerator, which is not functioning properly. As space in her home is limited, she would appreciate assistance in obtaining a small-sized fridge that would be suitable for her living environment. Client is self-employed, and her monthly income fluctuates. Hence, she would appreciate any assistance or support available to help with this request.",
-    "specifications": "121.92  x 60.96 x 60.96 cm",
+    "name": "Washing Machine",
+    "description": "Client is requiring washing machine as their current one spoilt. They are a family of 7, with youngest newborn 4 months old. Client's husband could not work due to his cataract, and requires another surgery in January 2027. They are depending on client's son-in-law's income of $1800. Client has leg pain issues as it gets swollen easily and could not walk for long. She is also a caregiver for her autistic son who is 30 years old.\tFor further liaison, kindly contact Harsheni at 81383741, thank you!",
+    "specifications": null,
     "contact": {
-      "org": "THK Family Service Centre @ Tanjong Pagar",
-      "name": "Norlizawati Binte Hamid",
-      "email": "norlizawati@thkmc.org.sg",
+      "org": "PPIS Family Service Centre (East)",
+      "name": "Nur Afrina",
+      "email": "fsceast@ppis.sg",
       "phone": [
-        "62706711"
+        "60156970"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
@@ -474,13 +476,13 @@
     "matches": {
       "passiton": [
         {
-          "id": "163394",
-          "name": "Sharp 2-door fridge",
-          "description": "Small fridge with freezer in good working condition. Model SJ-RX30E-SL2.",
-          "location": "Amber Road, East Coast, Joo Chiat, Katong, Marine Parade, Meyer, Tanjong Rhu",
-          "validTill": "20 Jan 2027",
-          "ageInYears": 4,
-          "dimensions": "625 x 545 x 1560",
+          "id": "163355",
+          "name": "Panasonic Washing Machine",
+          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
+          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
+          "validTill": "12 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "60x50x80",
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
         }
@@ -489,17 +491,18 @@
     }
   },
   {
-    "id": "162796",
+    "id": "162798",
     "category": "Electrical Home Appliances",
-    "name": "Fridge",
-    "description": "Low-income family has two young children aged 5 and 4 who are in need of a refrigerator as their current one has spoilt. They are a Muslim family so they will require one that is halal-certified or has not been used before. They are residing in rental housing.",
-    "specifications": null,
+    "name": "Washing Machine",
+    "description": "Client is a single mother undergoing an acrimonious divorce. She has just given birth 3 months ago, and just recently found a part time employment. She needs a new phone as her old phone is spoilt so that she can liaise with her employer for work matters. She has 2 young newborn and living in a rental flat.",
+    "specifications": "-",
     "contact": {
-      "org": "South Central Community FSC Ltd",
-      "name": "Claire Tan",
-      "email": "claire@sccfsc.org.sg",
+      "org": "Allkin Family Service Centre @ Cheng San 445",
+      "name": "Frank Lye Wei Bin",
+      "email": "franklye@allkin.org.sg",
       "phone": [
-        "64619200"
+        "60384117",
+        "60384120"
       ]
     },
     "deliveryCostsCoveredByDonor": true,
@@ -507,46 +510,13 @@
     "matches": {
       "passiton": [
         {
-          "id": "163394",
-          "name": "Sharp 2-door fridge",
-          "description": "Small fridge with freezer in good working condition. Model SJ-RX30E-SL2.",
-          "location": "Amber Road, East Coast, Joo Chiat, Katong, Marine Parade, Meyer, Tanjong Rhu",
-          "validTill": "20 Jan 2027",
-          "ageInYears": 4,
-          "dimensions": "625 x 545 x 1560",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Electrical Home Appliances"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
-    "id": "162766",
-    "category": "Electrical Home Appliances",
-    "name": "Fridge",
-    "description": "Elderly male in his 70s has been living alone in a flat for more than 10 years. The refrigerator that he currently has is no longer functioning efficiently to keep food chilld or frozen. He needs a simple fridge to keep his items fresh.  Your donation would greatly support him. Thank you!",
-    "specifications": "MAX: Height 150cm x Width 55cm x Depth 60cm",
-    "contact": {
-      "org": "THK Family Service Centre @ Tanjong Pagar",
-      "name": "Norlizawati Binte Hamid",
-      "email": "norlizawati@thkmc.org.sg",
-      "phone": [
-        "62706711"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "30 Nov 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "163394",
-          "name": "Sharp 2-door fridge",
-          "description": "Small fridge with freezer in good working condition. Model SJ-RX30E-SL2.",
-          "location": "Amber Road, East Coast, Joo Chiat, Katong, Marine Parade, Meyer, Tanjong Rhu",
-          "validTill": "20 Jan 2027",
-          "ageInYears": 4,
-          "dimensions": "625 x 545 x 1560",
+          "id": "163355",
+          "name": "Panasonic Washing Machine",
+          "description": "Panasonic 7.5L Washing Machine <2 years old good condition",
+          "location": "Clementi Park, Hume Avenue, Ulu Pandan, Upper Bukit Timah",
+          "validTill": "12 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "60x50x80",
           "deliveryCostsCoveredByDonor": true,
           "category": "Electrical Home Appliances"
         }
@@ -573,17 +543,6 @@
     "date": "23 Nov 2026",
     "matches": {
       "passiton": [
-        {
-          "id": "163456",
-          "name": "TV console",
-          "description": "Very well maintained TV console. Pls arrange own transportation. Collect by 8Jan 2027.",
-          "location": "Harbourfront, Keppel, Sentosa, Telok Blangah",
-          "validTill": "08 Jan 2027",
-          "ageInYears": 4,
-          "dimensions": "200x40x61 cm",
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Home Furnishing"
-        },
         {
           "id": "163443",
           "name": "TV consoles",
@@ -749,39 +708,6 @@
           "validTill": "14 Jan 2027",
           "ageInYears": 3,
           "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Mobility Aids"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
-    "id": "163436",
-    "category": "Mobility Aids",
-    "name": "Wheelchair",
-    "description": "Caregiver is hoping to get a wheelchair for husband as husband has mobility issues due to his medical condition. Current wheelchair that they have is faulty as the wheels have thinned out of much usage. Family is on SSO support. Caregiver is unable to work due to her own health condition and having to take care of husband, while their only son is unable to work due to his health condition as well. Hoping to get a smaller sized and lighter wheelchair so that caregiver is able to carry it up and down when she brings husband for appts in public transport or taxi. \n\nPlease reach out to social worker at 91134712 (Cecilia)",
-    "specifications": null,
-    "contact": {
-      "org": "Montfort Care - GoodLife! @ Kreta Ayer",
-      "name": "Cecilia Yip",
-      "email": "cecilia.yip@montfortcare.org.sg",
-      "phone": [
-        "62746904"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "22 Dec 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "163363",
-          "name": "Wheelchair-commode",
-          "description": "Mobile wheelchair-commode, with removable cover, and waste basin included.",
-          "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-          "validTill": "31 Dec 2026",
-          "ageInYears": 3,
-          "dimensions": "52cm x 54cm x 100cm",
           "deliveryCostsCoveredByDonor": true,
           "category": "Mobility Aids"
         }
