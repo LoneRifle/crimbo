@@ -1,22 +1,22 @@
 [
   {
+    "id": "163494",
+    "name": "Portable Air Cooler",
+    "description": "Airleo cooling system",
+    "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
+    "validTill": "23 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": "374x 464 x 813.5",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Electrical Home Appliances"
+  },
+  {
     "id": "163478",
     "name": "fridge",
     "description": "fridge self collect at amk",
     "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
     "validTill": "22 Jan 2027",
     "ageInYears": 2,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Electrical Home Appliances"
-  },
-  {
-    "id": "163474",
-    "name": "Washing Machine",
-    "description": "Pls ignore the price in the picture. Washing machine is being donated at no cost. Must collect immediately",
-    "location": "Pasir Ris, Simei, Tampines",
-    "validTill": "31 Dec 2026",
-    "ageInYears": 4,
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Electrical Home Appliances"
@@ -132,6 +132,17 @@
     "category": "Electrical Home Appliances"
   },
   {
+    "id": "163485",
+    "name": "Double Decker Bed",
+    "description": "double decker Bed\n\nlower bed is queen size\n\nUpper bed is single size",
+    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+    "validTill": "01 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
     "id": "163475",
     "name": "Single bed + mattress",
     "description": "Pls ignore the price in the picture. Bed is being donated at no cost. Must collect immediately",
@@ -220,17 +231,6 @@
     "category": "Home Furnishing"
   },
   {
-    "id": "163438",
-    "name": "queensize mattress",
-    "description": "queen-size bed\n\nfor the collection - any free delivery or call me to let me know the cost",
-    "location": "Amber Road, East Coast, Joo Chiat, Katong, Marine Parade, Meyer, Tanjong Rhu",
-    "validTill": "05 Jan 2027",
-    "ageInYears": 4,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
     "id": "163433",
     "name": "Foldable mattress",
     "description": "The bed can be folded for store. Sparsely used and is in good condition.",
@@ -271,6 +271,17 @@
     "validTill": "15 Jan 2027",
     "ageInYears": 2,
     "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163486",
+    "name": "Hospital Bed",
+    "description": "Adjustablehospital bed with air mattress",
+    "location": "Boat Quay, Cecil, Havelock Road, Marina, People\\",
+    "validTill": "20 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": "Single size",
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -766,17 +777,6 @@
     "validTill": "04 Jan 2027",
     "ageInYears": 1,
     "dimensions": "15cm, 20cm",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Learning Aids"
-  },
-  {
-    "id": "162782",
-    "name": "Desktop Computer / PC",
-    "description": "Working desktop newly refurbished and fully working. Looking to bless job-seekers/upskillers/students for homework/home admin job etc. \n\nComes with:\n- All necessary cables\n- NEW keyboard and mouse\n\nOnly require 2 power plug in your home to use. Bulky-size please ensure enough space in home. Desktop size (450 × 190 × 477 mm). \n\nNOTE: As it is very bulky 2 item, please only reserve if your agency is able to help with delivery arrangement. Thank you.",
-    "location": "Ang Mo Kio, Bishan, Braddell, Thomson",
-    "validTill": "30 Dec 2026",
-    "ageInYears": 1,
-    "dimensions": "450 × 190 × 477",
     "deliveryCostsCoveredByDonor": true,
     "category": "Learning Aids"
   },
