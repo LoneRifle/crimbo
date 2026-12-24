@@ -1,5 +1,16 @@
 [
   {
+    "id": "163499",
+    "name": "Tefal Food Processor",
+    "description": "Box is old but item has never been used.",
+    "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
+    "validTill": "23 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Electrical Home Appliances"
+  },
+  {
     "id": "163494",
     "name": "Portable Air Cooler",
     "description": "Airleo cooling system",
@@ -130,6 +141,28 @@
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Electrical Home Appliances"
+  },
+  {
+    "id": "163501",
+    "name": "Queen size bedframe",
+    "description": "This bed is brand new and never used. The size is too big for the room and the cupboard doors cannot open well.",
+    "location": "Seletar, Yio Chu Kang",
+    "validTill": "01 Jan 2027",
+    "ageInYears": 1,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163500",
+    "name": "Dining table with 6 chairs.",
+    "description": "Dining table with 6 chairs.",
+    "location": null,
+    "validTill": "14 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
   },
   {
     "id": "163485",
