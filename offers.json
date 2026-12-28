@@ -11,6 +11,17 @@
     "category": "Attires/Clothings"
   },
   {
+    "id": "163582",
+    "name": "Ice cream maker",
+    "description": "Tested and working.",
+    "location": null,
+    "validTill": "27 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Electrical Home Appliances"
+  },
+  {
     "id": "163572",
     "name": "Kenwood Major stand Mixer",
     "description": "6.7L bowl and higher-output motor for big batches and heavy dough, Good for bread-making , powerful motor. Great for baking enthusiasts",
@@ -108,6 +119,17 @@
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Electrical Home Appliances"
+  },
+  {
+    "id": "163583",
+    "name": "Rosewood Altar",
+    "description": "Rosewood Altar",
+    "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+    "validTill": "28 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": "54\" x 22\" x 51\"",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
   },
   {
     "id": "163573",
@@ -594,15 +616,15 @@
     "category": "Home Furnishing"
   },
   {
-    "id": "162742",
-    "name": "Omnidesk Kenshi table 60in x 30in",
-    "description": "Used for Work from home and gaming set up. Still in good condition.  \n\nLet me know if need to disassemble before delivery. \n\nReason for donating. I am moving out of sg",
-    "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-    "validTill": "29 Dec 2026",
-    "ageInYears": 4,
-    "dimensions": "60in x 30in x 30in",
+    "id": "163581",
+    "name": "High chair",
+    "description": "Adjustable hair chair. Need to manually fix later depends on child’s height. (Is not food, no expiry date applicable)",
+    "location": "Farrer Park, Little India, Serangoon Road",
+    "validTill": "27 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
+    "category": "Infant and Children Items"
   },
   {
     "id": "163577",
@@ -814,6 +836,17 @@
     "category": "Kitchen Utility Items"
   },
   {
+    "id": "163579",
+    "name": "Twist WonderCore",
+    "description": "Barely used. Used like once or twice. Some light scratches on knobs and other places. A little dusty but its been wiped down before. Adjustable resistance for your workouts.",
+    "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
+    "validTill": "15 Jan 2027",
+    "ageInYears": 3,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Leisure and Healthy Lifestyle"
+  },
+  {
     "id": "162970",
     "name": "Soft rulers",
     "description": "11 Soft rulers(6 20cm long, 5 15cm long).",
@@ -823,17 +856,6 @@
     "dimensions": "15cm, 20cm",
     "deliveryCostsCoveredByDonor": true,
     "category": "Learning Aids"
-  },
-  {
-    "id": "163549",
-    "name": "Tena PROskin Pants Normal Unisex Adult Diapers - M",
-    "description": "Brand new. Sealed in box. NORMAL M. 40s (4x10s).",
-    "location": "Boon Lay, Jurong, Tuas",
-    "validTill": "27 Jan 2027",
-    "ageInYears": 2,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Medical Aids"
   },
   {
     "id": "163362",
@@ -1054,6 +1076,17 @@
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Mobility Aids"
+  },
+  {
+    "id": "163578",
+    "name": "Exercise books",
+    "description": "Lots of single lined, square and plain paper.",
+    "location": null,
+    "validTill": "27 Jan 2027",
+    "ageInYears": 3,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Others"
   },
   {
     "id": "163574",
