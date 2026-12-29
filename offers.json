@@ -33,17 +33,6 @@
     "category": "Electrical Home Appliances"
   },
   {
-    "id": "163545",
-    "name": "Washing Machine",
-    "description": "Front load washing machine in good condition. Upside ours as we have new member in the household.",
-    "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-    "validTill": "15 Jan 2027",
-    "ageInYears": 4,
-    "dimensions": "Standard size",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Electrical Home Appliances"
-  },
-  {
     "id": "163535",
     "name": "Rice cooker",
     "description": "Rice cooker in very good condition. Easy to operate.",
@@ -119,6 +108,39 @@
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Electrical Home Appliances"
+  },
+  {
+    "id": "163595",
+    "name": "Foldable chairs x 2",
+    "description": "2 foldable chairs in excellent condition",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "28 Jan 2027",
+    "ageInYears": 3,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163591",
+    "name": "Foldable Dining Table",
+    "description": "Ikea folding dining table.  Can open up to 120L x 90 W x 75H",
+    "location": "Ardmore, Balmoral, Bukit Timah, Grange Road, Holland Road, Orchard Boulevard, Tanglin",
+    "validTill": "28 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": "60L x 90W x 75H",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163586",
+    "name": "Computer desk and chair",
+    "description": "Computer desk and chair",
+    "location": "Bukit Batok , Bukit Panjang, Choa Chu Kang, Dairy Farm, Hillview",
+    "validTill": "16 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
   },
   {
     "id": "163583",
@@ -214,6 +236,28 @@
     "description": "Dining table with 6 chairs.",
     "location": null,
     "validTill": "14 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163593",
+    "name": "Double Decker Bed",
+    "description": "double decker Bed\n\nlower bed is queen size\n\nUpper bed is single size",
+    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+    "validTill": "01 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163594",
+    "name": "Double Decker Bed",
+    "description": "double decker Bed\n\nlower bed is queen size\n\nUpper bed is single size",
+    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+    "validTill": "01 Jan 2027",
     "ageInYears": 4,
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
@@ -616,6 +660,28 @@
     "category": "Home Furnishing"
   },
   {
+    "id": "163600",
+    "name": "Boy Clothes",
+    "description": "Large bag of boy clothes for 6 to 8 yrs old. Mostly around size 120 (Uniqlo). In good condition.",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "31 Dec 2026",
+    "ageInYears": 2,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Infant and Children Items"
+  },
+  {
+    "id": "163597",
+    "name": "Boy Shoes",
+    "description": "5 pairs of kids/boys shoes in size uk 1.5-2, abt eur size 34. Some may need a wash but still in gd condition to wear.",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "31 Dec 2026",
+    "ageInYears": 2,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Infant and Children Items"
+  },
+  {
     "id": "163581",
     "name": "High chair",
     "description": "Adjustable hair chair. Need to manually fix later depends on child’s height. (Is not food, no expiry date applicable)",
@@ -836,6 +902,17 @@
     "category": "Kitchen Utility Items"
   },
   {
+    "id": "163584",
+    "name": "Track mill",
+    "description": "Old track mill not using for many years",
+    "location": null,
+    "validTill": "30 Dec 2026",
+    "ageInYears": 4,
+    "dimensions": "1.5mx .7m x1.5m",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Leisure and Healthy Lifestyle"
+  },
+  {
     "id": "163579",
     "name": "Twist WonderCore",
     "description": "Barely used. Used like once or twice. Some light scratches on knobs and other places. A little dusty but its been wiped down before. Adjustable resistance for your workouts.",
@@ -856,6 +933,17 @@
     "dimensions": "15cm, 20cm",
     "deliveryCostsCoveredByDonor": true,
     "category": "Learning Aids"
+  },
+  {
+    "id": "163598",
+    "name": "Tena PROskin Pants Normal Unisex Adult Diapers - M",
+    "description": "Brand new. Sealed in box. NORMAL M. 40s (4x10s).",
+    "location": "Boon Lay, Jurong, Tuas",
+    "validTill": "27 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Medical Aids"
   },
   {
     "id": "163362",
@@ -941,28 +1029,6 @@
     "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
     "validTill": "08 Jan 2027",
     "ageInYears": 1,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Mobility Aids"
-  },
-  {
-    "id": "163514",
-    "name": "Kids Wheelchair",
-    "description": "Used for less than 2 months good condition",
-    "location": "Eunos, Geylang, Kembangan, Paya Lebar , Sims",
-    "validTill": "08 Jan 2027",
-    "ageInYears": 1,
-    "dimensions": "85/50/90cm unfolded",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Mobility Aids"
-  },
-  {
-    "id": "163510",
-    "name": "Wheelchair",
-    "description": "Wheelchair",
-    "location": "Admiralty Drive, Sembawang, Yishun",
-    "validTill": "24 Jan 2027",
-    "ageInYears": 3,
     "dimensions": null,
     "deliveryCostsCoveredByDonor": true,
     "category": "Mobility Aids"
@@ -1078,6 +1144,17 @@
     "category": "Mobility Aids"
   },
   {
+    "id": "163596",
+    "name": "Shopping bag with trolley",
+    "description": "Brand new shopping bag with trolley. Bag can be detached from trolley.",
+    "location": "Pasir Ris, Simei, Tampines",
+    "validTill": "28 Jan 2027",
+    "ageInYears": 3,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Others"
+  },
+  {
     "id": "163578",
     "name": "Exercise books",
     "description": "Lots of single lined, square and plain paper.",
@@ -1096,17 +1173,6 @@
     "validTill": "27 Jan 2027",
     "ageInYears": 1,
     "dimensions": "15\"",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Others"
-  },
-  {
-    "id": "163559",
-    "name": "TV LCD 60 inches",
-    "description": "Tv Sony Bravia with WiFi, 2013 year, it’s not a smart TV \nWorks fine, no screen issues it includes remote control",
-    "location": "Seletar, Yio Chu Kang",
-    "validTill": "20 Jan 2027",
-    "ageInYears": 4,
-    "dimensions": "60 inches",
     "deliveryCostsCoveredByDonor": true,
     "category": "Others"
   },
