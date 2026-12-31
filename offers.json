@@ -88,6 +88,50 @@
     "category": "Electrical Home Appliances"
   },
   {
+    "id": "163669",
+    "name": "Queen sized mattress",
+    "description": "Standard queen sized mattress in good condition.",
+    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+    "validTill": "15 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": "150x190",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163655",
+    "name": "Coffee table",
+    "description": "Star Living coffee table",
+    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+    "validTill": "06 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": "110 x 50 x 45 cm (H)",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163654",
+    "name": "Tv console",
+    "description": "Star Living",
+    "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
+    "validTill": "06 Jan 2027",
+    "ageInYears": 4,
+    "dimensions": "170 x 40 x 53 cm (H)",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
+    "id": "163653",
+    "name": "Bunk bed",
+    "description": "Bunk-bed in very good condition.",
+    "location": "Bukit Batok , Bukit Panjang, Choa Chu Kang, Dairy Farm, Hillview",
+    "validTill": "15 Jan 2027",
+    "ageInYears": 2,
+    "dimensions": "L 190cm x W 97cm x H 178cm",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Home Furnishing"
+  },
+  {
     "id": "163637",
     "name": "Super Single Mattress",
     "description": "Standard Super-single mattress size. In good condition and clean.",
@@ -143,7 +187,7 @@
     "category": "Home Furnishing"
   },
   {
-    "id": "163591",
+    "id": "163648",
     "name": "Foldable Dining Table",
     "description": "Ikea folding dining table.  Can open up to 120L x 90 W x 75H",
     "location": "Ardmore, Balmoral, Bukit Timah, Grange Road, Holland Road, Orchard Boulevard, Tanglin",
@@ -260,17 +304,6 @@
     "validTill": "15 Jan 2027",
     "ageInYears": 4,
     "dimensions": "150cm x 79cm x 78cm",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Home Furnishing"
-  },
-  {
-    "id": "163454",
-    "name": "Vanity cabinet",
-    "description": "Grey oak colour vanity with 6 drawers. Behind sliding mirror is also storage.",
-    "location": "Harbourfront, Keppel, Sentosa, Telok Blangah",
-    "validTill": "08 Jan 2027",
-    "ageInYears": 4,
-    "dimensions": "183cm (H) 120cm (w)",
     "deliveryCostsCoveredByDonor": true,
     "category": "Home Furnishing"
   },
@@ -638,17 +671,6 @@
     "category": "Infant and Children Items"
   },
   {
-    "id": "163417",
-    "name": "Child Bed, with Mattress",
-    "description": "IKEA Single Bed Frame for Kids\n- Condition: Overall good condition with some wear & tear. \nbed frame & mattress included.",
-    "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-    "validTill": "20 Jan 2027",
-    "ageInYears": 3,
-    "dimensions": "165 x 75 x 50",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Infant and Children Items"
-  },
-  {
     "id": "163310",
     "name": "Infant car seat",
     "description": "Used. But still in good condition",
@@ -726,6 +748,17 @@
     "category": "Kitchen Utility Items"
   },
   {
+    "id": "163651",
+    "name": "Neck Massager",
+    "description": "OTO brand new massager, used only once.",
+    "location": "Bayshore, Bedok, Chai Chee, Eastwood, Kew Drive, Upper East Coast",
+    "validTill": "30 Jan 2027",
+    "ageInYears": 1,
+    "dimensions": null,
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Leisure and Healthy Lifestyle"
+  },
+  {
     "id": "163626",
     "name": "Camping Tent",
     "description": "2-men camping tent, barely used.",
@@ -759,17 +792,6 @@
     "category": "Learning Aids"
   },
   {
-    "id": "163598",
-    "name": "Tena PROskin Pants Normal Unisex Adult Diapers - M",
-    "description": "Brand new. Sealed in box. NORMAL M. 40s (4x10s).",
-    "location": "Jurong East",
-    "validTill": "27 Jan 2027",
-    "ageInYears": 2,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Medical Aids"
-  },
-  {
     "id": "163330",
     "name": "Wound Dressing Supplies",
     "description": "Various unopened wound dressing supplies including gauzes, bandages, inadine strips, etc.",
@@ -790,28 +812,6 @@
     "dimensions": "212cm x 110.5cm x 41-69cm",
     "deliveryCostsCoveredByDonor": true,
     "category": "Medical Aids"
-  },
-  {
-    "id": "163642",
-    "name": "Wheelchair",
-    "description": "Light weight wheelchair",
-    "location": "Ardmore, Balmoral, Bukit Timah, Grange Road, Holland Road, Orchard Boulevard, Tanglin",
-    "validTill": "30 Jan 2027",
-    "ageInYears": 3,
-    "dimensions": "430-474/475/480",
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Mobility Aids"
-  },
-  {
-    "id": "163551",
-    "name": "Walking Frames",
-    "description": "Walking frames foldable available: One brand new and one gently used for less than a year. Complete with all accessories. Excellent quality and very good condition.",
-    "location": "Jurong East",
-    "validTill": "27 Jan 2027",
-    "ageInYears": 1,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Mobility Aids"
   },
   {
     "id": "163524",
