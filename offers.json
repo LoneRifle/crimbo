@@ -528,17 +528,6 @@
     "category": "Infant and Children Items"
   },
   {
-    "id": "163614",
-    "name": "Baby safety gate",
-    "description": "Similar to this https://share.google/F05F4lNmlUZyc82Iy\n\nUnused.",
-    "location": "Hougang, Ponggol, Sengkang, Serangoon Garden",
-    "validTill": "28 Jan 2027",
-    "ageInYears": 4,
-    "dimensions": null,
-    "deliveryCostsCoveredByDonor": true,
-    "category": "Infant and Children Items"
-  },
-  {
     "id": "163612",
     "name": "Portable high chair",
     "description": "Brand new",
@@ -801,6 +790,17 @@
     "dimensions": "212cm x 110.5cm x 41-69cm",
     "deliveryCostsCoveredByDonor": true,
     "category": "Medical Aids"
+  },
+  {
+    "id": "163642",
+    "name": "Wheelchair",
+    "description": "Light weight wheelchair",
+    "location": "Ardmore, Balmoral, Bukit Timah, Grange Road, Holland Road, Orchard Boulevard, Tanglin",
+    "validTill": "30 Jan 2027",
+    "ageInYears": 3,
+    "dimensions": "430-474/475/480",
+    "deliveryCostsCoveredByDonor": true,
+    "category": "Mobility Aids"
   },
   {
     "id": "163551",

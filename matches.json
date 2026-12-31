@@ -111,72 +111,6 @@
     }
   },
   {
-    "id": "163324",
-    "category": "Infant and Children Items",
-    "name": "Diapers",
-    "description": "The family is residing in a 1-room HDB rental flat and is experiencing financial difficulties. The couple is presently unemployed due to caregiving needs of the 4 young children. Due to this, they face difficulties meeting essential household expenses. The family is seeking for assistance for milk & diapers for the children. For further liaison, kindly contact Nurul via Whatsapp at 98598767. Thank you in advance!",
-    "specifications": null,
-    "contact": {
-      "org": "PPIS Family Service Centre (East)",
-      "name": "Nur Afrina",
-      "email": "fsceast@ppis.sg",
-      "phone": [
-        "60156970"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "17 Dec 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "163598",
-          "name": "Tena PROskin Pants Normal Unisex Adult Diapers - M",
-          "description": "Brand new. Sealed in box. NORMAL M. 40s (4x10s).",
-          "location": "Jurong East",
-          "validTill": "27 Jan 2027",
-          "ageInYears": 2,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Medical Aids"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
-    "id": "162941",
-    "category": "Infant and Children Items",
-    "name": "Diapers",
-    "description": "Family of five lives in a 2-room rental flat and is currently facing financial difficulties. The mother is the main caregiver to the children while the father works as a Grab food deliverer. Unfortunately, the father is currently unable to work due to a malfunctioning e-bike, resulting in a temporary loss of income. The family is now struggling to meet their daily needs, and their supplies of milk and diapers for their two young children, aged 1 and 2, are running very low. The family is seeking for assistance in providing milk and diapers for the children to help ease the family's immediate financial burden and ensure that their basic needs are met. For further liaison, kindly contact Nurul via Whatsapp at 98598767. Thank you in advance!",
-    "specifications": null,
-    "contact": {
-      "org": "PPIS Family Service Centre (East)",
-      "name": "Nur Afrina",
-      "email": "fsceast@ppis.sg",
-      "phone": [
-        "60156970"
-      ]
-    },
-    "deliveryCostsCoveredByDonor": true,
-    "date": "04 Dec 2026",
-    "matches": {
-      "passiton": [
-        {
-          "id": "163598",
-          "name": "Tena PROskin Pants Normal Unisex Adult Diapers - M",
-          "description": "Brand new. Sealed in box. NORMAL M. 40s (4x10s).",
-          "location": "Jurong East",
-          "validTill": "27 Jan 2027",
-          "ageInYears": 2,
-          "dimensions": null,
-          "deliveryCostsCoveredByDonor": true,
-          "category": "Medical Aids"
-        }
-      ],
-      "carousell": []
-    }
-  },
-  {
     "id": "162871",
     "category": "Infant and Children Items",
     "name": "Diapers",
@@ -368,6 +302,50 @@
           "location": "Alexandra, Queenstown, Redhill, Tiong Bahru",
           "validTill": "24 Jan 2027",
           "ageInYears": 3,
+          "dimensions": null,
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        }
+      ],
+      "carousell": []
+    }
+  },
+  {
+    "id": "163644",
+    "category": "Home Furnishing",
+    "name": "Sofa",
+    "description": "Client is a divorced man staying in a 3 room flat that is owned by his father. He is currently staying alone and struggling with many chronic mental and physical health issues resulting in him being unable to leave the house. As his furniture is all very aged and he is financially unable to afford a new sofa, he is hoping to be blessed with a sofa.",
+    "specifications": null,
+    "contact": {
+      "org": "South Central Community FSC Ltd",
+      "name": "Regina Leong",
+      "email": "regina@sccfsc.org.sg",
+      "phone": [
+        "64619200"
+      ]
+    },
+    "deliveryCostsCoveredByDonor": true,
+    "date": "31 Dec 2026",
+    "matches": {
+      "passiton": [
+        {
+          "id": "163567",
+          "name": "Leather Sofa",
+          "description": "2.5-Seater Half-leather Electric Recliner Sofa\nAvailable end of January 27",
+          "location": "BEDOK",
+          "validTill": "23 Jan 2027",
+          "ageInYears": 2,
+          "dimensions": "224 cm ×  102 cm ×  79/99 cm (folded/unfolded)",
+          "deliveryCostsCoveredByDonor": true,
+          "category": "Home Furnishing"
+        },
+        {
+          "id": "163209",
+          "name": "Wooden sofa",
+          "description": "wooden sofa",
+          "location": null,
+          "validTill": "11 Jan 2027",
+          "ageInYears": 4,
           "dimensions": null,
           "deliveryCostsCoveredByDonor": true,
           "category": "Home Furnishing"
